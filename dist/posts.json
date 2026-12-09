@@ -1,5 +1,14 @@
 [
   {
+    "slug": "yogurt",
+    "title": "Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter",
+    "short": "Yogurt vs Otter.ai",
+    "category": "Produtividade",
+    "free": "Yogurt",
+    "paid": "Otter.ai Pro",
+    "url": "/comparativo/yogurt/"
+  },
+  {
     "slug": "wsm",
     "title": "WSM — rode apps de Mac no Windows, sem alugar um Mac na nuvem",
     "short": "WSM vs MacinCloud",
@@ -18,6 +27,15 @@
     "url": "/comparativo/vphone-windows/"
   },
   {
+    "slug": "uptime-kuma",
+    "title": "Uptime Kuma — monitoramento de sites self-hosted, de graça, no lugar do UptimeRobot",
+    "short": "Uptime Kuma vs UptimeRobot",
+    "category": "Desenvolvimento",
+    "free": "Uptime Kuma",
+    "paid": "UptimeRobot Solo",
+    "url": "/comparativo/uptime-kuma/"
+  },
+  {
     "slug": "tailremote",
     "title": "TailRemote — acesso remoto de 0,4 MB no navegador, no lugar do TeamViewer",
     "short": "TailRemote vs TeamViewer",
@@ -25,6 +43,168 @@
     "free": "TailRemote",
     "paid": "TeamViewer Business",
     "url": "/comparativo/tailremote/"
+  },
+  {
+    "slug": "sunshine",
+    "title": "Sunshine — streaming de jogos self-hosted, de graça, no lugar do Parsec",
+    "short": "Sunshine vs Parsec",
+    "category": "Multimídia",
+    "free": "Sunshine",
+    "paid": "Parsec Warp",
+    "url": "/comparativo/sunshine/"
+  },
+  {
+    "slug": "streamtube",
+    "title": "Stream Tube — cliente de YouTube sem anúncios para PC e Android, no lugar do YouTube Premium",
+    "short": "Stream Tube vs YouTube Premium",
+    "category": "Multimídia",
+    "free": "Stream Tube",
+    "paid": "YouTube Premium",
+    "url": "/comparativo/streamtube/"
+  },
+  {
+    "slug": "stats",
+    "title": "Stats — monitor do sistema na barra de menus do Mac, de graça, no lugar do iStat Menus",
+    "short": "Stats vs iStat Menus",
+    "category": "Utilitários",
+    "free": "Stats",
+    "paid": "iStat Menus 7",
+    "url": "/comparativo/stats/"
+  },
+  {
+    "slug": "sharex",
+    "title": "ShareX — captura de tela, gravação e upload automático, de graça, no lugar do Snagit",
+    "short": "ShareX vs Snagit",
+    "category": "Utilitários",
+    "free": "ShareX",
+    "paid": "Snagit",
+    "url": "/comparativo/sharex/"
+  },
+  {
+    "slug": "scarlet",
+    "title": "Scarlet — editor de vídeo com IA que corta os \"ahn\" por você, no lugar do Descript",
+    "short": "Scarlet vs Descript",
+    "category": "Multimídia",
+    "free": "Scarlet",
+    "paid": "Descript Creator",
+    "url": "/comparativo/scarlet/"
+  },
+  {
+    "slug": "rustdesk",
+    "title": "RustDesk — acesso remoto com servidor próprio, de graça, no lugar do Splashtop",
+    "short": "RustDesk vs Splashtop",
+    "category": "Utilitários",
+    "free": "RustDesk",
+    "paid": "Splashtop Solo",
+    "url": "/comparativo/rustdesk/"
+  },
+  {
+    "slug": "roomy",
+    "title": "Roomy — recupere espaço no Windows com explicações claras, de graça, no lugar do TreeSize",
+    "short": "Roomy vs TreeSize",
+    "category": "Utilitários",
+    "free": "Roomy",
+    "paid": "TreeSize",
+    "url": "/comparativo/roomy/"
+  },
+  {
+    "slug": "puremac",
+    "title": "PureMac — limpeza e cuidado do Mac, de graça, no lugar do CleanMyMac",
+    "short": "PureMac vs CleanMyMac",
+    "category": "Utilitários",
+    "free": "PureMac",
+    "paid": "CleanMyMac",
+    "url": "/comparativo/puremac/"
+  },
+  {
+    "slug": "orcaslicer",
+    "title": "OrcaSlicer — fatiador de impressão 3D de ponta, de graça, no lugar do Simplify3D",
+    "short": "OrcaSlicer vs Simplify3D",
+    "category": "Multimídia",
+    "free": "OrcaSlicer",
+    "paid": "Simplify3D",
+    "url": "/comparativo/orcaslicer/"
+  },
+  {
+    "slug": "netdata",
+    "title": "Netdata — monitoramento em tempo real, de graça, no lugar do Datadog",
+    "short": "Netdata vs Datadog",
+    "category": "Desenvolvimento",
+    "free": "Netdata",
+    "paid": "Datadog Infrastructure Pro",
+    "url": "/comparativo/netdata/"
+  },
+  {
+    "slug": "infisical",
+    "title": "Infisical — gestão de segredos e certificados open source, no lugar do Doppler",
+    "short": "Infisical vs Doppler",
+    "category": "Segurança",
+    "free": "Infisical",
+    "paid": "Doppler Team",
+    "url": "/comparativo/infisical/"
+  },
+  {
+    "slug": "hex",
+    "title": "Hex — ditado por voz local para Mac, Windows e Linux, de graça, no lugar do Wispr Flow",
+    "short": "Hex vs Wispr Flow",
+    "category": "Produtividade",
+    "free": "Hex",
+    "paid": "Wispr Flow Pro",
+    "url": "/comparativo/hex/"
+  },
+  {
+    "slug": "godot",
+    "title": "Godot — motor de jogos 2D e 3D sem royalties, de graça, no lugar do Unity Pro",
+    "short": "Godot vs Unity Pro",
+    "category": "Desenvolvimento",
+    "free": "Godot",
+    "paid": "Unity Pro",
+    "url": "/comparativo/godot/"
+  },
+  {
+    "slug": "fluentcleaner",
+    "title": "FluentCleaner — limpeza do Windows sem propaganda, de graça, no lugar do CCleaner",
+    "short": "FluentCleaner vs CCleaner",
+    "category": "Utilitários",
+    "free": "FluentCleaner",
+    "paid": "CCleaner Professional",
+    "url": "/comparativo/fluentcleaner/"
+  },
+  {
+    "slug": "editroom",
+    "title": "Editroom — editor de vídeo profissional para Mac, de graça, no lugar do Final Cut Pro",
+    "short": "Editroom vs Final Cut Pro",
+    "category": "Multimídia",
+    "free": "Editroom",
+    "paid": "Final Cut Pro",
+    "url": "/comparativo/editroom/"
+  },
+  {
+    "slug": "deskflow",
+    "title": "Deskflow — um teclado e um mouse para vários computadores, de graça, no lugar do Synergy",
+    "short": "Deskflow vs Synergy",
+    "category": "Produtividade",
+    "free": "Deskflow",
+    "paid": "Synergy 3 Lite",
+    "url": "/comparativo/deskflow/"
+  },
+  {
+    "slug": "clipy",
+    "title": "Clipy — gravador de tela com IA, de graça, no lugar do Loom",
+    "short": "Clipy vs Loom",
+    "category": "Multimídia",
+    "free": "Clipy",
+    "paid": "Loom Business",
+    "url": "/comparativo/clipy/"
+  },
+  {
+    "slug": "arcane",
+    "title": "Arcane — gerenciador de Docker moderno, de graça, no lugar do Portainer Business",
+    "short": "Arcane vs Portainer",
+    "category": "Desenvolvimento",
+    "free": "Arcane",
+    "paid": "Portainer Business (Starter)",
+    "url": "/comparativo/arcane/"
   },
   {
     "slug": "zword",
