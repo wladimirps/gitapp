@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter — GitApp</title>
+<meta name="description" content="App que grava, transcreve e resume suas reuniões no próprio computador, sem bot entrando na chamada e sem enviar o áudio para servidores de terceiros — alternativa gratuita ao Otter, Granola e Fireflies.">
+<meta property="og:title" content="Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter — GitApp">
+<meta property="og:description" content="App que grava, transcreve e resume suas reuniões no próprio computador, sem bot entrando na chamada e sem enviar o áudio para servidores de terceiros — alternativa gratuita ao Otter, Granola e Fireflies.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/yogurt-free.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/yogurt-free.webp">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Produtividade</span>
+<h1>Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter</h1>
+<p class="lede">App que grava, transcreve e resume suas reuniões no próprio computador, sem bot entrando na chamada e sem enviar o áudio para servidores de terceiros — alternativa gratuita ao Otter, Granola e Fireflies.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-09 · Linguagem: TypeScript · <a href="https://github.com/FrigadeHQ/yogurt" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/yogurt-paid.jpg" alt="Otter.ai Pro" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Otter.ai Pro</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Transcrição automática de reuniões</li><li>Resumos gerados por IA</li><li>Integração com Zoom, Teams e Meet</li><li>Cobrança por usuário, todo mês</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">US$ 8,33/mês no plano anual (US$ 16,99 no mensal)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://otter.ai/pricing" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/yogurt-free.webp" alt="Yogurt" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Yogurt</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Transcrição ao vivo, no seu computador</li><li>Resumos de reunião com IA</li><li>Identifica falantes do Zoom, Teams e Meet</li><li>Responde perguntas entre reuniões, com fontes</li><li>Mac, Windows e Linux, sem conta</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/FrigadeHQ/yogurt/releases/latest" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/FrigadeHQ/yogurt" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">US$ 8,33/mês no plano anual (US$ 16,99 no mensal)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 100 em 1 ano (plano anual)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~4.463</div></div>
+</div>
+<div class="prose">
+<p>O Yogurt grava o microfone e o áudio da chamada, transcreve e resume tudo no seu Mac, Windows ou Linux. Ele identifica os falantes do Zoom, Teams e Meet e responde perguntas sobre várias reuniões, sempre citando as fontes.</p><p>A ideia do projeto é que as conversas continuem sendo suas: nenhum bot entra na chamada e nenhuma conta é necessária. O app só vai à internet para baixar os modelos e verificar atualizações.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Yogurt <span class="free-col">(grátis)</span></th><th>Otter.ai Pro (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>US$ 8,33/mês no plano anual (US$ 16,99 no mensal)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>US$ 8,33/mês no plano anual (US$ 16,99 no mensal)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 100 em 1 ano (plano anual)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Os modelos rodam localmente, então a qualidade e a velocidade dependem do seu computador. O Otter oferece recursos de equipe na nuvem que o Yogurt não tem.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o Yogurt na página de releases do GitHub (ou use o Homebrew no Mac).</li><li>Abra o app e deixe-o baixar os modelos na primeira execução.</li><li>Inicie uma reunião e clique para gravar: a transcrição e o resumo aparecem no próprio computador.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/FrigadeHQ/yogurt/releases/latest" target="_blank" rel="noopener">⬇ Baixar Yogurt grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/FrigadeHQ/yogurt" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://otter.ai/pricing" target="_blank" rel="noopener">Ver Otter.ai Pro ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F&text=Yogurt%20%E2%80%94%20notas%20de%20reuni%C3%A3o%20com%20IA%2C%20privadas%20e%20sem%20bot%20na%20chamada%2C%20no%20lugar%20do%20Otter" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F&text=Yogurt%20%E2%80%94%20notas%20de%20reuni%C3%A3o%20com%20IA%2C%20privadas%20e%20sem%20bot%20na%20chamada%2C%20no%20lugar%20do%20Otter" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Yogurt%20%E2%80%94%20notas%20de%20reuni%C3%A3o%20com%20IA%2C%20privadas%20e%20sem%20bot%20na%20chamada%2C%20no%20lugar%20do%20Otter%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Hex — ditado por voz local para Mac, Windows e Linux, de graça, no lugar do Wispr Flow Hex vs Wispr Flow Hex Wispr Flow Pro Produtividade">
+  
+<a class="banner" href="/comparativo/hex/" aria-label="Hex vs Wispr Flow">
+  <span class="banner-side banner-paid has-img" style="background:#111111">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/hex-paid.jpg" alt="Wispr Flow Pro" loading="lazy" decoding="async"><span class="banner-mono">WF</span>
+    <span class="banner-name">Wispr Flow Pro</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/hex-free.png" alt="Hex" loading="lazy" decoding="async"><span class="banner-mono">HX</span>
+    <span class="banner-name">Hex</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/hex/">Hex — ditado por voz local para Mac, Windows e Linux, de graça, no lugar do Wispr Flow</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 09 de dez. de 2026</div>
+  <p>Segure um atalho, fale e o texto é colado onde estiver o cursor: ditado por voz que roda no seu dispositivo — alternativa gratuita ao Wispr Flow.</p>
+  <a class="btn btn-leia" href="/comparativo/hex/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhex%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhex%2F&text=Hex%20%E2%80%94%20ditado%20por%20voz%20local%20para%20Mac%2C%20Windows%20e%20Linux%2C%20de%20gra%C3%A7a%2C%20no%20lugar%20do%20Wispr%20Flow" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhex%2F&text=Hex%20%E2%80%94%20ditado%20por%20voz%20local%20para%20Mac%2C%20Windows%20e%20Linux%2C%20de%20gra%C3%A7a%2C%20no%20lugar%20do%20Wispr%20Flow" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Hex%20%E2%80%94%20ditado%20por%20voz%20local%20para%20Mac%2C%20Windows%20e%20Linux%2C%20de%20gra%C3%A7a%2C%20no%20lugar%20do%20Wispr%20Flow%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhex%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Deskflow — um teclado e um mouse para vários computadores, de graça, no lugar do Synergy Deskflow vs Synergy Deskflow Synergy 3 Lite Produtividade">
+  
+<a class="banner" href="/comparativo/deskflow/" aria-label="Deskflow vs Synergy">
+  <span class="banner-side banner-paid has-img" style="background:#FF6B00">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/deskflow-paid.png" alt="Synergy 3 Lite" loading="lazy" decoding="async"><span class="banner-mono">SY</span>
+    <span class="banner-name">Synergy 3 Lite</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/deskflow-free.svg" alt="Deskflow" loading="lazy" decoding="async"><span class="banner-mono">DF</span>
+    <span class="banner-name">Deskflow</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/deskflow/">Deskflow — um teclado e um mouse para vários computadores, de graça, no lugar do Synergy</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 09 de dez. de 2026</div>
+  <p>Compartilhe um único teclado e mouse entre vários computadores com Windows, macOS e Linux — alternativa gratuita e open source ao Synergy.</p>
+  <a class="btn btn-leia" href="/comparativo/deskflow/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fdeskflow%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fdeskflow%2F&text=Deskflow%20%E2%80%94%20um%20teclado%20e%20um%20mouse%20para%20v%C3%A1rios%20computadores%2C%20de%20gra%C3%A7a%2C%20no%20lugar%20do%20Synergy" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fdeskflow%2F&text=Deskflow%20%E2%80%94%20um%20teclado%20e%20um%20mouse%20para%20v%C3%A1rios%20computadores%2C%20de%20gra%C3%A7a%2C%20no%20lugar%20do%20Synergy" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Deskflow%20%E2%80%94%20um%20teclado%20e%20um%20mouse%20para%20v%C3%A1rios%20computadores%2C%20de%20gra%C3%A7a%2C%20no%20lugar%20do%20Synergy%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fdeskflow%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="ZapFlow OS — seu WhatsApp virou CRM, sem mensalidade ZapFlow OS vs Kommo ZapFlow OS Kommo Base Produtividade">
+  
+<a class="banner" href="/comparativo/zapflow-os/" aria-label="ZapFlow OS vs Kommo">
+  <span class="banner-side banner-paid has-img" style="background:#2563EB">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/zapflow-os-paid.png" alt="Kommo Base" loading="lazy" decoding="async"><span class="banner-mono">KB</span>
+    <span class="banner-name">Kommo Base</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/zapflow-os-free.jpg" alt="ZapFlow OS" loading="lazy" decoding="async"><span class="banner-mono">ZF</span>
+    <span class="banner-name">ZapFlow OS</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/zapflow-os/">ZapFlow OS — seu WhatsApp virou CRM, sem mensalidade</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 08 de dez. de 2026</div>
+  <p>CRM brasileiro e open source que transforma o WhatsApp em central de vendas: atendimento, funil Kanban, Pix, agenda e agentes de IA — grátis, rodando no seu PC ou VPS.</p>
+  <a class="btn btn-leia" href="/comparativo/zapflow-os/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzapflow-os%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzapflow-os%2F&text=ZapFlow%20OS%20%E2%80%94%20seu%20WhatsApp%20virou%20CRM%2C%20sem%20mensalidade" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzapflow-os%2F&text=ZapFlow%20OS%20%E2%80%94%20seu%20WhatsApp%20virou%20CRM%2C%20sem%20mensalidade" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=ZapFlow%20OS%20%E2%80%94%20seu%20WhatsApp%20virou%20CRM%2C%20sem%20mensalidade%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzapflow-os%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>

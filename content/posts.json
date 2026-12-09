@@ -693,6 +693,1062 @@
       "tags": [],
       "title": "MRNote — notas, lousa, planilhas e Office num só lugar, no lugar do Notion",
       "warning": ""
+    },
+    {
+      "body": [
+        "O Yogurt grava o microfone e o áudio da chamada, transcreve e resume tudo no seu Mac, Windows ou Linux. Ele identifica os falantes do Zoom, Teams e Meet e responde perguntas sobre várias reuniões, sempre citando as fontes.",
+        "A ideia do projeto é que as conversas continuem sendo suas: nenhum bot entra na chamada e nenhuma conta é necessária. O app só vai à internet para baixar os modelos e verificar atualizações."
+      ],
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/FrigadeHQ/yogurt/releases/latest",
+        "features": [
+          "Transcrição ao vivo, no seu computador",
+          "Resumos de reunião com IA",
+          "Identifica falantes do Zoom, Teams e Meet",
+          "Responde perguntas entre reuniões, com fontes",
+          "Mac, Windows e Linux, sem conta"
+        ],
+        "github": "https://github.com/FrigadeHQ/yogurt",
+        "license": "MIT",
+        "name": "Yogurt",
+        "short": "YO",
+        "image": "assets/img/yogurt-free.webp"
+      },
+      "howto": [
+        "Baixe o Yogurt na página de releases do GitHub (ou use o Homebrew no Mac).",
+        "Abra o app e deixe-o baixar os modelos na primeira execução.",
+        "Inicie uma reunião e clique para gravar: a transcrição e o resumo aparecem no próprio computador."
+      ],
+      "language": "TypeScript",
+      "paid": {
+        "name": "Otter.ai Pro",
+        "price": "US$ 8,33/mês no plano anual (US$ 16,99 no mensal)",
+        "savings": "US$ 100 em 1 ano (plano anual)",
+        "url": "https://otter.ai/pricing",
+        "color": "#0B5FFF",
+        "short": "OT",
+        "features": [
+          "Transcrição automática de reuniões",
+          "Resumos gerados por IA",
+          "Integração com Zoom, Teams e Meet",
+          "Cobrança por usuário, todo mês"
+        ],
+        "image": "assets/img/yogurt-paid.jpg"
+      },
+      "short": "Yogurt vs Otter.ai",
+      "slug": "yogurt",
+      "stars": "~4.463",
+      "summary": "App que grava, transcreve e resume suas reuniões no próprio computador, sem bot entrando na chamada e sem enviar o áudio para servidores de terceiros — alternativa gratuita ao Otter, Granola e Fireflies.",
+      "tags": [],
+      "title": "Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter",
+      "warning": "Os modelos rodam localmente, então a qualidade e a velocidade dependem do seu computador. O Otter oferece recursos de equipe na nuvem que o Yogurt não tem."
+    },
+    {
+      "body": [
+        "O Clipy é um gravador de tela open source e nativo para IA. Ele tem extensão para o Chrome e apps para iPhone, iPad e Android, e usa o formato AREC para que agentes de IA consigam ver a sua tela.",
+        "Há também um plugin para o Claude Code: com o comando /watch, o agente assiste a um vídeo (arquivo local, YouTube, Loom ou X) e responde perguntas sobre ele. Segundo o projeto, legendas e transcrições são obtidas na sua máquina, sem conta nem login."
+      ],
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/clipy-recorder/clipy/releases/latest",
+        "features": [
+          "Gravador de tela open source",
+          "Agentes de IA assistem aos seus vídeos",
+          "Extensão para o Chrome",
+          "Apps para iPhone, iPad e Android",
+          "Plugin /watch para o Claude Code"
+        ],
+        "github": "https://github.com/clipy-recorder/clipy",
+        "license": "Apache 2.0",
+        "name": "Clipy",
+        "short": "CL",
+        "image": "assets/img/clipy-free.jpg"
+      },
+      "howto": [
+        "Instale a extensão do Chrome (a forma mais rápida de testar) ou baixe o app na página de releases.",
+        "Grave a tela, compartilhe o link e veja o vídeo ser analisado por IA.",
+        "Opcional: instale o plugin watch no Claude Code para os agentes assistirem a vídeos."
+      ],
+      "language": "Rust",
+      "paid": {
+        "name": "Loom Business",
+        "price": "US$ 18 por usuário/mês (plano mensal)",
+        "savings": "US$ 216 por usuário em 1 ano",
+        "url": "https://www.atlassian.com/software/loom/pricing",
+        "color": "#625DF5",
+        "short": "LO",
+        "features": [
+          "Gravação de tela e câmera com link para compartilhar",
+          "Edição básica e vídeos ilimitados",
+          "Plano gratuito com limites",
+          "Cobrança por usuário"
+        ],
+        "image": "assets/img/clipy-paid.webp"
+      },
+      "short": "Clipy vs Loom",
+      "slug": "clipy",
+      "stars": "~2.261",
+      "summary": "Gravador de tela open source feito para a era dos agentes: grave um bug, compartilhe o link e deixe o ChatGPT, o Claude ou o Codex assistirem ao vídeo — alternativa gratuita ao Loom.",
+      "tags": [],
+      "title": "Clipy — gravador de tela com IA, de graça, no lugar do Loom",
+      "warning": "O próprio projeto diz que o Clipy é grátis para começar: alguns recursos na nuvem podem ter plano pago. Confira no site antes de depender deles."
+    },
+    {
+      "body": [
+        "O Scarlet é um app de desktop para macOS, Windows e Linux. Ele remove ahns, silêncios e tomadas repetidas, ajusta o enquadramento e cria legendas em segundos, sem mexer no arquivo original.",
+        "Os agentes editam a lista de cortes e o Scarlet renderiza só os trechos que mudaram. Você conecta o seu plano do Claude Code, Codex ou Gemini, ou usa modelos locais (Ollama, LM Studio) e até um endpoint próprio."
+      ],
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/Forward-Future/scarlet/releases/latest",
+        "features": [
+          "Remove ahns, pausas e tomadas repetidas",
+          "Enquadramento e legendas automáticos",
+          "Seu vídeo original nunca é alterado",
+          "Usa Claude Code, Codex, Gemini ou modelos locais",
+          "macOS, Windows e Linux"
+        ],
+        "github": "https://github.com/Forward-Future/scarlet",
+        "license": "MIT",
+        "name": "Scarlet",
+        "short": "SC",
+        "image": "assets/img/scarlet-free.png"
+      },
+      "howto": [
+        "Baixe o Scarlet na página de releases do GitHub.",
+        "Na tela inicial, teste o projeto de exemplo ou conecte o seu plano de IA.",
+        "Importe o vídeo, deixe os agentes sugerirem os cortes e revise."
+      ],
+      "language": "TypeScript",
+      "paid": {
+        "name": "Descript Creator",
+        "price": "US$ 24/mês no plano anual (US$ 35 no mensal)",
+        "savings": "US$ 288 em 1 ano (plano anual)",
+        "url": "https://www.descript.com/pricing",
+        "color": "#1A1A2E",
+        "short": "DE",
+        "features": [
+          "Edição de vídeo a partir da transcrição",
+          "Remoção de vícios de fala com IA",
+          "Plano gratuito com limites",
+          "Cobrança por pessoa, por mês"
+        ],
+        "image": "assets/img/scarlet-paid.jpg"
+      },
+      "short": "Scarlet vs Descript",
+      "slug": "scarlet",
+      "stars": "~1.573",
+      "summary": "Editor de vídeo open source em que agentes de IA cuidam da parte chata (vícios de fala, pausas, retomadas, enquadramento e legendas) e você só toma as decisões criativas — alternativa gratuita ao Descript.",
+      "tags": [],
+      "title": "Scarlet — editor de vídeo com IA que corta os \"ahn\" por você, no lugar do Descript",
+      "warning": "Para a edição com IA você precisa de um plano de agente (Claude Code, Codex ou Gemini) ou de um modelo local — o app é grátis, mas esse acesso pode ter custo."
+    },
+    {
+      "body": [
+        "O Stream Tube desenha a interface na GPU e toca o vídeo com o libmpv, por isso abre rápido e rola suave mesmo com feeds grandes. Ele reproduz o stream direto, então os anúncios do YouTube nunca são carregados.",
+        "Os trechos de patrocínio dentro dos vídeos são pulados com o SponsorBlock, e há suporte a DeArrow e Return YouTube Dislike. O projeto também tem uma versão para Android, com histórico e inscrições sincronizados da sua conta."
+      ],
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/latest",
+        "features": [
+          "Sem anúncios, banners ou vídeos promovidos",
+          "SponsorBlock, DeArrow e Return YouTube Dislike",
+          "Interface nativa na GPU, sem Electron",
+          "Windows, Linux e Android",
+          "Sem rastreamento"
+        ],
+        "github": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+        "license": "MIT",
+        "name": "Stream Tube",
+        "short": "ST",
+        "image": "assets/img/streamtube-free.jpg"
+      },
+      "howto": [
+        "Baixe o Stream Tube na página de releases do GitHub (no Android, use o APK).",
+        "Instale e abra o app.",
+        "Entre com a sua conta para sincronizar inscrições e histórico, se quiser."
+      ],
+      "language": "Rust",
+      "paid": {
+        "name": "YouTube Premium",
+        "price": "US$ 15,99/mês nos EUA (US$ 159,99 no anual)",
+        "savings": "cerca de US$ 160 em 1 ano",
+        "url": "https://www.youtube.com/premium",
+        "color": "#CC0000",
+        "short": "YT",
+        "features": [
+          "Vídeos sem anúncios no YouTube oficial",
+          "Reprodução em segundo plano",
+          "Downloads para ver offline",
+          "YouTube Music Premium incluso"
+        ],
+        "image": "assets/img/streamtube-paid.png",
+        "image_fit": "contain"
+      },
+      "short": "Stream Tube vs YouTube Premium",
+      "slug": "streamtube",
+      "stars": "~2.692",
+      "summary": "Cliente nativo de YouTube para Windows, Linux e Android, sem navegador, sem anúncios e sem rastreamento, com SponsorBlock, DeArrow e Return YouTube Dislike embutidos.",
+      "tags": [],
+      "title": "Stream Tube — cliente de YouTube sem anúncios para PC e Android, no lugar do YouTube Premium",
+      "warning": "Não substitui todo o YouTube Premium (YouTube Music e downloads oficiais ficam de fora). Clientes não oficiais podem ir contra os Termos de Serviço do YouTube: use por sua conta e risco."
+    },
+    {
+      "body": [
+        "O Editroom reproduz 4K em tempo real, sem proxies nem travadas, e abre praticamente qualquer formato: iPhone, Canon, Sony, Nikon, Fuji e arquivos que o macOS não abre sozinho, como MXF, MKV e WebM.",
+        "Você também pode pedir o corte em linguagem natural ao Claude, ao ChatGPT ou ao próprio Mac. Como o código é aberto, dá para baixar o projeto do Xcode e adicionar ou remover recursos."
+      ],
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/robbietilton/Editroom/releases/latest",
+        "features": [
+          "4K em tempo real, sem proxies",
+          "Correção de cor, rampas de velocidade e transições",
+          "Mixagem de áudio e metas de volume",
+          "Abre MXF, MKV, WebM e formatos de câmeras",
+          "App de 7,5 MB para Mac"
+        ],
+        "github": "https://github.com/robbietilton/Editroom",
+        "license": "MIT",
+        "name": "Editroom",
+        "short": "ER",
+        "image": "assets/img/editroom-free.webp"
+      },
+      "howto": [
+        "Baixe o DMG na página de releases do GitHub.",
+        "Abra o DMG e arraste o Editroom para Aplicações.",
+        "Importe o vídeo e edite; o app verifica atualizações sozinho."
+      ],
+      "language": "Swift",
+      "paid": {
+        "name": "Final Cut Pro",
+        "price": "US$ 299,99 (compra única) ou US$ 12,99/mês",
+        "savings": "US$ 299,99 na compra única",
+        "url": "https://www.apple.com/final-cut-pro/",
+        "color": "#1D1D1F",
+        "short": "FC",
+        "features": [
+          "Editor profissional da Apple para Mac",
+          "Compra única ou assinatura mensal",
+          "Otimizado para Apple Silicon",
+          "Teste grátis de 30 dias"
+        ],
+        "image": "assets/img/editroom-paid.jpg"
+      },
+      "short": "Editroom vs Final Cut Pro",
+      "slug": "editroom",
+      "stars": "~2.315",
+      "summary": "Editor de vídeo open source para Mac com correção de cor, rampas de velocidade, mixagem de áudio e 4K em tempo real, em um app de apenas 7,5 MB — alternativa gratuita ao Final Cut Pro.",
+      "tags": [],
+      "title": "Editroom — editor de vídeo profissional para Mac, de graça, no lugar do Final Cut Pro",
+      "warning": "O Editroom é só para Mac e é um projeto jovem: o Final Cut Pro tem um ecossistema de plugins, efeitos e suporte oficial que ele ainda não tem."
+    },
+    {
+      "body": [
+        "O ShareX captura qualquer área da tela, grava vídeo ou GIF, anota capturas, extrai texto com OCR, lê QR codes e escolhe cores. Tudo pode ser disparado por atalhos e encadeado em fluxos personalizados.",
+        "Depois da captura, o app pode editar, salvar, copiar o link e enviar para o destino que você configurar. É leve, sem anúncios e com código aberto."
+      ],
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/ShareX/ShareX/releases/latest",
+        "features": [
+          "Captura de qualquer área, janela ou tela cheia",
+          "Grava vídeo e GIF",
+          "Anotações, OCR e leitor de QR code",
+          "Upload automático para vários destinos",
+          "Fluxos de trabalho por atalhos"
+        ],
+        "github": "https://github.com/ShareX/ShareX",
+        "license": "GPL-3.0",
+        "name": "ShareX",
+        "short": "SX",
+        "image": "assets/img/sharex-free.png"
+      },
+      "howto": [
+        "Baixe o ShareX na página de releases do GitHub (ou pela Microsoft Store / winget).",
+        "Instale e defina os atalhos de captura.",
+        "Configure o destino de upload e as tarefas pós-captura."
+      ],
+      "language": "C#",
+      "paid": {
+        "name": "Snagit",
+        "price": "R$ 119,90 por usuário/ano (preço no site do Brasil)",
+        "savings": "R$ 119,90 em 1 ano",
+        "url": "https://www.techsmith.com/snagit/",
+        "color": "#E8532B",
+        "short": "SN",
+        "features": [
+          "Captura de tela e gravação de vídeo",
+          "Editor de imagens com anotações",
+          "Licença anual por usuário",
+          "Suporte oficial da TechSmith"
+        ],
+        "image": "assets/img/sharex-paid.png"
+      },
+      "short": "ShareX vs Snagit",
+      "slug": "sharex",
+      "stars": "~41.988",
+      "summary": "Ferramenta gratuita e open source para Windows que captura a tela, grava vídeo e GIF, anota imagens, faz OCR e envia o resultado automaticamente — alternativa gratuita ao Snagit.",
+      "tags": [],
+      "title": "ShareX — captura de tela, gravação e upload automático, de graça, no lugar do Snagit",
+      "warning": "O ShareX é apenas para Windows e tem uma interface mais técnica que a do Snagit. Baixe só do GitHub ou dos canais oficiais."
+    },
+    {
+      "body": [
+        "O FluentCleaner foi inspirado no CCleaner de 2006, mas adaptado ao Windows de hoje: interface moderna (WinUI 3), minimalista e focada em limpar de verdade, sem \"mágica de registro\" e sem alarmismo.",
+        "Segundo o projeto, ele traz 4.126 regras de limpeza, usa os próprios manipuladores da Limpeza de Disco e do Sense de Armazenamento do Windows, carrega as regras em 0,3 segundo e não tem anúncios, telemetria nem botão Pro. Há ainda uma edição \"Classic\" de 1 MB para PCs antigos."
+      ],
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/builtbybel/FluentCleaner/releases/latest",
+        "features": [
+          "4.126 regras de limpeza embutidas",
+          "Mesmo tamanho que Configurações > Armazenamento",
+          "Sem anúncios, telemetria ou botão Pro",
+          "Edição Classic de 1 MB para PCs antigos",
+          "Windows 10 e 11"
+        ],
+        "github": "https://github.com/builtbybel/FluentCleaner",
+        "license": "MIT",
+        "name": "FluentCleaner",
+        "short": "FC",
+        "image": "assets/img/fluentcleaner-free.png"
+      },
+      "howto": [
+        "Baixe o FluentCleaner na página de releases do GitHub, na Microsoft Store ou pelo winget.",
+        "Abra o app e analise o que pode ser limpo.",
+        "Revise a lista e confirme a limpeza."
+      ],
+      "language": "C#",
+      "paid": {
+        "name": "CCleaner Professional",
+        "price": "R$ 79 (plano Pro, preço no site do Brasil)",
+        "savings": "R$ 79 na licença Pro",
+        "url": "https://www.ccleaner.com/ccleaner",
+        "color": "#C8102E",
+        "short": "CC",
+        "features": [
+          "Limpeza de lixo e privacidade",
+          "Atualização automática e em segundo plano",
+          "Plano grátis com avisos para assinar",
+          "Licença paga por PC"
+        ],
+        "image": "assets/img/fluentcleaner-paid.png"
+      },
+      "short": "FluentCleaner vs CCleaner",
+      "slug": "fluentcleaner",
+      "stars": "~8.138",
+      "summary": "Limpador para Windows 10 e 11 transparente, sem espionagem, sem anúncios e sem botão \"Pro\", com 4.126 regras de limpeza — alternativa gratuita ao CCleaner.",
+      "tags": [],
+      "title": "FluentCleaner — limpeza do Windows sem propaganda, de graça, no lugar do CCleaner",
+      "warning": "O projeto avisa que existem sites falsos de download. Os únicos canais oficiais são o GitHub (Releases), a Microsoft Store, builtbybel.github.io/FluentCleaner e o winget."
+    },
+    {
+      "body": [
+        "O PureMac faz limpeza, gerenciamento de apps, exploração de armazenamento e verificações do sistema. Antes de apagar qualquer coisa, ele mostra exatamente a seleção e pede confirmação.",
+        "A instalação é simples (Homebrew ou DMG assinado e notarizado, sem avisos do Gatekeeper), e há um modo de linha de comando com seleção de caches e navegação do armazenamento por tamanho."
+      ],
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/momenbasel/PureMac/releases/latest",
+        "features": [
+          "Limpeza, apps, armazenamento e checagens",
+          "Sem assinatura e sem telemetria",
+          "Instalação por Homebrew ou DMG notarizado",
+          "Confirma o que será apagado antes de limpar",
+          "Modo de linha de comando"
+        ],
+        "github": "https://github.com/momenbasel/PureMac",
+        "license": "MIT",
+        "name": "PureMac",
+        "short": "PM",
+        "image": "assets/img/puremac-free.png"
+      },
+      "howto": [
+        "Instale com brew install --cask puremac, ou baixe o DMG na página de releases.",
+        "Abra o PureMac e use o Smart Care para analisar o Mac.",
+        "Revise a seleção e confirme a limpeza."
+      ],
+      "language": "Swift",
+      "paid": {
+        "name": "CleanMyMac",
+        "price": "US$ 39,95/ano (1 Mac)",
+        "savings": "US$ 39,95 em 1 ano",
+        "url": "https://macpaw.com/cleanmymac",
+        "color": "#2D6BFF",
+        "short": "CM",
+        "features": [
+          "Limpeza de lixo e caches do macOS",
+          "Gerenciador de aplicativos",
+          "Assinatura anual por Mac",
+          "Promoções só no primeiro ano"
+        ],
+        "image": "assets/img/puremac-paid.jpg"
+      },
+      "short": "PureMac vs CleanMyMac",
+      "slug": "puremac",
+      "stars": "~8.404",
+      "summary": "App gratuito e open source para limpar o Mac, gerenciar aplicativos, explorar o armazenamento e checar o sistema — sem assinatura e sem telemetria. Alternativa ao CleanMyMac.",
+      "tags": [],
+      "title": "PureMac — limpeza e cuidado do Mac, de graça, no lugar do CleanMyMac",
+      "warning": "Limpadores apagam arquivos: confira sempre a lista antes de confirmar e mantenha o Time Machine em dia."
+    },
+    {
+      "body": [
+        "O Arcane 3.0 é um painel moderno para gerenciar Docker, com demo online para testar antes de instalar, documentação completa e SBOM público, que mostra transparência sobre as dependências.",
+        "O projeto também anunciou um beta de aplicativo para iOS e Android. O código é BSD-3-Clause e a comunidade participa por discussões no GitHub."
+      ],
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/getarcaneapp/arcane/releases/latest",
+        "features": [
+          "Interface moderna para Docker",
+          "Demo online para testar",
+          "Versão 3.0 recém-lançada",
+          "SBOM público para transparência",
+          "Beta de app para iOS e Android"
+        ],
+        "github": "https://github.com/getarcaneapp/arcane",
+        "license": "BSD-3-Clause",
+        "name": "Arcane",
+        "short": "AR",
+        "image": "assets/img/arcane-free.jpg"
+      },
+      "howto": [
+        "Abra a demo oficial para conhecer a interface.",
+        "Siga o guia de instalação na documentação do Arcane.",
+        "Conecte o Arcane ao seu Docker e gerencie containers, imagens e redes."
+      ],
+      "language": "Go",
+      "paid": {
+        "name": "Portainer Business (Starter)",
+        "price": "US$ 1.045/ano (5 nós)",
+        "savings": "US$ 1.045 em 1 ano",
+        "url": "https://www.portainer.io/pricing",
+        "color": "#13BEF9",
+        "short": "PO",
+        "features": [
+          "Edição Business com suporte oficial",
+          "Planos de 5, 10 ou 15 nós",
+          "Cobrança anual",
+          "Recursos pensados para equipes"
+        ],
+        "image": "assets/img/arcane-paid.jpg"
+      },
+      "short": "Arcane vs Portainer",
+      "slug": "arcane",
+      "stars": "~10.941",
+      "summary": "Interface moderna para gerenciar Docker, feita para qualquer pessoa e \"sempre gratuita\" — alternativa open source ao Portainer Business.",
+      "tags": [],
+      "title": "Arcane — gerenciador de Docker moderno, de graça, no lugar do Portainer Business",
+      "warning": "O Portainer Business tem recursos corporativos e suporte oficial pago. Se você precisa de controle de acesso avançado, auditoria ou SLA, compare os dois com cuidado."
+    },
+    {
+      "body": [
+        "O Uptime Kuma monitora HTTP(s), TCP, palavra-chave, consulta JSON, WebSocket, Ping, DNS, Push, servidores de jogo da Steam e containers Docker, com uma interface reativa e rápida.",
+        "Os alertas saem por Telegram, Discord, Gotify, Slack, Pushover, e-mail (SMTP) e mais de 90 serviços. É self-hosted: você instala no seu próprio servidor."
+      ],
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/louislam/uptime-kuma/releases/latest",
+        "features": [
+          "Monitora HTTP, TCP, DNS, ping, Docker e mais",
+          "Interface reativa e rápida",
+          "Alertas por mais de 90 serviços",
+          "Self-hosted, você controla os dados",
+          "Demo online para testar"
+        ],
+        "github": "https://github.com/louislam/uptime-kuma",
+        "license": "MIT",
+        "name": "Uptime Kuma",
+        "short": "UK",
+        "image": "assets/img/uptime-kuma-free.jpg"
+      },
+      "howto": [
+        "Experimente a demo oficial (dados apagados em 10 minutos).",
+        "Siga o guia de instalação do repositório no seu servidor ou VPS.",
+        "Adicione os monitores e configure os canais de notificação."
+      ],
+      "language": "JavaScript",
+      "paid": {
+        "name": "UptimeRobot Solo",
+        "price": "US$ 9/mês no plano anual (US$ 10 no mensal)",
+        "savings": "US$ 108 em 1 ano",
+        "url": "https://uptimerobot.com/pricing/",
+        "color": "#3BD671",
+        "short": "UR",
+        "features": [
+          "Monitoramento hospedado pelo fornecedor",
+          "Plano gratuito com limites",
+          "Planos Solo, Team e Scale",
+          "Páginas de status e alertas"
+        ],
+        "image": "assets/img/uptime-kuma-paid.jpg"
+      },
+      "short": "Uptime Kuma vs UptimeRobot",
+      "slug": "uptime-kuma",
+      "stars": "~95.379",
+      "summary": "Ferramenta self-hosted fácil de usar que monitora sites, servidores e containers e avisa por mais de 90 serviços de notificação — alternativa gratuita ao UptimeRobot.",
+      "tags": [],
+      "title": "Uptime Kuma — monitoramento de sites self-hosted, de graça, no lugar do UptimeRobot",
+      "warning": "Cuidado com sites falsos: o projeto avisa que uptimekuma.co não é o site oficial. Como é self-hosted, o monitor precisa de um servidor ligado 24 horas."
+    },
+    {
+      "body": [
+        "O Deskflow permite controlar vários computadores com um só teclado e um só mouse: basta mover o ponteiro até a borda da tela para \"pular\" para a outra máquina.",
+        "É um projeto de código aberto (GPL-2.0) em C++, mantido pela comunidade, com a mesma proposta do Synergy e sem licença para comprar."
+      ],
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/deskflow/deskflow/releases/latest",
+        "features": [
+          "Um teclado e um mouse para vários PCs",
+          "Windows, macOS e Linux",
+          "Código aberto e mantido pela comunidade",
+          "Sem licença nem limite de computadores"
+        ],
+        "github": "https://github.com/deskflow/deskflow",
+        "license": "GPL-2.0",
+        "name": "Deskflow",
+        "short": "DF"
+      },
+      "howto": [
+        "Baixe o Deskflow na página de releases do GitHub.",
+        "Instale nos computadores e defina qual deles é o servidor.",
+        "Posicione as telas na tela de configuração e mova o mouse entre elas."
+      ],
+      "language": "C++",
+      "paid": {
+        "name": "Synergy 3 Lite",
+        "price": "US$ 49 (pagamento único, até 3 computadores)",
+        "savings": "US$ 49 na compra única",
+        "url": "https://symless.com/synergy/purchase",
+        "color": "#FF6B00",
+        "short": "SY",
+        "features": [
+          "Controla até 3 computadores na rede local",
+          "Windows, macOS e Linux",
+          "Pagamento único, sem recorrência",
+          "Planos Plus (5) e Max (15 computadores)"
+        ],
+        "image": "assets/img/deskflow-paid.png"
+      },
+      "short": "Deskflow vs Synergy",
+      "slug": "deskflow",
+      "stars": "~32.365",
+      "summary": "Compartilhe um único teclado e mouse entre vários computadores com Windows, macOS e Linux — alternativa gratuita e open source ao Synergy.",
+      "tags": [],
+      "title": "Deskflow — um teclado e um mouse para vários computadores, de graça, no lugar do Synergy",
+      "warning": "Os computadores precisam estar na mesma rede. Em macOS e Wayland podem ser necessárias permissões de acessibilidade extras."
+    },
+    {
+      "body": [
+        "O Stats mostra na barra de menus do macOS o uso de CPU, memória, disco, rede, bateria e sensores, cada um em seu próprio módulo, com gráficos e popups detalhados.",
+        "A instalação é por DMG ou Homebrew (brew install stats). Há também um modo \"headless\" por SSH e um módulo Remote opcional, que transmite métricas para uma conta System Stats."
+      ],
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/exelban/Stats/releases/latest",
+        "features": [
+          "CPU, memória, disco, rede, bateria e sensores",
+          "Módulos ativáveis um a um",
+          "Instalação por DMG ou Homebrew",
+          "Modo headless por SSH (opcional)",
+          "Sem pagar licença"
+        ],
+        "github": "https://github.com/exelban/Stats",
+        "license": "MIT",
+        "name": "Stats",
+        "short": "SM"
+      },
+      "howto": [
+        "Instale com brew install stats, ou baixe o Stats.dmg na página de releases.",
+        "Mova o app para a pasta Aplicativos.",
+        "Ative os módulos que quiser nas configurações."
+      ],
+      "language": "Swift",
+      "paid": {
+        "name": "iStat Menus 7",
+        "price": "US$ 11,99 (licença única, App Store)",
+        "savings": "US$ 11,99 na compra única",
+        "url": "https://bjango.com/mac/istatmenus/",
+        "color": "#0A84FF",
+        "short": "IS",
+        "features": [
+          "Monitor de sistema na barra de menus",
+          "Licença única, upgrades pagos entre versões",
+          "Teste de 14 dias",
+          "Também disponível no Setapp"
+        ],
+        "image": "assets/img/stats-paid.jpg"
+      },
+      "short": "Stats vs iStat Menus",
+      "slug": "stats",
+      "stars": "~43.935",
+      "summary": "Monitor de sistema para a barra de menus do macOS, gratuito e open source — alternativa ao iStat Menus.",
+      "tags": [],
+      "title": "Stats — monitor do sistema na barra de menus do Mac, de graça, no lugar do iStat Menus",
+      "warning": "O módulo Remote é opcional e envia métricas para uma conta System Stats: deixe desativado se quiser tudo 100% local."
+    },
+    {
+      "body": [
+        "O OrcaSlicer gera o G-code para impressoras 3D (Bambu, Prusa, Voron, VzBot, RatRig, Creality e outras), com fatiamento rápido, geração inteligente de suportes e foco em impressões precisas.",
+        "É um projeto de código aberto (AGPL-3.0) com comunidade ativa no Discord. O Simplify3D, por outro lado, hoje é vendido por assinatura."
+      ],
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/OrcaSlicer/OrcaSlicer/releases/latest",
+        "features": [
+          "Fatiamento rápido",
+          "Geração inteligente de suportes",
+          "Compatível com Bambu, Prusa, Voron, Creality e mais",
+          "Código aberto e comunidade ativa",
+          "Windows, macOS e Linux"
+        ],
+        "github": "https://github.com/OrcaSlicer/OrcaSlicer",
+        "license": "AGPL-3.0",
+        "name": "OrcaSlicer",
+        "short": "OS",
+        "image": "assets/img/orcaslicer-free.jpg"
+      },
+      "howto": [
+        "Baixe o OrcaSlicer em orcaslicer.com ou na página de releases do GitHub.",
+        "Escolha o perfil da sua impressora e do filamento.",
+        "Importe o modelo 3D, fatie e envie o G-code."
+      ],
+      "language": "C++",
+      "paid": {
+        "name": "Simplify3D",
+        "price": "US$ 129/ano (US$ 10,75/mês, cobrança anual)",
+        "savings": "US$ 129 em 1 ano",
+        "url": "https://www.simplify3d.com/",
+        "color": "#0F3C4C",
+        "short": "S3",
+        "features": [
+          "Fatiador profissional para impressão 3D",
+          "Licença por usuário",
+          "Cobrança anual",
+          "Simulação de máquina na versão 6"
+        ],
+        "image": "assets/img/orcaslicer-paid.png"
+      },
+      "short": "OrcaSlicer vs Simplify3D",
+      "slug": "orcaslicer",
+      "stars": "~16.833",
+      "summary": "Fatiador open source para impressoras 3D, com fatiamento rápido, suportes inteligentes e ampla compatibilidade com impressoras — alternativa gratuita ao Simplify3D.",
+      "tags": [],
+      "title": "OrcaSlicer — fatiador de impressão 3D de ponta, de graça, no lugar do Simplify3D",
+      "warning": "Existem sites falsos que imitam o OrcaSlicer (como orca-slicer[.]com e orcaslicer[.]net). O único site oficial é www.orcaslicer.com."
+    },
+    {
+      "body": [
+        "O Godot é um motor de jogos completo, com interface unificada para criar jogos 2D e 3D. Os jogos podem ser exportados com um clique para Linux, macOS, Windows, Android, iOS, Web e consoles.",
+        "Ele é gratuito, open source e sob a licença MIT: sem royalties, sem condições. Os jogos e até o código do motor são seus, e o desenvolvimento é independente e comunitário."
+      ],
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/godotengine/godot/releases/latest",
+        "features": [
+          "Motor 2D e 3D completo",
+          "Exporta para desktop, mobile, Web e consoles",
+          "Licença MIT, sem royalties",
+          "Desenvolvimento independente e comunitário",
+          "Mais de 121 mil estrelas no GitHub"
+        ],
+        "github": "https://github.com/godotengine/godot",
+        "license": "MIT",
+        "name": "Godot",
+        "short": "GD",
+        "image": "assets/img/godot-free.jpg"
+      },
+      "howto": [
+        "Baixe o Godot na página de releases do GitHub ou em godotengine.org.",
+        "Abra o editor e crie um novo projeto 2D ou 3D.",
+        "Exporte o jogo para a plataforma desejada."
+      ],
+      "language": "C++",
+      "paid": {
+        "name": "Unity Pro",
+        "price": "US$ 2.310/ano por assento (US$ 210/mês)",
+        "savings": "US$ 2.310 por assento em 1 ano",
+        "url": "https://unity.com/pricing",
+        "color": "#222C37",
+        "short": "UN",
+        "features": [
+          "Motor de jogos 2D e 3D profissional",
+          "Plano por assento",
+          "Exigido por empresas com mais de US$ 200 mil de receita ou investimento",
+          "Suporte e ecossistema da Unity"
+        ],
+        "image": "assets/img/godot-paid.png"
+      },
+      "short": "Godot vs Unity Pro",
+      "slug": "godot",
+      "stars": "~121.840",
+      "summary": "Motor de jogos 2D e 3D multiplataforma, 100% gratuito e open source (MIT), sem royalties — alternativa ao Unity Pro, que custa US$ 2.310 por assento ao ano.",
+      "tags": [],
+      "title": "Godot — motor de jogos 2D e 3D sem royalties, de graça, no lugar do Unity Pro",
+      "warning": "Migrar um projeto do Unity para o Godot exige recriar cenas e scripts. O Unity tem um ecossistema maior de assets e suporte oficial a algumas plataformas."
+    },
+    {
+      "body": [
+        "O Sunshine transforma o seu PC em um servidor de cloud gaming: você joga em qualquer dispositivo com um cliente Moonlight. Ele usa codificação por hardware (AMD, Intel e Nvidia) e também tem codificação por software.",
+        "Há uma interface web para configurar e parear clientes, e a documentação oficial está no Read the Docs."
+      ],
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/SunshineStream/Sunshine/releases/latest",
+        "features": [
+          "Streaming de jogos de baixa latência",
+          "Codificação por hardware AMD, Intel e Nvidia",
+          "Interface web para configurar e parear",
+          "Funciona com qualquer cliente Moonlight",
+          "Windows, Linux e macOS"
+        ],
+        "github": "https://github.com/SunshineStream/Sunshine",
+        "license": "GPL-3.0",
+        "name": "Sunshine",
+        "short": "SS"
+      },
+      "howto": [
+        "Baixe o Sunshine na página de releases do GitHub.",
+        "Instale no PC que roda os jogos e abra a interface web.",
+        "Instale o Moonlight no outro dispositivo e faça o pareamento."
+      ],
+      "language": "C++",
+      "paid": {
+        "name": "Parsec Warp",
+        "price": "US$ 8,33/mês no plano anual (US$ 9,99 no mensal)",
+        "savings": "US$ 100 em 1 ano (plano anual)",
+        "url": "https://parsec.app/pricing",
+        "color": "#6C4DFF",
+        "short": "PA",
+        "features": [
+          "Streaming de desktop e jogos com baixa latência",
+          "Uso pessoal gratuito com limites",
+          "Plano Warp para indivíduos",
+          "Planos Teams e Enterprise"
+        ],
+        "image": "assets/img/sunshine-paid.png"
+      },
+      "short": "Sunshine vs Parsec",
+      "slug": "sunshine",
+      "stars": "~44.625",
+      "summary": "Servidor self-hosted de streaming de jogos para o Moonlight, com baixa latência e suporte a GPUs AMD, Intel e Nvidia — alternativa gratuita ao Parsec.",
+      "tags": [],
+      "title": "Sunshine — streaming de jogos self-hosted, de graça, no lugar do Parsec",
+      "warning": "Fora de casa você precisa configurar a rede (portas ou VPN): o Sunshine não tem um serviço de conexão gerenciado como o do Parsec."
+    },
+    {
+      "body": [
+        "O RustDesk é um app de acesso remoto open source escrito em Rust, que permite montar o seu próprio servidor em vez de depender de um terceiro. O projeto é multilíngue e tem versões para vários sistemas.",
+        "O README traz um aviso de uso indevido: os desenvolvedores não apoiam nenhum uso antiético ou ilegal, como acesso não autorizado ou invasão de privacidade."
+      ],
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/rustdesk/rustdesk/releases/latest",
+        "features": [
+          "Acesso remoto open source",
+          "Servidor próprio (auto-hospedado)",
+          "Escrito em Rust",
+          "Multiplataforma",
+          "Mais de 134 mil estrelas no GitHub"
+        ],
+        "github": "https://github.com/rustdesk/rustdesk",
+        "license": "AGPL-3.0",
+        "name": "RustDesk",
+        "short": "RD",
+        "image": "assets/img/rustdesk-free.png"
+      },
+      "howto": [
+        "Baixe o RustDesk na página de releases do GitHub ou em rustdesk.com.",
+        "Instale nos dois computadores e anote o ID e a senha.",
+        "Para mais privacidade, configure o seu próprio servidor (Docker)."
+      ],
+      "language": "Rust",
+      "paid": {
+        "name": "Splashtop Solo",
+        "price": "US$ 6/mês (US$ 72 por ano)",
+        "savings": "US$ 72 em 1 ano",
+        "url": "https://www.splashtop.com/pricing",
+        "color": "#0072CE",
+        "short": "SP",
+        "features": [
+          "Acesso remoto para uso pessoal",
+          "Cobrança anual",
+          "Planos Pro e Performance para equipes",
+          "Suporte oficial"
+        ],
+        "image": "assets/img/rustdesk-paid.png"
+      },
+      "short": "RustDesk vs Splashtop",
+      "slug": "rustdesk",
+      "stars": "~134.265",
+      "summary": "Aplicativo de área de trabalho remota open source, que pode ser auto-hospedado — alternativa gratuita ao Splashtop, TeamViewer e AnyDesk.",
+      "tags": [],
+      "title": "RustDesk — acesso remoto com servidor próprio, de graça, no lugar do Splashtop",
+      "warning": "Golpistas usam programas de acesso remoto para fraudes: nunca instale ou dê acesso a quem você não conhece, e baixe só do site ou do GitHub oficial."
+    },
+    {
+      "body": [
+        "O Netdata monitora servidores e infraestrutura em tempo real, com métricas e visualizações por segundo. A implantação é imediata, sem configuração complexa, e a promessa é de baixo uso de recursos.",
+        "Ele usa aprendizado de máquina para detectar anomalias, prever problemas e automatizar análises. O agente é open source sob a licença GPL-3.0."
+      ],
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/netdata/netdata/releases/latest",
+        "features": [
+          "Métricas por segundo em tempo real",
+          "Zero configuração",
+          "Detecção de anomalias com ML",
+          "Baixo uso de recursos",
+          "Mais de 81 mil estrelas no GitHub"
+        ],
+        "github": "https://github.com/netdata/netdata",
+        "license": "GPL-3.0",
+        "name": "Netdata",
+        "short": "ND",
+        "image": "assets/img/netdata-free.png"
+      },
+      "howto": [
+        "Siga o guia de instalação na documentação do Netdata (um comando por servidor).",
+        "Abra o painel local do agente para ver as métricas.",
+        "Opcional: conecte o Netdata Cloud para ver vários servidores juntos."
+      ],
+      "language": "Go",
+      "paid": {
+        "name": "Datadog Infrastructure Pro",
+        "price": "US$ 15 por host/mês (anual; US$ 18 no mensal)",
+        "savings": "US$ 180 por host em 1 ano",
+        "url": "https://www.datadoghq.com/pricing/list/",
+        "color": "#632CA6",
+        "short": "DD",
+        "features": [
+          "Monitoramento de infraestrutura na nuvem",
+          "Cobrança por host, por mês",
+          "Muitos produtos extras cobrados à parte",
+          "Plano anual mais barato que o mensal"
+        ],
+        "image": "assets/img/netdata-paid.png"
+      },
+      "short": "Netdata vs Datadog",
+      "slug": "netdata",
+      "stars": "~81.845",
+      "summary": "Plataforma open source de monitoramento de infraestrutura com métricas por segundo, zero configuração e detecção de anomalias por aprendizado de máquina — alternativa gratuita ao Datadog.",
+      "tags": [],
+      "title": "Netdata — monitoramento em tempo real, de graça, no lugar do Datadog",
+      "warning": "O agente é gratuito e open source, mas o Netdata Cloud tem planos pagos para equipes. O Datadog cobre também logs e APM, que exigem outras ferramentas no Netdata."
+    },
+    {
+      "body": [
+        "O Hex transcreve a sua voz no próprio dispositivo e cola o texto no app em que você estiver. Na primeira execução ele baixa um modelo de fala e, depois disso, nada sai da sua máquina.",
+        "Dá para ditar segurando o atalho ou no modo toque para iniciar e parar. O histórico guarda os ditados por 7 dias e os passos de saída permitem substituir palavras e aplicar limpezas ou seus próprios scripts."
+      ],
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/anomalyco/hex/releases/latest",
+        "features": [
+          "Segure o atalho, fale e o texto é colado",
+          "Transcrição no seu dispositivo",
+          "Histórico de 7 dias, pesquisável",
+          "Passos de saída: substituições e scripts",
+          "Mac, Windows e Linux"
+        ],
+        "github": "https://github.com/anomalyco/hex",
+        "license": "MIT",
+        "name": "Hex",
+        "short": "HX",
+        "image": "assets/img/hex-free.png"
+      },
+      "howto": [
+        "Baixe o Hex na página de releases do GitHub.",
+        "Na primeira execução, deixe o app baixar o modelo de fala.",
+        "Segure o atalho, fale e solte para colar o texto."
+      ],
+      "language": "Rust",
+      "paid": {
+        "name": "Wispr Flow Pro",
+        "price": "US$ 12/mês no plano anual (US$ 15 no mensal)",
+        "savings": "US$ 144 em 1 ano (plano anual)",
+        "url": "https://wisprflow.ai/pricing",
+        "color": "#111111",
+        "short": "WF",
+        "features": [
+          "Ditado por voz com IA para vários apps",
+          "Plano gratuito com limites",
+          "Plano Pro por pessoa",
+          "Planos para equipes"
+        ],
+        "image": "assets/img/hex-paid.jpg"
+      },
+      "short": "Hex vs Wispr Flow",
+      "slug": "hex",
+      "stars": "~10.105",
+      "summary": "Segure um atalho, fale e o texto é colado onde estiver o cursor: ditado por voz que roda no seu dispositivo — alternativa gratuita ao Wispr Flow.",
+      "tags": [],
+      "title": "Hex — ditado por voz local para Mac, Windows e Linux, de graça, no lugar do Wispr Flow",
+      "warning": "A qualidade da transcrição depende do modelo local e do seu computador, e o Hex não tem os recursos de equipe e nuvem do Wispr Flow."
+    },
+    {
+      "body": [
+        "O Infisical centraliza os segredos e configurações da aplicação em todos os ambientes, com versionamento, rotação e prevenção de vazamentos. Também cobre certificados, chaves, acesso privilegiado (PAM) e o acesso de agentes de IA.",
+        "Pode ser usado na nuvem do Infisical ou auto-hospedado. A missão do projeto é tornar a segurança mais acessível a todos, não só às equipes de segurança."
+      ],
+      "category": "Segurança",
+      "category_slug": "seguranca",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/Infisical/infisical/releases/latest",
+        "features": [
+          "Gestão de segredos com versionamento e rotação",
+          "Certificados, chaves e acesso privilegiado",
+          "Acesso seguro para agentes de IA",
+          "Auto-hospedado ou na nuvem",
+          "Mais de 33 mil estrelas no GitHub"
+        ],
+        "github": "https://github.com/Infisical/infisical",
+        "license": "MIT (núcleo) + recursos Enterprise pagos",
+        "name": "Infisical",
+        "short": "IN",
+        "image": "assets/img/infisical-free.jpg"
+      },
+      "howto": [
+        "Escolha entre a nuvem do Infisical e a auto-hospedagem (guia na documentação).",
+        "Crie um projeto e importe os segredos de cada ambiente.",
+        "Integre o Infisical à sua aplicação ou pipeline de CI/CD."
+      ],
+      "language": "TypeScript",
+      "paid": {
+        "name": "Doppler Team",
+        "price": "US$ 21/mês por usuário",
+        "savings": "US$ 252 por usuário em 1 ano",
+        "url": "https://www.doppler.com/pricing",
+        "color": "#2B3F6C",
+        "short": "DO",
+        "features": [
+          "Gestão de segredos na nuvem",
+          "Plano gratuito para até 3 usuários",
+          "Plano Team por usuário",
+          "Funções extras cobradas por assento"
+        ],
+        "image": "assets/img/infisical-paid.jpg"
+      },
+      "short": "Infisical vs Doppler",
+      "slug": "infisical",
+      "stars": "~33.487",
+      "summary": "Plataforma open source de infraestrutura de segurança para gerenciar segredos, certificados, chaves, acesso privilegiado e acesso de agentes de IA — alternativa ao Doppler.",
+      "tags": [],
+      "title": "Infisical — gestão de segredos e certificados open source, no lugar do Doppler",
+      "warning": "O Infisical é open core: o núcleo é MIT, mas alguns recursos Enterprise ficam em licença comercial. Confira o que você precisa antes de migrar."
+    },
+    {
+      "body": [
+        "O Roomy vai além de arquivos temporários e da Lixeira: ele procura caches de shaders da GPU, caches de apps (Discord, Spotify, VS Code, Slack, Teams, npm, pip, Yarn, NuGet), restos do Windows Update e até jogos esquecidos da Steam.",
+        "Para cada item, ele explica o que é, por que está lá e se é seguro apagar antes de você tocar em qualquer coisa. O projeto foi criado em novembro de 2026 e ainda está nas versões iniciais."
+      ],
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "featured": false,
+      "free": {
+        "download": "https://github.com/krezio/roomy/releases/latest",
+        "features": [
+          "Explica o que é cada item e se é seguro",
+          "Caches de GPU, apps e Windows Update",
+          "Limpeza segura com um clique",
+          "Gratuito, offline e open source",
+          "Windows 10 e 11"
+        ],
+        "github": "https://github.com/krezio/roomy",
+        "license": "MIT",
+        "name": "Roomy",
+        "short": "RM"
+      },
+      "howto": [
+        "Baixe o Roomy na página de releases do GitHub.",
+        "Execute o app e deixe-o analisar o disco C:.",
+        "Leia as explicações e limpe só o que estiver marcado como seguro."
+      ],
+      "language": "C#",
+      "paid": {
+        "name": "TreeSize",
+        "price": "US$ 25,20 por usuário/ano (plano para usuários avançados)",
+        "savings": "US$ 25,20 em 1 ano",
+        "url": "https://www.jam-software.com/treesize",
+        "color": "#1F7A3F",
+        "short": "TS",
+        "features": [
+          "Análise de espaço em disco",
+          "Versão gratuita para uso pessoal não comercial",
+          "Planos pagos por usuário, por ano",
+          "Recursos de relatório para TI"
+        ],
+        "image": "assets/img/roomy-paid.jpg"
+      },
+      "short": "Roomy vs TreeSize",
+      "slug": "roomy",
+      "stars": "~1.281",
+      "summary": "App gratuito, offline e open source para Windows que mostra em linguagem simples o que está ocupando o disco C: e limpa o que é seguro com um clique — alternativa ao TreeSize.",
+      "tags": [],
+      "title": "Roomy — recupere espaço no Windows com explicações claras, de graça, no lugar do TreeSize",
+      "warning": "O Roomy é um projeto novo (versão 0.1.x): revise cada item antes de limpar e mantenha backup do que for importante."
     }
   ],
   "site": {
