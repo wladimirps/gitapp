@@ -212,6 +212,7 @@ def trending(posts):
 
 def vs_card(p, big=False):
     paid, free = p["paid"], p["free"]
+    pre = "" if paid["price"].lower().startswith("a partir de") else "A partir de"
     paid_lis = "".join(f"<li>{esc(x)}</li>" for x in paid["features"])
     free_lis = "".join(f"<li>{esc(x)}</li>" for x in free["features"])
     title = p["title"]
@@ -229,7 +230,7 @@ def vs_card(p, big=False):
     <h2>{esc(paid["name"])}</h2>
     <div class="role">Aplicativo original — versão paga</div>
     <ul>{paid_lis}</ul>
-    <div class="price-line"><span class="from">A partir de</span><span class="price">{esc(paid["price"])}</span></div>
+    <div class="price-line"><span class="from">{pre}</span><span class="price">{esc(paid["price"])}</span></div>
     <div class="vs-actions"><a class="btn btn-paid" href="{esc(paid["url"])}" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
   </div>
   <div class="vs-badge">VS</div>
@@ -284,7 +285,12 @@ document.addEventListener('DOMContentLoaded', function () {
 """
 
 
-def page(title, desc, active, body, extra_head=""):
+def page(title, desc, active, body, extra_head="", og_image=None):
+    og = ""
+    if og_image:
+        og = (f'<meta property="og:image" content="{esc(og_image)}">\n'
+              f'<meta name="twitter:card" content="summary_large_image">\n'
+              f'<meta name="twitter:image" content="{esc(og_image)}">\n')
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -292,7 +298,9 @@ def page(title, desc, active, body, extra_head=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+{og}<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/style.css">
 {extra_head}
 </head>
@@ -522,6 +530,10 @@ def build():
         if len(related) < 3:
             related += [x for x in posts if x["slug"] != p["slug"] and x not in related][:3 - len(related)]
         rel_cards = "".join(post_card(x) for x in related)
+        img = p.get("image")
+        hero_img = (f'<img class="post-hero-img" src="/{esc(img)}" alt="{esc(p["short"])} — comparativo">'
+                    if img else "")
+        og_image = (DOMAIN + "/" + img) if img else None
         body = f"""
 <div class="post-head">
 <span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">{esc(p["category"])}</span>
@@ -529,6 +541,7 @@ def build():
 <p class="lede">{esc(p["summary"])}</p>
 <p style="color:var(--muted-2);font-size:13.5px">Publicado em {esc(p["date"])} · Linguagem: {esc(p["language"])} · <a href="{esc(free["github"])}" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
 </div>
+{hero_img}
 <section class="hero" style="margin-bottom:0">{vs_card(p)}</section>
 {facts}
 <div class="prose">
@@ -548,7 +561,8 @@ def build():
 <div class="grid">{rel_cards}</div></div>
 """
         write(os.path.join(DIST, "comparativo", p["slug"], "index.html"),
-              page(f'{p["title"]} — GitApp', p["summary"], "/comparativos/", body))
+              page(f'{p["title"]} — GitApp', p["summary"], "/comparativos/", body,
+                   og_image=og_image))
 
     # ---- posts.json (índice de busca) ----
     index = [{"slug": p["slug"], "title": p["title"], "short": p["short"],

@@ -379,3 +379,6 @@ footer .f-grid { display: flex; gap: 30px; flex-wrap: wrap; justify-content: spa
 footer nav a { color: var(--muted); margin-right: 14px; font-weight: 600; }
 footer nav a:hover { color: var(--green); }
 footer .fine { margin-top: 18px; font-size: 12.5px; color: var(--muted-2); max-width: 720px; }
+
+/* ---------- imagem de capa do post (gerada pela rotina diária) ---------- */
+.post-hero-img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border-strong); display: block; margin: 4px 0 22px; }
