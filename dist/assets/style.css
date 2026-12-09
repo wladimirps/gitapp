@@ -303,39 +303,12 @@ img, svg { display: block; }
 .tips p, .tips li { color: var(--prose); }
 .empty { color: var(--muted); padding: 30px 0; text-align: center; }
 
-/* ---------- listagem clara (estilo da referência 2) ---------- */
-.layout.light {
-  background: #ffffff;
-  border-radius: 22px;
-  padding: 22px;
-  color: #11181f;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
-}
-.layout.light .page-head h1 { color: #0b0f13; }
-.layout.light .page-head p { color: #4b5a66; }
-.layout.light .section-head h2 { color: #0b0f13; }
-.light .card {
-  background: #ffffff;
-  border: 1px solid #e3e8ec;
-  box-shadow: 0 6px 22px rgba(10, 20, 30, .08);
-  padding: 0;
-  overflow: hidden;
-  gap: 0;
-}
-.light .card:hover { border-color: rgba(110, 231, 0, .7); box-shadow: 0 10px 28px rgba(110, 231, 0, .18); }
-.light .card .card-body { padding: 16px 18px 14px; }
-.card-body { display: flex; flex-direction: column; gap: 10px; flex: 1; }
-.card { overflow: hidden; }
-.card .banner { margin: -18px -18px 0; }
-.light .card .banner { margin: 0; }
-.light .card h3 { text-transform: uppercase; font-size: 17.5px; }
-.light .card h3 a { color: #0b0f13; }
-.light .card h3 a:hover { color: #3f9e00; }
-.light .card p { color: #4b5a66; }
-.light .card .byline { color: #7a8894; font-size: 13px; }
-.light .card .vs-line { color: #33414d; border-top-color: #e3e8ec; }
-.light .card .vs-line .save { color: #7a8894; }
-.light .card .links .btn-ghost { color: #2f7b00; border-color: rgba(63, 158, 0, .5); }
+/* ---------- cards da listagem (dark) ---------- */
+.card { padding: 0; gap: 0; overflow: hidden; box-shadow: 0 8px 28px rgba(0, 0, 0, .35); }
+.card:hover { box-shadow: 0 0 0 1px rgba(182, 255, 0, .3), 0 12px 34px rgba(182, 255, 0, .12); }
+.card .card-body { padding: 16px 18px 14px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.card h3 { text-transform: uppercase; font-size: 17.5px; }
+.card .byline { color: var(--muted-2); font-size: 13px; }
 
 /* banner comparativo do card */
 .banner { display: flex; position: relative; text-decoration: none; }
@@ -368,12 +341,12 @@ img, svg { display: block; }
 
 /* botão LEIA MAIS */
 .btn-leia {
-  background: #0b0f13; color: #fff; border-radius: 8px;
+  background: var(--green); color: #111315; border-radius: 10px;
   font-size: 14px; letter-spacing: .06em; text-transform: uppercase;
-  padding: 11px 18px; justify-content: center;
+  padding: 11px 18px; justify-content: center; box-shadow: 0 0 18px rgba(182, 255, 0, .3);
 }
-.btn-leia:hover { background: #1a222a; filter: none; }
-.btn-leia img { width: 20px; height: 20px; }
+.btn-leia:hover { filter: brightness(1.08); }
+.btn-leia img { width: 20px; height: 20px; border-radius: 5px; }
 
 /* compartilhar */
 .share {
@@ -384,27 +357,7 @@ img, svg { display: block; }
 .share-icons { display: flex; gap: 14px; align-items: center; }
 .share-icons a { color: var(--muted); display: flex; }
 .share-icons a:hover { color: var(--green-ink); text-decoration: none; }
-.light .share { border-top-color: #e3e8ec; }
-.light .share > span { color: #8a97a3; }
-.light .share-icons a { color: #5b6b78; }
-.light .share-icons a:hover { color: #3f9e00; }
 .post-head + .hero .share, .prose .share { margin-top: 18px; }
-
-/* barra lateral clara */
-.light .sidebar-box {
-  background: #ffffff; border: 1px solid #e3e8ec; color: #11181f;
-  box-shadow: 0 6px 22px rgba(10, 20, 30, .06);
-}
-.light .sidebar-box h3 { color: #0b0f13; }
-.light .cat-list li { border-bottom-color: #eef1f3; }
-.light .cat-list a { color: #22303c; }
-.light .cat-list a:hover { color: #3f9e00; }
-.light .cat-list .count { background: #eef1f3; color: #5b6b78; }
-.light .pick { border-bottom-color: #eef1f3; }
-.light .pick a { color: #0b0f13; }
-.light .pick a:hover { color: #3f9e00; }
-.light .pick .why { color: #7a8894; }
-.light .pick .thumb { background: linear-gradient(140deg, #e9f9d2, #c9f29a); border-color: rgba(63, 158, 0, .4); color: #2f7b00; }
 
 /* card escuro (página do post) mantém o estilo */
 .card h3 { text-transform: uppercase; }
@@ -431,7 +384,6 @@ html[data-theme="light"] .theme-toggle .icon-sun { display: block; }
 html[data-theme="light"] .theme-toggle .icon-moon { display: none; }
 
 /* ---------- ajustes do tema claro ---------- */
-html[data-theme="light"] .layout.light { box-shadow: 0 10px 30px rgba(17, 19, 21, .08); }
 html[data-theme="light"] .warning { color: #7a5200; }
 html[data-theme="light"] .hero,
 html[data-theme="light"] .sidebar-box { box-shadow: 0 10px 30px rgba(17, 19, 21, .08); }
