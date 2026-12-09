@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "wsm",
+    "title": "WSM — rode apps de Mac no Windows, sem alugar um Mac na nuvem",
+    "short": "WSM vs MacinCloud",
+    "category": "Utilitários",
+    "free": "WSM",
+    "paid": "MacinCloud Managed Server",
+    "url": "/comparativo/wsm/"
+  },
+  {
+    "slug": "vphone-windows",
+    "title": "vphone-windows — um iPhone inteiro no Windows, sem pagar por minuto na nuvem",
+    "short": "vphone-windows vs Appetize",
+    "category": "Utilitários",
+    "free": "vphone-windows",
+    "paid": "Appetize.io Starter",
+    "url": "/comparativo/vphone-windows/"
+  },
+  {
+    "slug": "tailremote",
+    "title": "TailRemote — acesso remoto de 0,4 MB no navegador, no lugar do TeamViewer",
+    "short": "TailRemote vs TeamViewer",
+    "category": "Utilitários",
+    "free": "TailRemote",
+    "paid": "TeamViewer Business",
+    "url": "/comparativo/tailremote/"
+  },
+  {
+    "slug": "zword",
+    "title": "Zword — engenharia reversa com IA, de graça, no lugar do IDA Pro",
+    "short": "Zword vs IDA Pro",
+    "category": "Desenvolvimento",
+    "free": "Zword",
+    "paid": "IDA Pro Essential",
+    "url": "/comparativo/zword/"
+  },
+  {
+    "slug": "zapflow-os",
+    "title": "ZapFlow OS — seu WhatsApp virou CRM, sem mensalidade",
+    "short": "ZapFlow OS vs Kommo",
+    "category": "Produtividade",
+    "free": "ZapFlow OS",
+    "paid": "Kommo Base",
+    "url": "/comparativo/zapflow-os/"
+  },
+  {
+    "slug": "wasmdroid",
+    "title": "Wasmdroid — um celular Android 17 inteiro dentro da aba do navegador",
+    "short": "Wasmdroid vs Genymotion",
+    "category": "Utilitários",
+    "free": "Wasmdroid",
+    "paid": "Genymotion SaaS Unlimited",
+    "url": "/comparativo/wasmdroid/"
+  },
+  {
+    "slug": "sculta",
+    "title": "Sculta — modelagem 3D em Rust que substitui o Blender sem cabeça",
+    "short": "Sculta vs Fusion 360",
+    "category": "Multimídia",
+    "free": "Sculta",
+    "paid": "Autodesk Fusion 360",
+    "url": "/comparativo/sculta/"
+  },
+  {
+    "slug": "rustorizer",
+    "title": "Rustorizer — transforme imagem em SVG editável, grátis, no terminal ou no navegador",
+    "short": "Rustorizer vs Vector Magic",
+    "category": "Multimídia",
+    "free": "Rustorizer",
+    "paid": "Vector Magic Online",
+    "url": "/comparativo/rustorizer/"
+  },
+  {
+    "slug": "openboard",
+    "title": "OpenBoard — gerenciador de projetos nativo para Mac, sem conta e sem nuvem",
+    "short": "OpenBoard vs Things 3",
+    "category": "Produtividade",
+    "free": "OpenBoard",
+    "paid": "Things 3",
+    "url": "/comparativo/openboard/"
+  },
+  {
+    "slug": "mrnote",
+    "title": "MRNote — notas, lousa, planilhas e Office num só lugar, no lugar do Notion",
+    "short": "MRNote vs Notion",
+    "category": "Produtividade",
+    "free": "MRNote",
+    "paid": "Notion Plus",
+    "url": "/comparativo/mrnote/"
+  },
+  {
+    "slug": "keystone",
+    "title": "Keystone — o AI Key da Ubiquiti, de graça, no seu próprio PC",
+    "short": "Keystone vs AI Key",
+    "category": "Segurança",
+    "free": "Keystone",
+    "paid": "Ubiquiti AI Key",
+    "url": "/comparativo/keystone/"
+  },
+  {
+    "slug": "crossdesk",
+    "title": "CrossDesk — acesso remoto leve e grátis, no lugar do AnyDesk",
+    "short": "CrossDesk vs AnyDesk",
+    "category": "Utilitários",
+    "free": "CrossDesk",
+    "paid": "AnyDesk Solo",
+    "url": "/comparativo/crossdesk/"
+  },
+  {
+    "slug": "autoclip",
+    "title": "AutoClip — corte vídeos longos em clips virais, sem assinatura",
+    "short": "AutoClip vs OpusClip",
+    "category": "Multimídia",
+    "free": "AutoClip",
+    "paid": "OpusClip Pro",
+    "url": "/comparativo/autoclip/"
+  }
+]
