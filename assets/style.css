@@ -390,3 +390,25 @@ html[data-theme="light"] .sidebar-box { box-shadow: 0 10px 30px rgba(17, 19, 21,
 html[data-theme="light"] .mainnav { box-shadow: 0 4px 18px rgba(17, 19, 21, .08); }
 html[data-theme="light"] .btn-leia { background: #111315; }
 html[data-theme="light"] .btn-leia:hover { background: #292d30; }
+
+/* ---------- imagens dos apps (pago x open source) ---------- */
+.banner { min-height: 150px; }
+.banner-side { position: relative; overflow: hidden; justify-content: flex-end; min-height: 150px; }
+.banner-side > * { position: relative; z-index: 1; }
+.banner-side .side-img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.fit-cover { object-fit: cover; }
+.fit-contain { object-fit: contain; padding: 14px 14px 46px; background: #f2f4f2; }
+.banner-side.has-img::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(17, 19, 21, .05) 25%, rgba(17, 19, 21, .88)); }
+.banner-side.has-img .banner-mono { display: none; }
+.banner-side.has-img .banner-name { text-shadow: 0 2px 8px rgba(0, 0, 0, .7); }
+.vs-shot { margin: -20px -20px 14px; height: 170px; overflow: hidden; border-radius: 16px 16px 0 0; background: #0b0d0f; border-bottom: 1px solid var(--border-strong); }
+.vs-shot:empty { display: none; }
+.vs-shot .side-img { width: 100%; height: 100%; }
+.vs-shot .fit-contain { padding: 12px; }
+
+/* ajuste fino do banner */
+.banner, .banner-side { min-height: 190px; }
+.banner-side .banner-name { font-size: 14px; }
+.banner-side .banner-badge { font-size: 9.5px; line-height: 1.25; padding: 4px 8px; }
+.banner-vs { top: 38%; width: 40px; height: 40px; font-size: 14px; }
+.banner-side .banner-badge { letter-spacing: 0; padding: 4px 7px; max-width: 100%; }

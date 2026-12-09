@@ -21,7 +21,8 @@
         "github": "https://github.com/mxhm11cr/WSM",
         "license": "Apache 2.0",
         "name": "WSM",
-        "short": "WS"
+        "short": "WS",
+        "image": "assets/img/wsm-free.png"
       },
       "howto": [
         "Baixe o instalador WSM-Setup-0.2.6.exe na página de releases do GitHub.",
@@ -41,7 +42,8 @@
         "savings": "US$ 348 em 1 ano",
         "url": "https://macincloud.com/pages/managed.html",
         "color": "#3B82F6",
-        "short": "MM"
+        "short": "MM",
+        "image": "assets/img/wsm-paid.png"
       },
       "short": "WSM vs MacinCloud",
       "slug": "wsm",
@@ -74,7 +76,9 @@
         "github": "https://github.com/LewisOrton/tailremote",
         "license": "AGPL-3.0",
         "name": "TailRemote",
-        "short": "TR"
+        "short": "TR",
+        "image": "assets/img/tailremote-free.svg",
+        "image_fit": "contain"
       },
       "howto": [
         "Baixe o instalador na página de releases do GitHub (Windows ou Mac).",
@@ -94,7 +98,8 @@
         "savings": "R$ 1.548 em 1 ano",
         "url": "https://www.teamviewer.com/pricing/",
         "color": "#0E2A47",
-        "short": "TV"
+        "short": "TV",
+        "image": "assets/img/tailremote-paid.png"
       },
       "short": "TailRemote vs TeamViewer",
       "slug": "tailremote",
@@ -127,7 +132,9 @@
         "github": "https://github.com/atomsprout/vphone-windows",
         "license": "MIT",
         "name": "vphone-windows",
-        "short": "VP"
+        "short": "VP",
+        "image": "assets/img/vphone-windows-free.png",
+        "image_pos": "top"
       },
       "howto": [
         "Crie a imagem do telefone no WSL2, conforme o README do projeto.",
@@ -147,7 +154,8 @@
         "savings": "US$ 708 a US$ 1.068 em 1 ano",
         "url": "https://appetize.io/pricing",
         "color": "#0E7490",
-        "short": "AP"
+        "short": "AP",
+        "image": "assets/img/vphone-windows-paid.png"
       },
       "short": "vphone-windows vs Appetize",
       "slug": "vphone-windows",
@@ -179,7 +187,8 @@
         "github": "https://github.com/zhouxiaoka/autoclip",
         "license": "MIT",
         "name": "AutoClip",
-        "short": "AC"
+        "short": "AC",
+        "image": "assets/img/autoclip-free.jpg"
       },
       "howto": [
         "Baixe o aplicativo de desktop na página de releases do GitHub.",
@@ -199,7 +208,8 @@
         "savings": "US$ 174 a US$ 348 em 1 ano",
         "url": "https://opus.pro/pricing",
         "color": "#7C3AED",
-        "short": "OP"
+        "short": "OP",
+        "image": "assets/img/autoclip-paid.jpg"
       },
       "short": "AutoClip vs OpusClip",
       "slug": "autoclip",
@@ -229,7 +239,8 @@
         "github": "https://github.com/wrong-nebula/sculta",
         "license": "licença não declarada no GitHub",
         "name": "Sculta",
-        "short": "SC"
+        "short": "SC",
+        "image": "assets/img/sculta-free.jpg"
       },
       "howto": [
         "Baixe o binário na página de releases do GitHub.",
@@ -249,7 +260,8 @@
         "savings": "US$ 680 a US$ 1.020 em 1 ano",
         "url": "https://www.autodesk.com/products/fusion-360/",
         "color": "#0696D7",
-        "short": "AF"
+        "short": "AF",
+        "image": "assets/img/sculta-paid.jpg"
       },
       "short": "Sculta vs Fusion 360",
       "slug": "sculta",
@@ -279,7 +291,9 @@
         "github": "https://github.com/kunkundi/crossdesk",
         "license": "GPL-3.0",
         "name": "CrossDesk",
-        "short": "CD"
+        "short": "CD",
+        "image": "assets/img/crossdesk-free.svg",
+        "image_fit": "contain"
       },
       "howto": [
         "Baixe o CrossDesk na página de releases do GitHub.",
@@ -299,7 +313,8 @@
         "savings": "US$ 346,80 em 1 ano",
         "url": "https://www.anydesk.com/en/pricing",
         "color": "#EF443B",
-        "short": "AS"
+        "short": "AS",
+        "image": "assets/img/crossdesk-paid.jpg"
       },
       "short": "CrossDesk vs AnyDesk",
       "slug": "crossdesk",
@@ -331,7 +346,9 @@
         "github": "https://github.com/seeARMS/keystone",
         "license": "Apache 2.0",
         "name": "Keystone",
-        "short": "KE"
+        "short": "KE",
+        "image": "assets/img/keystone-free.jpg",
+        "image_pos": "top"
       },
       "howto": [
         "Baixe a versão mais recente na página de releases do GitHub.",
@@ -351,7 +368,9 @@
         "savings": "US$ 799 (R$ 6.899 no Brasil)",
         "url": "https://br.store.ui.com/br/en/category/all-physical-security/products/ai-key",
         "color": "#0559C9",
-        "short": "UA"
+        "short": "UA",
+        "image": "assets/img/keystone-paid.png",
+        "image_fit": "contain"
       },
       "short": "Keystone vs AI Key",
       "slug": "keystone",
@@ -381,7 +400,9 @@
         "github": "https://github.com/sai2fast/zword",
         "license": "Apache 2.0",
         "name": "Zword",
-        "short": "ZW"
+        "short": "ZW",
+        "image": "assets/img/zword-free.png",
+        "image_fit": "contain"
       },
       "howto": [
         "Baixe o zword e o zword-mcp na página de releases do GitHub.",
@@ -401,7 +422,8 @@
         "savings": "~€ 1.099 (~US$ 1.207) em 1 ano",
         "url": "https://hex-rays.com/pricing",
         "color": "#1F2D50",
-        "short": "IP"
+        "short": "IP",
+        "image": "assets/img/zword-paid.jpg"
       },
       "short": "Zword vs IDA Pro",
       "slug": "zword",
@@ -430,7 +452,8 @@
         "github": "https://github.com/Aditya1404Sal/wasmdroid",
         "license": "licença não declarada no GitHub",
         "name": "Wasmdroid",
-        "short": "WA"
+        "short": "WA",
+        "image": "assets/img/wasmdroid-free.png"
       },
       "howto": [
         "Abra https://wasmdroid.dev no Chrome ou Edge.",
@@ -450,7 +473,9 @@
         "savings": "US$ 2.148 em 1 ano",
         "url": "https://www.genymotion.com/pricing/",
         "color": "#F97316",
-        "short": "GE"
+        "short": "GE",
+        "image": "assets/img/wasmdroid-paid.png",
+        "image_fit": "contain"
       },
       "short": "Wasmdroid vs Genymotion",
       "slug": "wasmdroid",
@@ -482,7 +507,8 @@
         "github": "https://github.com/matheusmongarde/zapflow",
         "license": "MIT",
         "name": "ZapFlow OS",
-        "short": "ZF"
+        "short": "ZF",
+        "image": "assets/img/zapflow-os-free.jpg"
       },
       "howto": [
         "Baixe o código no GitHub e instale no seu PC ou VPS.",
@@ -502,7 +528,8 @@
         "savings": "US$ 300 por usuário em 1 ano",
         "url": "https://kommo.com/pricing",
         "color": "#2563EB",
-        "short": "KB"
+        "short": "KB",
+        "image": "assets/img/zapflow-os-paid.png"
       },
       "short": "ZapFlow OS vs Kommo",
       "slug": "zapflow-os",
@@ -532,7 +559,8 @@
         "github": "https://github.com/igorsyrbu/openboard",
         "license": "licença não declarada no GitHub",
         "name": "OpenBoard",
-        "short": "OB"
+        "short": "OB",
+        "image": "assets/img/openboard-free.webp"
       },
       "howto": [
         "Baixe o OpenBoard.dmg na página de releases do GitHub.",
@@ -552,7 +580,8 @@
         "savings": "US$ 49,99",
         "url": "https://culturedcode.com/things/pricing",
         "color": "#EA580C",
-        "short": "T3"
+        "short": "T3",
+        "image": "assets/img/openboard-paid.jpg"
       },
       "short": "OpenBoard vs Things 3",
       "slug": "openboard",
@@ -602,7 +631,8 @@
         "savings": "US$ 119,40 em 1 ano",
         "url": "https://vectormagic.com/pricing",
         "color": "#0EA5E9",
-        "short": "VM"
+        "short": "VM",
+        "image": "assets/img/rustorizer-paid.png"
       },
       "short": "Rustorizer vs Vector Magic",
       "slug": "rustorizer",
@@ -632,7 +662,8 @@
         "github": "https://github.com/mrnote-ai/MRNote",
         "license": "AGPL-3.0",
         "name": "MRNote",
-        "short": "MR"
+        "short": "MR",
+        "image": "assets/img/mrnote-free.webp"
       },
       "howto": [
         "Teste direto no navegador em mr-note.com.",
@@ -652,7 +683,8 @@
         "savings": "US$ 120 por membro em 1 ano",
         "url": "https://www.notion.com/pricing",
         "color": "#1F1F1F",
-        "short": "NP"
+        "short": "NP",
+        "image": "assets/img/mrnote-paid.png"
       },
       "short": "MRNote vs Notion",
       "slug": "mrnote",
