@@ -93,18 +93,51 @@ def share_row(p):
     return f'<div class="share"><span>Compartilhe nas redes</span><div class="share-icons">{items}</div></div>'
 
 
+def ensure_generic_images(posts):
+    """App gratuito sem imagem própria: gera uma capa genérica (SVG) na identidade verde neon."""
+    for p in posts:
+        free = p["free"]
+        if free.get("image"):
+            continue
+        rel = f'assets/img/{p["slug"]}-free.svg'
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="{esc(free["name"])}">
+<defs><radialGradient id="g" cx="75%" cy="20%" r="80%"><stop offset="0" stop-color="#B6FF00" stop-opacity=".30"/><stop offset="1" stop-color="#B6FF00" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="675" fill="#111315"/><rect width="1200" height="675" fill="url(#g)"/>
+<g stroke="#B6FF00" stroke-width="3" fill="none" opacity=".55"><path d="M0 520h260l60-60h220"/><path d="M0 590h180l50 50h300"/><path d="M1200 140h-240l-60 60h-180"/></g>
+<g fill="#B6FF00" opacity=".8"><circle cx="540" cy="460" r="9"/><circle cx="530" cy="640" r="9"/><circle cx="720" cy="200" r="9"/></g>
+<text x="600" y="360" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="210" font-weight="900" fill="#B6FF00">{esc(free["short"])}</text>
+<text x="600" y="450" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="52" font-weight="800" fill="#F2F4F2">{esc(free["name"])}</text>
+<text x="600" y="505" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="6" fill="#737B80">OPEN SOURCE</text>
+</svg>
+"""
+        with open(os.path.join(ROOT, rel), "w", encoding="utf-8") as fh:
+            fh.write(svg)
+        free["image"] = rel
+
+
+def side_img(s):
+    """Imagem real do app (pago ou open source) para o banner/painel; vazio se não houver."""
+    img = s.get("image")
+    if not img:
+        return ""
+    fit = s.get("image_fit", "cover")
+    pos = s.get("image_pos", "center")
+    return (f'<img class="side-img fit-{fit}" style="object-position:{esc(pos)}" '
+            f'src="/{esc(img)}" alt="{esc(s["name"])}" loading="lazy" decoding="async">')
+
+
 def banner_html(p):
     paid, free = p["paid"], p["free"]
     return f"""
 <a class="banner" href="/comparativo/{p["slug"]}/" aria-label="{esc(p["short"])}">
-  <span class="banner-side banner-paid" style="background:{esc(paid["color"])}">
-    <span class="banner-mono">{esc(paid["short"])}</span>
+  <span class="banner-side banner-paid{" has-img" if paid.get("image") else ""}" style="background:{esc(paid["color"])}">
+    {side_img(paid)}<span class="banner-mono">{esc(paid["short"])}</span>
     <span class="banner-name">{esc(paid["name"])}</span>
     <span class="banner-badge badge-paid">Pago</span>
   </span>
   <span class="banner-vs">VS</span>
-  <span class="banner-side banner-free">
-    <span class="banner-mono">{esc(free["short"])}</span>
+  <span class="banner-side banner-free{" has-img" if free.get("image") else ""}">
+    {side_img(free)}<span class="banner-mono">{esc(free["short"])}</span>
     <span class="banner-name">{esc(free["name"])}</span>
     <span class="banner-badge badge-free">Grátis · Open Source</span>
   </span>
@@ -230,6 +263,7 @@ def vs_card(p, big=False):
 {head}
 <div class="vs-grid">
   <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid">{side_img(paid)}</div>
     <span class="pill pill-blue">Versão paga</span>
     <h2>{esc(paid["name"])}</h2>
     <div class="role">Aplicativo original — versão paga</div>
@@ -239,6 +273,7 @@ def vs_card(p, big=False):
   </div>
   <div class="vs-badge">VS</div>
   <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free">{side_img(free)}</div>
     <span class="pill pill-green">Uso grátis</span>
     <h2>{esc(free["name"])}</h2>
     <div class="role">Licença: {esc(free["license"])}</div>
@@ -338,6 +373,7 @@ def write(path, content):
 
 def build():
     site, posts = load_posts()
+    ensure_generic_images(posts)
     by_slug = {p["slug"]: p for p in posts}
     for p in posts:
         p["pick_why"] = {
@@ -549,6 +585,7 @@ def build():
         img = p.get("image")
         hero_img = (f'<img class="post-hero-img" src="/{esc(img)}" alt="{esc(p["short"])} — comparativo">'
                     if img else "")
+        img = img or free.get("image")
         og_image = (DOMAIN + "/" + img) if img else None
         body = f"""
 <div class="post-head">
