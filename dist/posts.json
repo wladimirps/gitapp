@@ -1,16 +1,16 @@
 [
   {
     "slug": "zulip",
-    "title": "ZULIP — CHAT DE EQUIPE ORGANIZADO POR TÓPICOS, DE GRAÇA, NO LUGAR DO SLACK",
+    "title": "Zulip — chat de equipe organizado por tópicos, de graça, no lugar do Slack",
     "short": "Zulip vs Slack",
     "category": "Produtividade",
     "free": "Zulip",
-    "paid": "Slack",
+    "paid": "Slack Pro",
     "url": "/comparativo/zulip/"
   },
   {
     "slug": "zed",
-    "title": "ZED — EDIÇÃO DE CÓDIGO RÁPIDA E COLABORATIVA, DE GRAÇA, NO LUGAR DO SUBLIME TEXT",
+    "title": "Zed — editor de código rápido e colaborativo, de graça, no lugar do Sublime Text",
     "short": "Zed vs Sublime Text",
     "category": "Desenvolvimento",
     "free": "Zed",
@@ -37,7 +37,7 @@
   },
   {
     "slug": "vscodium",
-    "title": "VSCODIUM — UM EDITOR BASEADO NO VS CODE SEM TELEMETRIA DA MICROSOFT, DE GRAÇA, NO LUGAR DO SUBLIME TEXT",
+    "title": "VSCodium — VS Code sem telemetria, de graça, no lugar do Sublime Text",
     "short": "VSCodium vs Sublime Text",
     "category": "Desenvolvimento",
     "free": "VSCodium",
@@ -55,16 +55,16 @@
   },
   {
     "slug": "vikunja",
-    "title": "VIKUNJA — TAREFAS, LISTAS E ORGANIZAÇÃO PESSOAL, DE GRAÇA, NO LUGAR DO TODOIST",
+    "title": "Vikunja — lista de tarefas auto-hospedada, de graça, no lugar do Todoist",
     "short": "Vikunja vs Todoist",
     "category": "Produtividade",
     "free": "Vikunja",
-    "paid": "Todoist",
+    "paid": "Todoist Pro",
     "url": "/comparativo/vikunja/"
   },
   {
     "slug": "vaultwarden",
-    "title": "VAULTWARDEN — SERVIDOR BITWARDEN LEVE EM RUST, DE GRAÇA, NO LUGAR DO BITWARDEN FAMILIES",
+    "title": "Vaultwarden — servidor de senhas leve e compatível, de graça, no lugar do Bitwarden Families",
     "short": "Vaultwarden vs Bitwarden Families",
     "category": "Segurança",
     "free": "Vaultwarden",
@@ -82,11 +82,11 @@
   },
   {
     "slug": "tiddlywiki",
-    "title": "TIDDLYWIKI — WIKI PESSOAL QUE CABE EM UM ÚNICO ARQUIVO, DE GRAÇA, NO LUGAR DO NOTION",
+    "title": "TiddlyWiki — wiki pessoal em um único arquivo, de graça, no lugar do Notion",
     "short": "TiddlyWiki vs Notion",
     "category": "Produtividade",
     "free": "TiddlyWiki",
-    "paid": "Notion",
+    "paid": "Notion Plus",
     "url": "/comparativo/tiddlywiki/"
   },
   {
@@ -100,7 +100,7 @@
   },
   {
     "slug": "syncthing",
-    "title": "SYNCTHING — SINCRONIZAÇÃO DIRETA DE ARQUIVOS ENTRE DISPOSITIVOS, DE GRAÇA, NO LUGAR DO DROPBOX",
+    "title": "Syncthing — sincronização de arquivos ponto a ponto, de graça, no lugar do Dropbox",
     "short": "Syncthing vs Dropbox",
     "category": "Utilitários",
     "free": "Syncthing",
@@ -127,7 +127,7 @@
   },
   {
     "slug": "stirling-pdf",
-    "title": "STIRLING PDF — ORGANIZAÇÃO, CONVERSÃO E EDIÇÃO DE PDFS, DE GRAÇA, NO LUGAR DO ADOBE ACROBAT PRO",
+    "title": "Stirling-PDF — ferramentas de PDF auto-hospedadas, de graça, no lugar do Acrobat Pro",
     "short": "Stirling PDF vs Adobe Acrobat Pro",
     "category": "Produtividade",
     "free": "Stirling PDF",
@@ -145,7 +145,7 @@
   },
   {
     "slug": "shotcut",
-    "title": "SHOTCUT — EDIÇÃO DE VÍDEO MULTIPLATAFORMA, DE GRAÇA, NO LUGAR DO WONDERSHARE FILMORA",
+    "title": "Shotcut — editor de vídeo multiplataforma, de graça, no lugar do Filmora",
     "short": "Shotcut vs Wondershare Filmora",
     "category": "Multimídia",
     "free": "Shotcut",
@@ -190,7 +190,7 @@
   },
   {
     "slug": "restic",
-    "title": "RESTIC — BACKUP CRIPTOGRAFADO E INCREMENTAL, DE GRAÇA, NO LUGAR DO BACKBLAZE",
+    "title": "restic — backup rápido e criptografado, de graça, no lugar do Backblaze",
     "short": "Restic vs Backblaze",
     "category": "Utilitários",
     "free": "Restic",
@@ -199,7 +199,7 @@
   },
   {
     "slug": "rawtherapee",
-    "title": "RAWTHERAPEE — REVELAÇÃO E AJUSTE DE FOTOS RAW, DE GRAÇA, NO LUGAR DO CAPTURE ONE",
+    "title": "RawTherapee — revelação RAW avançada, de graça, no lugar do Capture One",
     "short": "RawTherapee vs Capture One",
     "category": "Multimídia",
     "free": "RawTherapee",
@@ -208,11 +208,11 @@
   },
   {
     "slug": "rancher-desktop",
-    "title": "RANCHER DESKTOP — CONTAINERS E KUBERNETES NO COMPUTADOR, DE GRAÇA, NO LUGAR DO DOCKER DESKTOP",
+    "title": "Rancher Desktop — containers e Kubernetes no desktop, de graça, no lugar do Docker Desktop",
     "short": "Rancher Desktop vs Docker Desktop",
     "category": "Desenvolvimento",
     "free": "Rancher Desktop",
-    "paid": "Docker Desktop",
+    "paid": "Docker Desktop (Pro)",
     "url": "/comparativo/rancher-desktop/"
   },
   {
@@ -226,25 +226,25 @@
   },
   {
     "slug": "podman-desktop",
-    "title": "PODMAN DESKTOP — CONTAINERS E KUBERNETES COM INTERFACE GRÁFICA, DE GRAÇA, NO LUGAR DO DOCKER DESKTOP",
+    "title": "Podman Desktop — containers sem daemon, de graça, no lugar do Docker Desktop",
     "short": "Podman Desktop vs Docker Desktop",
     "category": "Desenvolvimento",
     "free": "Podman Desktop",
-    "paid": "Docker Desktop",
+    "paid": "Docker Desktop (Pro)",
     "url": "/comparativo/podman-desktop/"
   },
   {
     "slug": "plane",
-    "title": "PLANE — PROJETOS, SPRINTS, TAREFAS E DOCUMENTAÇÃO, DE GRAÇA, NO LUGAR DO JIRA",
+    "title": "Plane — gestão de projetos open source, de graça, no lugar do Jira",
     "short": "Plane vs Jira",
     "category": "Produtividade",
     "free": "Plane",
-    "paid": "Jira",
+    "paid": "Jira Standard",
     "url": "/comparativo/plane/"
   },
   {
     "slug": "pihole",
-    "title": "PI-HOLE — BLOQUEIO DE ANÚNCIOS E RASTREADORES NA REDE, DE GRAÇA, NO LUGAR DO NEXTDNS",
+    "title": "Pi-hole — bloqueio de anúncios na rede, de graça, no lugar do NextDNS",
     "short": "Pi-hole vs NextDNS",
     "category": "Segurança",
     "free": "Pi-hole",
@@ -253,16 +253,16 @@
   },
   {
     "slug": "photoprism",
-    "title": "PHOTOPRISM — BIBLIOTECA PESSOAL DE FOTOS COM BUSCA, DE GRAÇA, NO LUGAR DO GOOGLE PHOTOS",
+    "title": "PhotoPrism — galeria de fotos com IA no seu servidor, de graça, no lugar do Google Fotos",
     "short": "PhotoPrism vs Google Photos",
     "category": "Multimídia",
     "free": "PhotoPrism",
-    "paid": "Google Photos",
+    "paid": "Google One (100 GB)",
     "url": "/comparativo/photoprism/"
   },
   {
     "slug": "penpot",
-    "title": "PENPOT — DESIGN DE INTERFACES COLABORATIVO, DE GRAÇA, NO LUGAR DO FIGMA PROFESSIONAL",
+    "title": "Penpot — design e prototipagem open source, de graça, no lugar do Figma",
     "short": "Penpot vs Figma Professional",
     "category": "Produtividade",
     "free": "Penpot",
@@ -280,25 +280,25 @@
   },
   {
     "slug": "openproject",
-    "title": "OPENPROJECT — PROJETOS COM CRONOGRAMAS, TAREFAS E TIMES, DE GRAÇA, NO LUGAR DO ASANA",
+    "title": "OpenProject — gestão de projetos open source, de graça, no lugar do Asana",
     "short": "OpenProject vs Asana",
     "category": "Produtividade",
     "free": "OpenProject",
-    "paid": "Asana",
+    "paid": "Asana Starter",
     "url": "/comparativo/openproject/"
   },
   {
     "slug": "onlyoffice",
-    "title": "ONLYOFFICE DOCS — EDIÇÃO COLABORATIVA DE DOCUMENTOS OFFICE, DE GRAÇA, NO LUGAR DO MICROSOFT 365",
+    "title": "ONLYOFFICE — editores de documentos online e colaborativos, de graça, no lugar do Microsoft 365",
     "short": "ONLYOFFICE Docs vs Microsoft 365",
     "category": "Produtividade",
     "free": "ONLYOFFICE Docs",
-    "paid": "Microsoft 365",
+    "paid": "Microsoft 365 Personal",
     "url": "/comparativo/onlyoffice/"
   },
   {
     "slug": "obs-studio",
-    "title": "OBS STUDIO — GRAVAÇÃO DE TELA E TRANSMISSÕES AO VIVO, DE GRAÇA, NO LUGAR DO CAMTASIA",
+    "title": "OBS Studio — gravação e transmissão ao vivo, de graça, no lugar do Camtasia",
     "short": "OBS Studio vs Camtasia",
     "category": "Multimídia",
     "free": "OBS Studio",
@@ -307,20 +307,20 @@
   },
   {
     "slug": "nocodb",
-    "title": "NOCODB — BANCOS DE DADOS VISUAIS A PARTIR DE PLANILHAS, DE GRAÇA, NO LUGAR DO AIRTABLE",
+    "title": "NocoDB — banco de dados no estilo planilha, de graça, no lugar do Airtable",
     "short": "NocoDB vs Airtable",
     "category": "Produtividade",
     "free": "NocoDB",
-    "paid": "Airtable",
+    "paid": "Airtable Team",
     "url": "/comparativo/nocodb/"
   },
   {
     "slug": "nextcloud",
-    "title": "NEXTCLOUD — ARQUIVOS, CALENDÁRIO E COLABORAÇÃO EM SERVIDOR PRÓPRIO, DE GRAÇA, NO LUGAR DO GOOGLE WORKSPACE",
+    "title": "Nextcloud — nuvem própria com arquivos, agenda e contatos, de graça, no lugar do Google Workspace",
     "short": "Nextcloud vs Google Workspace",
     "category": "Produtividade",
     "free": "Nextcloud",
-    "paid": "Google Workspace",
+    "paid": "Google Workspace Business Starter",
     "url": "/comparativo/nextcloud/"
   },
   {
@@ -334,7 +334,7 @@
   },
   {
     "slug": "neovim",
-    "title": "NEOVIM — EDIÇÃO DE CÓDIGO EXTENSÍVEL NO TERMINAL, DE GRAÇA, NO LUGAR DO SUBLIME TEXT",
+    "title": "Neovim — editor de texto extensível, de graça, no lugar do Sublime Text",
     "short": "Neovim vs Sublime Text",
     "category": "Desenvolvimento",
     "free": "Neovim",
@@ -343,7 +343,7 @@
   },
   {
     "slug": "navidrome",
-    "title": "NAVIDROME — STREAMING DA PRÓPRIA COLEÇÃO DE MÚSICAS, DE GRAÇA, NO LUGAR DO SPOTIFY PREMIUM",
+    "title": "Navidrome — streaming da sua coleção de músicas, de graça, no lugar do Spotify Premium",
     "short": "Navidrome vs Spotify Premium",
     "category": "Multimídia",
     "free": "Navidrome",
@@ -352,7 +352,7 @@
   },
   {
     "slug": "misterdownloadmanager",
-    "title": "MISTERDOWNLOADMANAGER — DOWNLOADS E FILAS DE ARQUIVOS EM WINDOWS, MAC E LINUX, DE GRAÇA, NO LUGAR DO INTERNET DOWNLOAD MANAGER",
+    "title": "Mister Download Manager — gerenciador de downloads rápido, de graça, no lugar do IDM",
     "short": "MisterDownloadManager vs Internet Download Manager",
     "category": "Utilitários",
     "free": "MisterDownloadManager",
@@ -361,25 +361,25 @@
   },
   {
     "slug": "mattermost",
-    "title": "MATTERMOST — MENSAGENS DE EQUIPE SOB CONTROLE PRÓPRIO, DE GRAÇA, NO LUGAR DO SLACK",
+    "title": "Mattermost — chat de equipe auto-hospedado, de graça, no lugar do Slack",
     "short": "Mattermost vs Slack",
     "category": "Produtividade",
     "free": "Mattermost",
-    "paid": "Slack",
+    "paid": "Slack Pro",
     "url": "/comparativo/mattermost/"
   },
   {
     "slug": "logseq",
-    "title": "LOGSEQ — NOTAS CONECTADAS E BASE DE CONHECIMENTO PESSOAL, DE GRAÇA, NO LUGAR DO ROAM RESEARCH",
+    "title": "Logseq — notas em grafo com dados locais, de graça, no lugar do Roam Research",
     "short": "Logseq vs Roam Research",
     "category": "Produtividade",
     "free": "Logseq",
-    "paid": "Roam Research",
+    "paid": "Roam Research Pro",
     "url": "/comparativo/logseq/"
   },
   {
     "slug": "localsend",
-    "title": "LOCALSEND — ENVIO DE ARQUIVOS NA REDE LOCAL ENTRE APARELHOS, DE GRAÇA, NO LUGAR DO AIRDROID PERSONAL",
+    "title": "LocalSend — envio de arquivos na rede local, de graça, no lugar do AirDroid",
     "short": "LocalSend vs AirDroid Personal",
     "category": "Utilitários",
     "free": "LocalSend",
@@ -388,16 +388,16 @@
   },
   {
     "slug": "libreoffice",
-    "title": "LIBREOFFICE — DOCUMENTOS, PLANILHAS E APRESENTAÇÕES, DE GRAÇA, NO LUGAR DO MICROSOFT 365",
+    "title": "LibreOffice — pacote de escritório completo, de graça, no lugar do Microsoft 365",
     "short": "LibreOffice vs Microsoft 365",
     "category": "Produtividade",
     "free": "LibreOffice",
-    "paid": "Microsoft 365",
+    "paid": "Microsoft 365 Personal",
     "url": "/comparativo/libreoffice/"
   },
   {
     "slug": "krita",
-    "title": "KRITA — ILUSTRAÇÃO E PINTURA DIGITAL, DE GRAÇA, NO LUGAR DO CLIP STUDIO PAINT",
+    "title": "Krita — pintura digital e ilustração, de graça, no lugar do Clip Studio Paint",
     "short": "Krita vs Clip Studio Paint",
     "category": "Multimídia",
     "free": "Krita",
@@ -406,7 +406,7 @@
   },
   {
     "slug": "kdenlive",
-    "title": "KDENLIVE — EDIÇÃO DE VÍDEO COM LINHA DO TEMPO, DE GRAÇA, NO LUGAR DO ADOBE PREMIERE PRO",
+    "title": "Kdenlive — editor de vídeo multipista, de graça, no lugar do Premiere Pro",
     "short": "Kdenlive vs Adobe Premiere Pro",
     "category": "Multimídia",
     "free": "Kdenlive",
@@ -415,16 +415,16 @@
   },
   {
     "slug": "joplin",
-    "title": "JOPLIN — ANOTAÇÕES COM SINCRONIZAÇÃO E PRIVACIDADE, DE GRAÇA, NO LUGAR DO EVERNOTE",
+    "title": "Joplin — notas com sincronização e criptografia, de graça, no lugar do Evernote",
     "short": "Joplin vs Evernote",
     "category": "Produtividade",
     "free": "Joplin",
-    "paid": "Evernote",
+    "paid": "Evernote Starter",
     "url": "/comparativo/joplin/"
   },
   {
     "slug": "jellyfin",
-    "title": "JELLYFIN — SERVIDOR DE FILMES, SÉRIES E MÚSICAS EM CASA, DE GRAÇA, NO LUGAR DO PLEX PASS",
+    "title": "Jellyfin — servidor de mídia sem assinatura, de graça, no lugar do Plex Pass",
     "short": "Jellyfin vs Plex Pass",
     "category": "Multimídia",
     "free": "Jellyfin",
@@ -433,11 +433,11 @@
   },
   {
     "slug": "insomnia",
-    "title": "INSOMNIA — REQUISIÇÕES E COLEÇÕES PARA APIS, DE GRAÇA, NO LUGAR DO POSTMAN",
+    "title": "Insomnia — cliente de API e design de APIs, de graça, no lugar do Postman",
     "short": "Insomnia vs Postman",
     "category": "Desenvolvimento",
     "free": "Insomnia",
-    "paid": "Postman",
+    "paid": "Postman Solo",
     "url": "/comparativo/insomnia/"
   },
   {
@@ -451,25 +451,25 @@
   },
   {
     "slug": "immich",
-    "title": "IMMICH — BACKUP E ORGANIZAÇÃO PRIVADA DE FOTOS E VÍDEOS, DE GRAÇA, NO LUGAR DO GOOGLE PHOTOS",
+    "title": "Immich — backup de fotos e vídeos auto-hospedado, de graça, no lugar do Google Fotos",
     "short": "Immich vs Google Photos",
     "category": "Multimídia",
     "free": "Immich",
-    "paid": "Google Photos",
+    "paid": "Google One (100 GB)",
     "url": "/comparativo/immich/"
   },
   {
     "slug": "hoppscotch",
-    "title": "HOPPSCOTCH — TESTES DE APIS REST, GRAPHQL E WEBSOCKET, DE GRAÇA, NO LUGAR DO POSTMAN",
+    "title": "Hoppscotch — cliente de API leve, de graça, no lugar do Postman",
     "short": "Hoppscotch vs Postman",
     "category": "Desenvolvimento",
     "free": "Hoppscotch",
-    "paid": "Postman",
+    "paid": "Postman Solo",
     "url": "/comparativo/hoppscotch/"
   },
   {
     "slug": "home-assistant",
-    "title": "HOME ASSISTANT — AUTOMAÇÃO RESIDENCIAL LOCAL E PRIVADA, DE GRAÇA, NO LUGAR DO NABU CASA",
+    "title": "Home Assistant — casa inteligente local, de graça, no lugar do Nabu Casa",
     "short": "Home Assistant vs Nabu Casa",
     "category": "Utilitários",
     "free": "Home Assistant",
@@ -496,7 +496,7 @@
   },
   {
     "slug": "gimp",
-    "title": "GIMP — EDIÇÃO PROFISSIONAL DE IMAGENS, DE GRAÇA, NO LUGAR DO ADOBE PHOTOSHOP",
+    "title": "GIMP — edição profissional de imagens, de graça, no lugar do Photoshop",
     "short": "GIMP vs Adobe Photoshop",
     "category": "Multimídia",
     "free": "GIMP",
@@ -505,7 +505,7 @@
   },
   {
     "slug": "frigate",
-    "title": "FRIGATE — CÂMERAS IP COM DETECÇÃO LOCAL DE OBJETOS, DE GRAÇA, NO LUGAR DO NEST AWARE",
+    "title": "Frigate — câmeras de segurança com IA local, de graça, no lugar do Nest Aware",
     "short": "Frigate vs Nest Aware",
     "category": "Segurança",
     "free": "Frigate",
@@ -523,11 +523,11 @@
   },
   {
     "slug": "excalidraw",
-    "title": "EXCALIDRAW — QUADROS BRANCOS E DIAGRAMAS DESENHADOS À MÃO, DE GRAÇA, NO LUGAR DO MIRO",
+    "title": "Excalidraw — quadro branco colaborativo, de graça, no lugar do Miro",
     "short": "Excalidraw vs Miro",
     "category": "Produtividade",
     "free": "Excalidraw",
-    "paid": "Miro",
+    "paid": "Miro Starter",
     "url": "/comparativo/excalidraw/"
   },
   {
@@ -541,11 +541,11 @@
   },
   {
     "slug": "drawio",
-    "title": "DRAW.IO — DIAGRAMAS E FLUXOGRAMAS, DE GRAÇA, NO LUGAR DO MICROSOFT VISIO",
+    "title": "draw.io — diagramas e fluxogramas, de graça, no lugar do Visio",
     "short": "draw.io vs Microsoft Visio",
     "category": "Produtividade",
     "free": "draw.io",
-    "paid": "Microsoft Visio",
+    "paid": "Microsoft Visio Plan 1",
     "url": "/comparativo/drawio/"
   },
   {
@@ -559,7 +559,7 @@
   },
   {
     "slug": "dbeaver",
-    "title": "DBEAVER — ACESSO A BANCOS DE DADOS E CONSULTAS SQL, DE GRAÇA, NO LUGAR DO DATAGRIP",
+    "title": "DBeaver — cliente universal de bancos de dados, de graça, no lugar do DataGrip",
     "short": "DBeaver vs DataGrip",
     "category": "Desenvolvimento",
     "free": "DBeaver",
@@ -568,7 +568,7 @@
   },
   {
     "slug": "darktable",
-    "title": "DARKTABLE — TRATAMENTO DE FOTOS RAW, DE GRAÇA, NO LUGAR DO ADOBE LIGHTROOM",
+    "title": "darktable — revelação de fotos RAW, de graça, no lugar do Lightroom",
     "short": "darktable vs Adobe Lightroom",
     "category": "Multimídia",
     "free": "darktable",
@@ -586,7 +586,7 @@
   },
   {
     "slug": "cleanyourtv",
-    "title": "CLEANYOURTV — LIMPEZA E PERSONALIZAÇÃO DE ANDROID TV PELA REDE, DE GRAÇA, NO LUGAR DO ATV LAUNCHER PRO",
+    "title": "CleanYourTV — limpa a sua Android TV de anúncios, de graça, no lugar do ATV Launcher Pro",
     "short": "CleanYourTV vs ATV Launcher Pro",
     "category": "Utilitários",
     "free": "CleanYourTV",
@@ -595,7 +595,7 @@
   },
   {
     "slug": "blender",
-    "title": "BLENDER — MODELAGEM, ANIMAÇÃO E RENDERIZAÇÃO 3D, DE GRAÇA, NO LUGAR DO CINEMA 4D",
+    "title": "Blender — modelagem, animação e render 3D, de graça, no lugar do Cinema 4D",
     "short": "Blender vs Cinema 4D",
     "category": "Multimídia",
     "free": "Blender",
@@ -604,7 +604,7 @@
   },
   {
     "slug": "bitwarden",
-    "title": "BITWARDEN — COFRE DE SENHAS COM SERVIDOR PRÓPRIO, DE GRAÇA, NO LUGAR DO 1PASSWORD",
+    "title": "Bitwarden — gerenciador de senhas open source, de graça, no lugar do 1Password",
     "short": "Bitwarden vs 1Password",
     "category": "Segurança",
     "free": "Bitwarden",
@@ -613,7 +613,7 @@
   },
   {
     "slug": "beekeeper-studio",
-    "title": "BEEKEEPER STUDIO — CLIENTE VISUAL PARA BANCOS DE DADOS, DE GRAÇA, NO LUGAR DO TABLEPLUS",
+    "title": "Beekeeper Studio — editor SQL moderno, de graça, no lugar do TablePlus",
     "short": "Beekeeper Studio vs TablePlus",
     "category": "Desenvolvimento",
     "free": "Beekeeper Studio",
@@ -622,7 +622,7 @@
   },
   {
     "slug": "audacity",
-    "title": "AUDACITY — EDIÇÃO E LIMPEZA DE ÁUDIO, DE GRAÇA, NO LUGAR DO ADOBE AUDITION",
+    "title": "Audacity — gravação e edição de áudio, de graça, no lugar do Adobe Audition",
     "short": "Audacity vs Adobe Audition",
     "category": "Multimídia",
     "free": "Audacity",
@@ -640,16 +640,16 @@
   },
   {
     "slug": "appflowy",
-    "title": "APPFLOWY — DOCUMENTOS, WIKIS E PROJETOS EM UM SÓ ESPAÇO, DE GRAÇA, NO LUGAR DO NOTION",
+    "title": "AppFlowy — espaço de trabalho com IA e controle dos dados, de graça, no lugar do Notion",
     "short": "AppFlowy vs Notion",
     "category": "Produtividade",
     "free": "AppFlowy",
-    "paid": "Notion",
+    "paid": "Notion Plus",
     "url": "/comparativo/appflowy/"
   },
   {
     "slug": "adguard-home",
-    "title": "ADGUARD HOME — DNS LOCAL PARA BLOQUEAR ANÚNCIOS E RASTREADORES, DE GRAÇA, NO LUGAR DO ADGUARD DNS",
+    "title": "AdGuard Home — DNS com bloqueio de anúncios, de graça, no lugar do AdGuard DNS",
     "short": "AdGuard Home vs AdGuard DNS",
     "category": "Segurança",
     "free": "AdGuard Home",
