@@ -102,6 +102,12 @@ def ensure_generic_images(posts):
     """
     for p in posts:
         free = p["free"]
+        # Para o lote editorial, priorize a prévia pública do repositório
+        # (baixada de forma local para não depender de hotlink). Só use a
+        # capa gerada quando o projeto não tiver uma imagem disponível.
+        source_preview = f'assets/img/{p["slug"]}-free.png'
+        if not free.get("image") and os.path.exists(os.path.join(ROOT, source_preview)):
+            free["image"] = source_preview
         if not free.get("image"):
             rel = f'assets/img/{p["slug"]}-free.svg'
             svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="{esc(free["name"])}">
