@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="OpenProject">
-<defs><radialGradient id="g" cx="75%" cy="20%" r="80%"><stop offset="0" stop-color="#B6FF00" stop-opacity=".30"/><stop offset="1" stop-color="#B6FF00" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="675" fill="#111315"/><rect width="1200" height="675" fill="url(#g)"/>
-<g stroke="#B6FF00" stroke-width="3" fill="none" opacity=".55"><path d="M0 520h260l60-60h220"/><path d="M0 590h180l50 50h300"/><path d="M1200 140h-240l-60 60h-180"/></g>
-<g fill="#B6FF00" opacity=".8"><circle cx="540" cy="460" r="9"/><circle cx="530" cy="640" r="9"/><circle cx="720" cy="200" r="9"/></g>
-<text x="600" y="360" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="210" font-weight="900" fill="#B6FF00">O</text>
-<text x="600" y="450" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="52" font-weight="800" fill="#F2F4F2">OpenProject</text>
-<text x="600" y="505" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="6" fill="#737B80">OPEN SOURCE</text>
-</svg>
