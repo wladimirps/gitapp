@@ -1749,6 +1749,2456 @@
       "tags": [],
       "title": "Roomy — recupere espaço no Windows com explicações claras, de graça, no lugar do TreeSize",
       "warning": "O Roomy é um projeto novo (versão 0.1.x): revise cada item antes de limpar e mantenha backup do que for importante."
+    },
+    {
+      "slug": "gimp",
+      "title": "GIMP — EDIÇÃO PROFISSIONAL DE IMAGENS, DE GRAÇA, NO LUGAR DO ADOBE PHOTOSHOP",
+      "short": "GIMP vs Adobe Photoshop",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "GIMP é uma alternativa gratuita para edição profissional de imagens, com repositório oficial no GitHub e sem obrigar você a contratar Adobe Photoshop.",
+      "body": [
+        "GIMP foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição profissional de imagens com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Adobe Photoshop é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Adobe Photoshop",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.adobe.com/creativecloud/plans.html",
+        "color": "#A855F7",
+        "short": "AP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "GIMP",
+        "github": "https://github.com/GNOME/gimp",
+        "download": "https://github.com/GNOME/gimp",
+        "license": "Licença não declarada no GitHub",
+        "short": "G",
+        "features": [
+          "Edição profissional de imagens",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de GIMP no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Adobe Photoshop."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar GIMP em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~6.655",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "obs-studio",
+      "title": "OBS STUDIO — GRAVAÇÃO DE TELA E TRANSMISSÕES AO VIVO, DE GRAÇA, NO LUGAR DO CAMTASIA",
+      "short": "OBS Studio vs Camtasia",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "OBS Studio é uma alternativa gratuita para gravação de tela e transmissões ao vivo, com repositório oficial no GitHub e sem obrigar você a contratar Camtasia.",
+      "body": [
+        "OBS Studio foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre gravação de tela e transmissões ao vivo com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Camtasia é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Camtasia",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.techsmith.com/video-editor.html",
+        "color": "#A855F7",
+        "short": "C",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "OBS Studio",
+        "github": "https://github.com/obsproject/obs-studio",
+        "download": "https://github.com/obsproject/obs-studio",
+        "license": "GPL-2.0",
+        "short": "OS",
+        "features": [
+          "Gravação de tela e transmissões ao vivo",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de OBS Studio no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Camtasia."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar OBS Studio em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~80.705",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "audacity",
+      "title": "AUDACITY — EDIÇÃO E LIMPEZA DE ÁUDIO, DE GRAÇA, NO LUGAR DO ADOBE AUDITION",
+      "short": "Audacity vs Adobe Audition",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Audacity é uma alternativa gratuita para edição e limpeza de áudio, com repositório oficial no GitHub e sem obrigar você a contratar Adobe Audition.",
+      "body": [
+        "Audacity foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição e limpeza de áudio com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Adobe Audition é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Adobe Audition",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.adobe.com/creativecloud/plans.html",
+        "color": "#A855F7",
+        "short": "AA",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Audacity",
+        "github": "https://github.com/audacity/audacity",
+        "download": "https://github.com/audacity/audacity",
+        "license": "Licença não declarada no GitHub",
+        "short": "A",
+        "features": [
+          "Edição e limpeza de áudio",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Audacity no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Adobe Audition."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Audacity em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~19.302",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "kdenlive",
+      "title": "KDENLIVE — EDIÇÃO DE VÍDEO COM LINHA DO TEMPO, DE GRAÇA, NO LUGAR DO ADOBE PREMIERE PRO",
+      "short": "Kdenlive vs Adobe Premiere Pro",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Kdenlive é uma alternativa gratuita para edição de vídeo com linha do tempo, com repositório oficial no GitHub e sem obrigar você a contratar Adobe Premiere Pro.",
+      "body": [
+        "Kdenlive foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição de vídeo com linha do tempo com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Adobe Premiere Pro é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Adobe Premiere Pro",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.adobe.com/creativecloud/plans.html",
+        "color": "#A855F7",
+        "short": "APP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Kdenlive",
+        "github": "https://github.com/KDE/kdenlive",
+        "download": "https://github.com/KDE/kdenlive",
+        "license": "GPL-3.0",
+        "short": "K",
+        "features": [
+          "Edição de vídeo com linha do tempo",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Kdenlive no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Adobe Premiere Pro."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Kdenlive em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~6.285",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "blender",
+      "title": "BLENDER — MODELAGEM, ANIMAÇÃO E RENDERIZAÇÃO 3D, DE GRAÇA, NO LUGAR DO CINEMA 4D",
+      "short": "Blender vs Cinema 4D",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Blender é uma alternativa gratuita para modelagem, animação e renderização 3D, com repositório oficial no GitHub e sem obrigar você a contratar Cinema 4D.",
+      "body": [
+        "Blender foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre modelagem, animação e renderização 3D com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Cinema 4D é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Cinema 4D",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.maxon.net/en/buy",
+        "color": "#A855F7",
+        "short": "C4",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Blender",
+        "github": "https://github.com/blender/blender",
+        "download": "https://github.com/blender/blender",
+        "license": "Licença não declarada no GitHub",
+        "short": "B",
+        "features": [
+          "Modelagem, animação e renderização 3D",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Blender no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Cinema 4D."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Blender em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~23.311",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "krita",
+      "title": "KRITA — ILUSTRAÇÃO E PINTURA DIGITAL, DE GRAÇA, NO LUGAR DO CLIP STUDIO PAINT",
+      "short": "Krita vs Clip Studio Paint",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Krita é uma alternativa gratuita para ilustração e pintura digital, com repositório oficial no GitHub e sem obrigar você a contratar Clip Studio Paint.",
+      "body": [
+        "Krita foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre ilustração e pintura digital com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Clip Studio Paint é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Clip Studio Paint",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.clipstudio.net/en/purchase/",
+        "color": "#A855F7",
+        "short": "CSP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Krita",
+        "github": "https://github.com/KDE/krita",
+        "download": "https://github.com/KDE/krita",
+        "license": "GPL-3.0",
+        "short": "K",
+        "features": [
+          "Ilustração e pintura digital",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Krita no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Clip Studio Paint."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Krita em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~10.917",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "shotcut",
+      "title": "SHOTCUT — EDIÇÃO DE VÍDEO MULTIPLATAFORMA, DE GRAÇA, NO LUGAR DO WONDERSHARE FILMORA",
+      "short": "Shotcut vs Wondershare Filmora",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Shotcut é uma alternativa gratuita para edição de vídeo multiplataforma, com repositório oficial no GitHub e sem obrigar você a contratar Wondershare Filmora.",
+      "body": [
+        "Shotcut foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição de vídeo multiplataforma com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Wondershare Filmora é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Wondershare Filmora",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://filmora.wondershare.com/shop/buy/buy-video-editor.html",
+        "color": "#A855F7",
+        "short": "WF",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Shotcut",
+        "github": "https://github.com/mltframework/shotcut",
+        "download": "https://github.com/mltframework/shotcut",
+        "license": "GPL-3.0",
+        "short": "S",
+        "features": [
+          "Edição de vídeo multiplataforma",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Shotcut no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Wondershare Filmora."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Shotcut em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~15.902",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "darktable",
+      "title": "DARKTABLE — TRATAMENTO DE FOTOS RAW, DE GRAÇA, NO LUGAR DO ADOBE LIGHTROOM",
+      "short": "darktable vs Adobe Lightroom",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "darktable é uma alternativa gratuita para tratamento de fotos RAW, com repositório oficial no GitHub e sem obrigar você a contratar Adobe Lightroom.",
+      "body": [
+        "darktable foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre tratamento de fotos RAW com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Adobe Lightroom é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Adobe Lightroom",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.adobe.com/creativecloud/plans.html",
+        "color": "#A855F7",
+        "short": "AL",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "darktable",
+        "github": "https://github.com/darktable-org/darktable",
+        "download": "https://github.com/darktable-org/darktable",
+        "license": "GPL-3.0",
+        "short": "D",
+        "features": [
+          "Tratamento de fotos RAW",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de darktable no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Adobe Lightroom."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar darktable em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~13.593",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "rawtherapee",
+      "title": "RAWTHERAPEE — REVELAÇÃO E AJUSTE DE FOTOS RAW, DE GRAÇA, NO LUGAR DO CAPTURE ONE",
+      "short": "RawTherapee vs Capture One",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "RawTherapee é uma alternativa gratuita para revelação e ajuste de fotos RAW, com repositório oficial no GitHub e sem obrigar você a contratar Capture One.",
+      "body": [
+        "RawTherapee foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre revelação e ajuste de fotos RAW com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Capture One é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Capture One",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.captureone.com/pricing",
+        "color": "#A855F7",
+        "short": "CO",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "RawTherapee",
+        "github": "https://github.com/RawTherapee/RawTherapee",
+        "download": "https://github.com/RawTherapee/RawTherapee",
+        "license": "GPL-3.0",
+        "short": "R",
+        "features": [
+          "Revelação e ajuste de fotos RAW",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de RawTherapee no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Capture One."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar RawTherapee em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~4.328",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "libreoffice",
+      "title": "LIBREOFFICE — DOCUMENTOS, PLANILHAS E APRESENTAÇÕES, DE GRAÇA, NO LUGAR DO MICROSOFT 365",
+      "short": "LibreOffice vs Microsoft 365",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "LibreOffice é uma alternativa gratuita para documentos, planilhas e apresentações, com repositório oficial no GitHub e sem obrigar você a contratar Microsoft 365.",
+      "body": [
+        "LibreOffice foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre documentos, planilhas e apresentações com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Microsoft 365 é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Microsoft 365",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.microsoft.com/microsoft-365/buy/compare-all-microsoft-365-products",
+        "color": "#3B82F6",
+        "short": "M3",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "LibreOffice",
+        "github": "https://github.com/LibreOffice/core",
+        "download": "https://github.com/LibreOffice/core",
+        "license": "GPL-3.0",
+        "short": "L",
+        "features": [
+          "Documentos, planilhas e apresentações",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de LibreOffice no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Microsoft 365."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar LibreOffice em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~4.761",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "onlyoffice",
+      "title": "ONLYOFFICE DOCS — EDIÇÃO COLABORATIVA DE DOCUMENTOS OFFICE, DE GRAÇA, NO LUGAR DO MICROSOFT 365",
+      "short": "ONLYOFFICE Docs vs Microsoft 365",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "ONLYOFFICE Docs é uma alternativa gratuita para edição colaborativa de documentos Office, com repositório oficial no GitHub e sem obrigar você a contratar Microsoft 365.",
+      "body": [
+        "ONLYOFFICE Docs foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição colaborativa de documentos Office com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Microsoft 365 é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Microsoft 365",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.microsoft.com/microsoft-365/buy/compare-all-microsoft-365-products",
+        "color": "#3B82F6",
+        "short": "M3",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "ONLYOFFICE Docs",
+        "github": "https://github.com/ONLYOFFICE/DocumentServer",
+        "download": "https://github.com/ONLYOFFICE/DocumentServer",
+        "license": "AGPL-3.0",
+        "short": "OD",
+        "features": [
+          "Edição colaborativa de documentos Office",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de ONLYOFFICE Docs no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Microsoft 365."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar ONLYOFFICE Docs em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~7.210",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "stirling-pdf",
+      "title": "STIRLING PDF — ORGANIZAÇÃO, CONVERSÃO E EDIÇÃO DE PDFS, DE GRAÇA, NO LUGAR DO ADOBE ACROBAT PRO",
+      "short": "Stirling PDF vs Adobe Acrobat Pro",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Stirling PDF é uma alternativa gratuita para organização, conversão e edição de PDFs, com repositório oficial no GitHub e sem obrigar você a contratar Adobe Acrobat Pro.",
+      "body": [
+        "Stirling PDF foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre organização, conversão e edição de PDFs com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Adobe Acrobat Pro é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Adobe Acrobat Pro",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.adobe.com/acrobat/pricing.html",
+        "color": "#3B82F6",
+        "short": "AAP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Stirling PDF",
+        "github": "https://github.com/Stirling-Tools/Stirling-PDF",
+        "download": "https://github.com/Stirling-Tools/Stirling-PDF",
+        "license": "Licença não declarada no GitHub",
+        "short": "SP",
+        "features": [
+          "Organização, conversão e edição de PDFs",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Stirling PDF no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Adobe Acrobat Pro."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Stirling PDF em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~98.502",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "drawio",
+      "title": "DRAW.IO — DIAGRAMAS E FLUXOGRAMAS, DE GRAÇA, NO LUGAR DO MICROSOFT VISIO",
+      "short": "draw.io vs Microsoft Visio",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "draw.io é uma alternativa gratuita para diagramas e fluxogramas, com repositório oficial no GitHub e sem obrigar você a contratar Microsoft Visio.",
+      "body": [
+        "draw.io foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre diagramas e fluxogramas com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Microsoft Visio é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Microsoft Visio",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.microsoft.com/microsoft-365/visio/flowchart-software",
+        "color": "#3B82F6",
+        "short": "MV",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "draw.io",
+        "github": "https://github.com/jgraph/drawio",
+        "download": "https://github.com/jgraph/drawio",
+        "license": "Apache-2.0",
+        "short": "D",
+        "features": [
+          "Diagramas e fluxogramas",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de draw.io no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Microsoft Visio."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar draw.io em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~9.825",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "excalidraw",
+      "title": "EXCALIDRAW — QUADROS BRANCOS E DIAGRAMAS DESENHADOS À MÃO, DE GRAÇA, NO LUGAR DO MIRO",
+      "short": "Excalidraw vs Miro",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Excalidraw é uma alternativa gratuita para quadros brancos e diagramas desenhados à mão, com repositório oficial no GitHub e sem obrigar você a contratar Miro.",
+      "body": [
+        "Excalidraw foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre quadros brancos e diagramas desenhados à mão com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Miro é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Miro",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://miro.com/pricing/",
+        "color": "#3B82F6",
+        "short": "M",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Excalidraw",
+        "github": "https://github.com/excalidraw/excalidraw",
+        "download": "https://github.com/excalidraw/excalidraw",
+        "license": "MIT",
+        "short": "E",
+        "features": [
+          "Quadros brancos e diagramas desenhados à mão",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Excalidraw no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Miro."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Excalidraw em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~137.175",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "penpot",
+      "title": "PENPOT — DESIGN DE INTERFACES COLABORATIVO, DE GRAÇA, NO LUGAR DO FIGMA PROFESSIONAL",
+      "short": "Penpot vs Figma Professional",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Penpot é uma alternativa gratuita para design de interfaces colaborativo, com repositório oficial no GitHub e sem obrigar você a contratar Figma Professional.",
+      "body": [
+        "Penpot foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre design de interfaces colaborativo com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Figma Professional é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Figma Professional",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.figma.com/pricing/",
+        "color": "#3B82F6",
+        "short": "FP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Penpot",
+        "github": "https://github.com/penpot/penpot",
+        "download": "https://github.com/penpot/penpot",
+        "license": "MPL-2.0",
+        "short": "P",
+        "features": [
+          "Design de interfaces colaborativo",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Penpot no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Figma Professional."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Penpot em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~63.342",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "joplin",
+      "title": "JOPLIN — ANOTAÇÕES COM SINCRONIZAÇÃO E PRIVACIDADE, DE GRAÇA, NO LUGAR DO EVERNOTE",
+      "short": "Joplin vs Evernote",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Joplin é uma alternativa gratuita para anotações com sincronização e privacidade, com repositório oficial no GitHub e sem obrigar você a contratar Evernote.",
+      "body": [
+        "Joplin foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre anotações com sincronização e privacidade com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Evernote é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Evernote",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://evernote.com/compare-plans",
+        "color": "#3B82F6",
+        "short": "E",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Joplin",
+        "github": "https://github.com/laurent22/joplin",
+        "download": "https://github.com/laurent22/joplin",
+        "license": "Licença não declarada no GitHub",
+        "short": "J",
+        "features": [
+          "Anotações com sincronização e privacidade",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Joplin no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Evernote."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Joplin em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~57.533",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "appflowy",
+      "title": "APPFLOWY — DOCUMENTOS, WIKIS E PROJETOS EM UM SÓ ESPAÇO, DE GRAÇA, NO LUGAR DO NOTION",
+      "short": "AppFlowy vs Notion",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "AppFlowy é uma alternativa gratuita para documentos, wikis e projetos em um só espaço, com repositório oficial no GitHub e sem obrigar você a contratar Notion.",
+      "body": [
+        "AppFlowy foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre documentos, wikis e projetos em um só espaço com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Notion é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Notion",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.notion.com/pricing",
+        "color": "#3B82F6",
+        "short": "N",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "AppFlowy",
+        "github": "https://github.com/AppFlowy-IO/AppFlowy",
+        "download": "https://github.com/AppFlowy-IO/AppFlowy",
+        "license": "AGPL-3.0",
+        "short": "A",
+        "features": [
+          "Documentos, wikis e projetos em um só espaço",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de AppFlowy no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Notion."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar AppFlowy em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~80.190",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "logseq",
+      "title": "LOGSEQ — NOTAS CONECTADAS E BASE DE CONHECIMENTO PESSOAL, DE GRAÇA, NO LUGAR DO ROAM RESEARCH",
+      "short": "Logseq vs Roam Research",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Logseq é uma alternativa gratuita para notas conectadas e base de conhecimento pessoal, com repositório oficial no GitHub e sem obrigar você a contratar Roam Research.",
+      "body": [
+        "Logseq foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre notas conectadas e base de conhecimento pessoal com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Roam Research é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Roam Research",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://roamresearch.com/#/app/pricing",
+        "color": "#3B82F6",
+        "short": "RR",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Logseq",
+        "github": "https://github.com/logseq/logseq",
+        "download": "https://github.com/logseq/logseq",
+        "license": "AGPL-3.0",
+        "short": "L",
+        "features": [
+          "Notas conectadas e base de conhecimento pessoal",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Logseq no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Roam Research."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Logseq em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~45.838",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "tiddlywiki",
+      "title": "TIDDLYWIKI — WIKI PESSOAL QUE CABE EM UM ÚNICO ARQUIVO, DE GRAÇA, NO LUGAR DO NOTION",
+      "short": "TiddlyWiki vs Notion",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "TiddlyWiki é uma alternativa gratuita para wiki pessoal que cabe em um único arquivo, com repositório oficial no GitHub e sem obrigar você a contratar Notion.",
+      "body": [
+        "TiddlyWiki foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre wiki pessoal que cabe em um único arquivo com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Notion é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Notion",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.notion.com/pricing",
+        "color": "#3B82F6",
+        "short": "N",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "TiddlyWiki",
+        "github": "https://github.com/TiddlyWiki/TiddlyWiki5",
+        "download": "https://github.com/TiddlyWiki/TiddlyWiki5",
+        "license": "Licença não declarada no GitHub",
+        "short": "T",
+        "features": [
+          "Wiki pessoal que cabe em um único arquivo",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de TiddlyWiki no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Notion."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar TiddlyWiki em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~8.722",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "neovim",
+      "title": "NEOVIM — EDIÇÃO DE CÓDIGO EXTENSÍVEL NO TERMINAL, DE GRAÇA, NO LUGAR DO SUBLIME TEXT",
+      "short": "Neovim vs Sublime Text",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Neovim é uma alternativa gratuita para edição de código extensível no terminal, com repositório oficial no GitHub e sem obrigar você a contratar Sublime Text.",
+      "body": [
+        "Neovim foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição de código extensível no terminal com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Sublime Text é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Sublime Text",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.sublimetext.com/buy",
+        "color": "#F97316",
+        "short": "ST",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Neovim",
+        "github": "https://github.com/neovim/neovim",
+        "download": "https://github.com/neovim/neovim",
+        "license": "Licença não declarada no GitHub",
+        "short": "N",
+        "features": [
+          "Edição de código extensível no terminal",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Neovim no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Sublime Text."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Neovim em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~104.360",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "vscodium",
+      "title": "VSCODIUM — UM EDITOR BASEADO NO VS CODE SEM TELEMETRIA DA MICROSOFT, DE GRAÇA, NO LUGAR DO SUBLIME TEXT",
+      "short": "VSCodium vs Sublime Text",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "VSCodium é uma alternativa gratuita para um editor baseado no VS Code sem telemetria da Microsoft, com repositório oficial no GitHub e sem obrigar você a contratar Sublime Text.",
+      "body": [
+        "VSCodium foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre um editor baseado no VS Code sem telemetria da Microsoft com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Sublime Text é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Sublime Text",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.sublimetext.com/buy",
+        "color": "#F97316",
+        "short": "ST",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "VSCodium",
+        "github": "https://github.com/VSCodium/vscodium",
+        "download": "https://github.com/VSCodium/vscodium",
+        "license": "MIT",
+        "short": "V",
+        "features": [
+          "Um editor baseado no VS Code sem telemetria da Microsoft",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de VSCodium no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Sublime Text."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar VSCodium em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~34.443",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "zed",
+      "title": "ZED — EDIÇÃO DE CÓDIGO RÁPIDA E COLABORATIVA, DE GRAÇA, NO LUGAR DO SUBLIME TEXT",
+      "short": "Zed vs Sublime Text",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Zed é uma alternativa gratuita para edição de código rápida e colaborativa, com repositório oficial no GitHub e sem obrigar você a contratar Sublime Text.",
+      "body": [
+        "Zed foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre edição de código rápida e colaborativa com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Sublime Text é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Sublime Text",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.sublimetext.com/buy",
+        "color": "#F97316",
+        "short": "ST",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Zed",
+        "github": "https://github.com/zed-industries/zed",
+        "download": "https://github.com/zed-industries/zed",
+        "license": "Licença não declarada no GitHub",
+        "short": "Z",
+        "features": [
+          "Edição de código rápida e colaborativa",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Zed no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Sublime Text."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Zed em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~96.621",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "dbeaver",
+      "title": "DBEAVER — ACESSO A BANCOS DE DADOS E CONSULTAS SQL, DE GRAÇA, NO LUGAR DO DATAGRIP",
+      "short": "DBeaver vs DataGrip",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "DBeaver é uma alternativa gratuita para acesso a bancos de dados e consultas SQL, com repositório oficial no GitHub e sem obrigar você a contratar DataGrip.",
+      "body": [
+        "DBeaver foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre acesso a bancos de dados e consultas SQL com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com DataGrip é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "DataGrip",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.jetbrains.com/datagrip/buy/",
+        "color": "#F97316",
+        "short": "D",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "DBeaver",
+        "github": "https://github.com/dbeaver/dbeaver",
+        "download": "https://github.com/dbeaver/dbeaver",
+        "license": "Apache-2.0",
+        "short": "D",
+        "features": [
+          "Acesso a bancos de dados e consultas SQL",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de DBeaver no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de DataGrip."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar DBeaver em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~52.665",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "beekeeper-studio",
+      "title": "BEEKEEPER STUDIO — CLIENTE VISUAL PARA BANCOS DE DADOS, DE GRAÇA, NO LUGAR DO TABLEPLUS",
+      "short": "Beekeeper Studio vs TablePlus",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Beekeeper Studio é uma alternativa gratuita para cliente visual para bancos de dados, com repositório oficial no GitHub e sem obrigar você a contratar TablePlus.",
+      "body": [
+        "Beekeeper Studio foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre cliente visual para bancos de dados com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com TablePlus é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "TablePlus",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://tableplus.com/pricing",
+        "color": "#F97316",
+        "short": "T",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Beekeeper Studio",
+        "github": "https://github.com/beekeeper-studio/beekeeper-studio",
+        "download": "https://github.com/beekeeper-studio/beekeeper-studio",
+        "license": "Licença não declarada no GitHub",
+        "short": "BS",
+        "features": [
+          "Cliente visual para bancos de dados",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Beekeeper Studio no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de TablePlus."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Beekeeper Studio em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~23.972",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "hoppscotch",
+      "title": "HOPPSCOTCH — TESTES DE APIS REST, GRAPHQL E WEBSOCKET, DE GRAÇA, NO LUGAR DO POSTMAN",
+      "short": "Hoppscotch vs Postman",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Hoppscotch é uma alternativa gratuita para testes de APIs REST, GraphQL e WebSocket, com repositório oficial no GitHub e sem obrigar você a contratar Postman.",
+      "body": [
+        "Hoppscotch foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre testes de APIs REST, GraphQL e WebSocket com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Postman é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Postman",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.postman.com/pricing/",
+        "color": "#F97316",
+        "short": "P",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Hoppscotch",
+        "github": "https://github.com/hoppscotch/hoppscotch",
+        "download": "https://github.com/hoppscotch/hoppscotch",
+        "license": "MIT",
+        "short": "H",
+        "features": [
+          "Testes de APIs REST, GraphQL e WebSocket",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Hoppscotch no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Postman."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Hoppscotch em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~81.082",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "insomnia",
+      "title": "INSOMNIA — REQUISIÇÕES E COLEÇÕES PARA APIS, DE GRAÇA, NO LUGAR DO POSTMAN",
+      "short": "Insomnia vs Postman",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Insomnia é uma alternativa gratuita para requisições e coleções para APIs, com repositório oficial no GitHub e sem obrigar você a contratar Postman.",
+      "body": [
+        "Insomnia foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre requisições e coleções para APIs com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Postman é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Postman",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.postman.com/pricing/",
+        "color": "#F97316",
+        "short": "P",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Insomnia",
+        "github": "https://github.com/Kong/insomnia",
+        "download": "https://github.com/Kong/insomnia",
+        "license": "Apache-2.0",
+        "short": "I",
+        "features": [
+          "Requisições e coleções para APIs",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Insomnia no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Postman."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Insomnia em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~40.217",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "rancher-desktop",
+      "title": "RANCHER DESKTOP — CONTAINERS E KUBERNETES NO COMPUTADOR, DE GRAÇA, NO LUGAR DO DOCKER DESKTOP",
+      "short": "Rancher Desktop vs Docker Desktop",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Rancher Desktop é uma alternativa gratuita para containers e Kubernetes no computador, com repositório oficial no GitHub e sem obrigar você a contratar Docker Desktop.",
+      "body": [
+        "Rancher Desktop foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre containers e Kubernetes no computador com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Docker Desktop é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Docker Desktop",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.docker.com/pricing/",
+        "color": "#F97316",
+        "short": "DD",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Rancher Desktop",
+        "github": "https://github.com/rancher-sandbox/rancher-desktop",
+        "download": "https://github.com/rancher-sandbox/rancher-desktop",
+        "license": "Apache-2.0",
+        "short": "RD",
+        "features": [
+          "Containers e Kubernetes no computador",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Rancher Desktop no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Docker Desktop."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Rancher Desktop em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~7.438",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "podman-desktop",
+      "title": "PODMAN DESKTOP — CONTAINERS E KUBERNETES COM INTERFACE GRÁFICA, DE GRAÇA, NO LUGAR DO DOCKER DESKTOP",
+      "short": "Podman Desktop vs Docker Desktop",
+      "category": "Desenvolvimento",
+      "category_slug": "desenvolvimento",
+      "date": "2026-12-09",
+      "summary": "Podman Desktop é uma alternativa gratuita para containers e Kubernetes com interface gráfica, com repositório oficial no GitHub e sem obrigar você a contratar Docker Desktop.",
+      "body": [
+        "Podman Desktop foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre containers e Kubernetes com interface gráfica com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Docker Desktop é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Docker Desktop",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.docker.com/pricing/",
+        "color": "#F97316",
+        "short": "DD",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Podman Desktop",
+        "github": "https://github.com/podman-desktop/podman-desktop",
+        "download": "https://github.com/podman-desktop/podman-desktop",
+        "license": "Apache-2.0",
+        "short": "PD",
+        "features": [
+          "Containers e Kubernetes com interface gráfica",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Podman Desktop no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Docker Desktop."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Podman Desktop em uso comercial ou de produção.",
+      "tags": [
+        "desenvolvimento"
+      ],
+      "stars": "~8.250",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "nocodb",
+      "title": "NOCODB — BANCOS DE DADOS VISUAIS A PARTIR DE PLANILHAS, DE GRAÇA, NO LUGAR DO AIRTABLE",
+      "short": "NocoDB vs Airtable",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "NocoDB é uma alternativa gratuita para bancos de dados visuais a partir de planilhas, com repositório oficial no GitHub e sem obrigar você a contratar Airtable.",
+      "body": [
+        "NocoDB foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre bancos de dados visuais a partir de planilhas com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Airtable é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Airtable",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.airtable.com/pricing",
+        "color": "#3B82F6",
+        "short": "A",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "NocoDB",
+        "github": "https://github.com/nocodb/nocodb",
+        "download": "https://github.com/nocodb/nocodb",
+        "license": "Licença não declarada no GitHub",
+        "short": "N",
+        "features": [
+          "Bancos de dados visuais a partir de planilhas",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de NocoDB no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Airtable."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar NocoDB em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~65.705",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "plane",
+      "title": "PLANE — PROJETOS, SPRINTS, TAREFAS E DOCUMENTAÇÃO, DE GRAÇA, NO LUGAR DO JIRA",
+      "short": "Plane vs Jira",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Plane é uma alternativa gratuita para projetos, sprints, tarefas e documentação, com repositório oficial no GitHub e sem obrigar você a contratar Jira.",
+      "body": [
+        "Plane foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre projetos, sprints, tarefas e documentação com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Jira é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Jira",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.atlassian.com/software/jira/pricing",
+        "color": "#3B82F6",
+        "short": "J",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Plane",
+        "github": "https://github.com/makeplane/plane",
+        "download": "https://github.com/makeplane/plane",
+        "license": "AGPL-3.0",
+        "short": "P",
+        "features": [
+          "Projetos, sprints, tarefas e documentação",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Plane no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Jira."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Plane em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~64.038",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "vikunja",
+      "title": "VIKUNJA — TAREFAS, LISTAS E ORGANIZAÇÃO PESSOAL, DE GRAÇA, NO LUGAR DO TODOIST",
+      "short": "Vikunja vs Todoist",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Vikunja é uma alternativa gratuita para tarefas, listas e organização pessoal, com repositório oficial no GitHub e sem obrigar você a contratar Todoist.",
+      "body": [
+        "Vikunja foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre tarefas, listas e organização pessoal com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Todoist é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Todoist",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://todoist.com/pricing",
+        "color": "#3B82F6",
+        "short": "T",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Vikunja",
+        "github": "https://github.com/go-vikunja/vikunja",
+        "download": "https://github.com/go-vikunja/vikunja",
+        "license": "AGPL-3.0",
+        "short": "V",
+        "features": [
+          "Tarefas, listas e organização pessoal",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Vikunja no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Todoist."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Vikunja em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~6.318",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "openproject",
+      "title": "OPENPROJECT — PROJETOS COM CRONOGRAMAS, TAREFAS E TIMES, DE GRAÇA, NO LUGAR DO ASANA",
+      "short": "OpenProject vs Asana",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "OpenProject é uma alternativa gratuita para projetos com cronogramas, tarefas e times, com repositório oficial no GitHub e sem obrigar você a contratar Asana.",
+      "body": [
+        "OpenProject foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre projetos com cronogramas, tarefas e times com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Asana é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Asana",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://asana.com/pricing",
+        "color": "#3B82F6",
+        "short": "A",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "OpenProject",
+        "github": "https://github.com/opf/openproject",
+        "download": "https://github.com/opf/openproject",
+        "license": "GPL-3.0",
+        "short": "O",
+        "features": [
+          "Projetos com cronogramas, tarefas e times",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de OpenProject no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Asana."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar OpenProject em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~18.133",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "mattermost",
+      "title": "MATTERMOST — MENSAGENS DE EQUIPE SOB CONTROLE PRÓPRIO, DE GRAÇA, NO LUGAR DO SLACK",
+      "short": "Mattermost vs Slack",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Mattermost é uma alternativa gratuita para mensagens de equipe sob controle próprio, com repositório oficial no GitHub e sem obrigar você a contratar Slack.",
+      "body": [
+        "Mattermost foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre mensagens de equipe sob controle próprio com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Slack é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Slack",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://slack.com/pricing",
+        "color": "#3B82F6",
+        "short": "S",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Mattermost",
+        "github": "https://github.com/mattermost/mattermost",
+        "download": "https://github.com/mattermost/mattermost",
+        "license": "Licença não declarada no GitHub",
+        "short": "M",
+        "features": [
+          "Mensagens de equipe sob controle próprio",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Mattermost no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Slack."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Mattermost em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~39.833",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "zulip",
+      "title": "ZULIP — CHAT DE EQUIPE ORGANIZADO POR TÓPICOS, DE GRAÇA, NO LUGAR DO SLACK",
+      "short": "Zulip vs Slack",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Zulip é uma alternativa gratuita para chat de equipe organizado por tópicos, com repositório oficial no GitHub e sem obrigar você a contratar Slack.",
+      "body": [
+        "Zulip foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre chat de equipe organizado por tópicos com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Slack é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Slack",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://slack.com/pricing",
+        "color": "#3B82F6",
+        "short": "S",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Zulip",
+        "github": "https://github.com/zulip/zulip",
+        "download": "https://github.com/zulip/zulip",
+        "license": "Apache-2.0",
+        "short": "Z",
+        "features": [
+          "Chat de equipe organizado por tópicos",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Zulip no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Slack."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Zulip em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~26.413",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "nextcloud",
+      "title": "NEXTCLOUD — ARQUIVOS, CALENDÁRIO E COLABORAÇÃO EM SERVIDOR PRÓPRIO, DE GRAÇA, NO LUGAR DO GOOGLE WORKSPACE",
+      "short": "Nextcloud vs Google Workspace",
+      "category": "Produtividade",
+      "category_slug": "produtividade",
+      "date": "2026-12-09",
+      "summary": "Nextcloud é uma alternativa gratuita para arquivos, calendário e colaboração em servidor próprio, com repositório oficial no GitHub e sem obrigar você a contratar Google Workspace.",
+      "body": [
+        "Nextcloud foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre arquivos, calendário e colaboração em servidor próprio com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Google Workspace é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Google Workspace",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://workspace.google.com/pricing.html",
+        "color": "#3B82F6",
+        "short": "GW",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Nextcloud",
+        "github": "https://github.com/nextcloud/server",
+        "download": "https://github.com/nextcloud/server",
+        "license": "AGPL-3.0",
+        "short": "N",
+        "features": [
+          "Arquivos, calendário e colaboração em servidor próprio",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Nextcloud no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Google Workspace."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Nextcloud em uso comercial ou de produção.",
+      "tags": [
+        "produtividade"
+      ],
+      "stars": "~37.773",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "immich",
+      "title": "IMMICH — BACKUP E ORGANIZAÇÃO PRIVADA DE FOTOS E VÍDEOS, DE GRAÇA, NO LUGAR DO GOOGLE PHOTOS",
+      "short": "Immich vs Google Photos",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Immich é uma alternativa gratuita para backup e organização privada de fotos e vídeos, com repositório oficial no GitHub e sem obrigar você a contratar Google Photos.",
+      "body": [
+        "Immich foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre backup e organização privada de fotos e vídeos com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Google Photos é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Google Photos",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://one.google.com/about/plans",
+        "color": "#A855F7",
+        "short": "GP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Immich",
+        "github": "https://github.com/immich-app/immich",
+        "download": "https://github.com/immich-app/immich",
+        "license": "AGPL-3.0",
+        "short": "I",
+        "features": [
+          "Backup e organização privada de fotos e vídeos",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Immich no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Google Photos."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Immich em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~121.187",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "photoprism",
+      "title": "PHOTOPRISM — BIBLIOTECA PESSOAL DE FOTOS COM BUSCA, DE GRAÇA, NO LUGAR DO GOOGLE PHOTOS",
+      "short": "PhotoPrism vs Google Photos",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "PhotoPrism é uma alternativa gratuita para biblioteca pessoal de fotos com busca, com repositório oficial no GitHub e sem obrigar você a contratar Google Photos.",
+      "body": [
+        "PhotoPrism foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre biblioteca pessoal de fotos com busca com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Google Photos é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Google Photos",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://one.google.com/about/plans",
+        "color": "#A855F7",
+        "short": "GP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "PhotoPrism",
+        "github": "https://github.com/photoprism/photoprism",
+        "download": "https://github.com/photoprism/photoprism",
+        "license": "Licença não declarada no GitHub",
+        "short": "P",
+        "features": [
+          "Biblioteca pessoal de fotos com busca",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de PhotoPrism no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Google Photos."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar PhotoPrism em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~40.531",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "jellyfin",
+      "title": "JELLYFIN — SERVIDOR DE FILMES, SÉRIES E MÚSICAS EM CASA, DE GRAÇA, NO LUGAR DO PLEX PASS",
+      "short": "Jellyfin vs Plex Pass",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Jellyfin é uma alternativa gratuita para servidor de filmes, séries e músicas em casa, com repositório oficial no GitHub e sem obrigar você a contratar Plex Pass.",
+      "body": [
+        "Jellyfin foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre servidor de filmes, séries e músicas em casa com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Plex Pass é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Plex Pass",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.plex.tv/plex-pass/",
+        "color": "#A855F7",
+        "short": "PP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Jellyfin",
+        "github": "https://github.com/jellyfin/jellyfin",
+        "download": "https://github.com/jellyfin/jellyfin",
+        "license": "GPL-2.0",
+        "short": "J",
+        "features": [
+          "Servidor de filmes, séries e músicas em casa",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Jellyfin no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Plex Pass."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Jellyfin em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~60.338",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "navidrome",
+      "title": "NAVIDROME — STREAMING DA PRÓPRIA COLEÇÃO DE MÚSICAS, DE GRAÇA, NO LUGAR DO SPOTIFY PREMIUM",
+      "short": "Navidrome vs Spotify Premium",
+      "category": "Multimídia",
+      "category_slug": "multimidia",
+      "date": "2026-12-09",
+      "summary": "Navidrome é uma alternativa gratuita para streaming da própria coleção de músicas, com repositório oficial no GitHub e sem obrigar você a contratar Spotify Premium.",
+      "body": [
+        "Navidrome foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre streaming da própria coleção de músicas com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Spotify Premium é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Spotify Premium",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.spotify.com/premium/",
+        "color": "#A855F7",
+        "short": "SP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Navidrome",
+        "github": "https://github.com/navidrome/navidrome",
+        "download": "https://github.com/navidrome/navidrome",
+        "license": "GPL-3.0",
+        "short": "N",
+        "features": [
+          "Streaming da própria coleção de músicas",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Navidrome no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Spotify Premium."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Navidrome em uso comercial ou de produção.",
+      "tags": [
+        "multimidia"
+      ],
+      "stars": "~25.267",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "home-assistant",
+      "title": "HOME ASSISTANT — AUTOMAÇÃO RESIDENCIAL LOCAL E PRIVADA, DE GRAÇA, NO LUGAR DO NABU CASA",
+      "short": "Home Assistant vs Nabu Casa",
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "summary": "Home Assistant é uma alternativa gratuita para automação residencial local e privada, com repositório oficial no GitHub e sem obrigar você a contratar Nabu Casa.",
+      "body": [
+        "Home Assistant foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre automação residencial local e privada com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Nabu Casa é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Nabu Casa",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.nabucasa.com/pricing/",
+        "color": "#06B6D4",
+        "short": "NC",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Home Assistant",
+        "github": "https://github.com/home-assistant/core",
+        "download": "https://github.com/home-assistant/core",
+        "license": "Apache-2.0",
+        "short": "HA",
+        "features": [
+          "Automação residencial local e privada",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Home Assistant no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Nabu Casa."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Home Assistant em uso comercial ou de produção.",
+      "tags": [
+        "utilitarios"
+      ],
+      "stars": "~92.739",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "frigate",
+      "title": "FRIGATE — CÂMERAS IP COM DETECÇÃO LOCAL DE OBJETOS, DE GRAÇA, NO LUGAR DO NEST AWARE",
+      "short": "Frigate vs Nest Aware",
+      "category": "Segurança",
+      "category_slug": "seguranca",
+      "date": "2026-12-09",
+      "summary": "Frigate é uma alternativa gratuita para câmeras IP com detecção local de objetos, com repositório oficial no GitHub e sem obrigar você a contratar Nest Aware.",
+      "body": [
+        "Frigate foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre câmeras IP com detecção local de objetos com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Nest Aware é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Nest Aware",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://store.google.com/product/nest_aware",
+        "color": "#EF4444",
+        "short": "NA",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Frigate",
+        "github": "https://github.com/blakeblackshear/frigate",
+        "download": "https://github.com/blakeblackshear/frigate",
+        "license": "MIT",
+        "short": "F",
+        "features": [
+          "Câmeras IP com detecção local de objetos",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Frigate no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Nest Aware."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Frigate em uso comercial ou de produção.",
+      "tags": [
+        "seguranca"
+      ],
+      "stars": "~38.383",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "bitwarden",
+      "title": "BITWARDEN — COFRE DE SENHAS COM SERVIDOR PRÓPRIO, DE GRAÇA, NO LUGAR DO 1PASSWORD",
+      "short": "Bitwarden vs 1Password",
+      "category": "Segurança",
+      "category_slug": "seguranca",
+      "date": "2026-12-09",
+      "summary": "Bitwarden é uma alternativa gratuita para cofre de senhas com servidor próprio, com repositório oficial no GitHub e sem obrigar você a contratar 1Password.",
+      "body": [
+        "Bitwarden foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre cofre de senhas com servidor próprio com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com 1Password é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "1Password",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://1password.com/pricing",
+        "color": "#EF4444",
+        "short": "1",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Bitwarden",
+        "github": "https://github.com/bitwarden/server",
+        "download": "https://github.com/bitwarden/server",
+        "license": "Licença não declarada no GitHub",
+        "short": "B",
+        "features": [
+          "Cofre de senhas com servidor próprio",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Bitwarden no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de 1Password."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Bitwarden em uso comercial ou de produção.",
+      "tags": [
+        "seguranca"
+      ],
+      "stars": "~20.815",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "vaultwarden",
+      "title": "VAULTWARDEN — SERVIDOR BITWARDEN LEVE EM RUST, DE GRAÇA, NO LUGAR DO BITWARDEN FAMILIES",
+      "short": "Vaultwarden vs Bitwarden Families",
+      "category": "Segurança",
+      "category_slug": "seguranca",
+      "date": "2026-12-09",
+      "summary": "Vaultwarden é uma alternativa gratuita para servidor Bitwarden leve em Rust, com repositório oficial no GitHub e sem obrigar você a contratar Bitwarden Families.",
+      "body": [
+        "Vaultwarden foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre servidor Bitwarden leve em Rust com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Bitwarden Families é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Bitwarden Families",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://bitwarden.com/pricing/",
+        "color": "#EF4444",
+        "short": "BF",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Vaultwarden",
+        "github": "https://github.com/dani-garcia/vaultwarden",
+        "download": "https://github.com/dani-garcia/vaultwarden",
+        "license": "AGPL-3.0",
+        "short": "V",
+        "features": [
+          "Servidor Bitwarden leve em Rust",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Vaultwarden no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Bitwarden Families."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Vaultwarden em uso comercial ou de produção.",
+      "tags": [
+        "seguranca"
+      ],
+      "stars": "~72.351",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "pihole",
+      "title": "PI-HOLE — BLOQUEIO DE ANÚNCIOS E RASTREADORES NA REDE, DE GRAÇA, NO LUGAR DO NEXTDNS",
+      "short": "Pi-hole vs NextDNS",
+      "category": "Segurança",
+      "category_slug": "seguranca",
+      "date": "2026-12-09",
+      "summary": "Pi-hole é uma alternativa gratuita para bloqueio de anúncios e rastreadores na rede, com repositório oficial no GitHub e sem obrigar você a contratar NextDNS.",
+      "body": [
+        "Pi-hole foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre bloqueio de anúncios e rastreadores na rede com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com NextDNS é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "NextDNS",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://nextdns.io/pricing",
+        "color": "#EF4444",
+        "short": "N",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Pi-hole",
+        "github": "https://github.com/pi-hole/pi-hole",
+        "download": "https://github.com/pi-hole/pi-hole",
+        "license": "Licença não declarada no GitHub",
+        "short": "P",
+        "features": [
+          "Bloqueio de anúncios e rastreadores na rede",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Pi-hole no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de NextDNS."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Pi-hole em uso comercial ou de produção.",
+      "tags": [
+        "seguranca"
+      ],
+      "stars": "~62.654",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "adguard-home",
+      "title": "ADGUARD HOME — DNS LOCAL PARA BLOQUEAR ANÚNCIOS E RASTREADORES, DE GRAÇA, NO LUGAR DO ADGUARD DNS",
+      "short": "AdGuard Home vs AdGuard DNS",
+      "category": "Segurança",
+      "category_slug": "seguranca",
+      "date": "2026-12-09",
+      "summary": "AdGuard Home é uma alternativa gratuita para DNS local para bloquear anúncios e rastreadores, com repositório oficial no GitHub e sem obrigar você a contratar AdGuard DNS.",
+      "body": [
+        "AdGuard Home foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre DNS local para bloquear anúncios e rastreadores com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com AdGuard DNS é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "AdGuard DNS",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://adguard-dns.io/en/welcome.html",
+        "color": "#EF4444",
+        "short": "AD",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "AdGuard Home",
+        "github": "https://github.com/AdguardTeam/AdGuardHome",
+        "download": "https://github.com/AdguardTeam/AdGuardHome",
+        "license": "GPL-3.0",
+        "short": "AH",
+        "features": [
+          "DNS local para bloquear anúncios e rastreadores",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de AdGuard Home no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de AdGuard DNS."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar AdGuard Home em uso comercial ou de produção.",
+      "tags": [
+        "seguranca"
+      ],
+      "stars": "~39.189",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "localsend",
+      "title": "LOCALSEND — ENVIO DE ARQUIVOS NA REDE LOCAL ENTRE APARELHOS, DE GRAÇA, NO LUGAR DO AIRDROID PERSONAL",
+      "short": "LocalSend vs AirDroid Personal",
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "summary": "LocalSend é uma alternativa gratuita para envio de arquivos na rede local entre aparelhos, com repositório oficial no GitHub e sem obrigar você a contratar AirDroid Personal.",
+      "body": [
+        "LocalSend foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre envio de arquivos na rede local entre aparelhos com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com AirDroid Personal é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "AirDroid Personal",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.airdroid.com/personal/pricing/",
+        "color": "#06B6D4",
+        "short": "AP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "LocalSend",
+        "github": "https://github.com/localsend/localsend",
+        "download": "https://github.com/localsend/localsend",
+        "license": "Apache-2.0",
+        "short": "L",
+        "features": [
+          "Envio de arquivos na rede local entre aparelhos",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de LocalSend no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de AirDroid Personal."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar LocalSend em uso comercial ou de produção.",
+      "tags": [
+        "utilitarios"
+      ],
+      "stars": "~103.056",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "syncthing",
+      "title": "SYNCTHING — SINCRONIZAÇÃO DIRETA DE ARQUIVOS ENTRE DISPOSITIVOS, DE GRAÇA, NO LUGAR DO DROPBOX",
+      "short": "Syncthing vs Dropbox",
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "summary": "Syncthing é uma alternativa gratuita para sincronização direta de arquivos entre dispositivos, com repositório oficial no GitHub e sem obrigar você a contratar Dropbox.",
+      "body": [
+        "Syncthing foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre sincronização direta de arquivos entre dispositivos com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Dropbox é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Dropbox",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.dropbox.com/plans",
+        "color": "#06B6D4",
+        "short": "D",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Syncthing",
+        "github": "https://github.com/syncthing/syncthing",
+        "download": "https://github.com/syncthing/syncthing",
+        "license": "MPL-2.0",
+        "short": "S",
+        "features": [
+          "Sincronização direta de arquivos entre dispositivos",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Syncthing no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Dropbox."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Syncthing em uso comercial ou de produção.",
+      "tags": [
+        "utilitarios"
+      ],
+      "stars": "~91.576",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "restic",
+      "title": "RESTIC — BACKUP CRIPTOGRAFADO E INCREMENTAL, DE GRAÇA, NO LUGAR DO BACKBLAZE",
+      "short": "Restic vs Backblaze",
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "summary": "Restic é uma alternativa gratuita para backup criptografado e incremental, com repositório oficial no GitHub e sem obrigar você a contratar Backblaze.",
+      "body": [
+        "Restic foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre backup criptografado e incremental com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Backblaze é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Backblaze",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.backblaze.com/cloud-backup/pricing",
+        "color": "#06B6D4",
+        "short": "B",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "Restic",
+        "github": "https://github.com/restic/restic",
+        "download": "https://github.com/restic/restic",
+        "license": "BSD-2-Clause",
+        "short": "R",
+        "features": [
+          "Backup criptografado e incremental",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de Restic no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Backblaze."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Restic em uso comercial ou de produção.",
+      "tags": [
+        "utilitarios"
+      ],
+      "stars": "~37.850",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "cleanyourtv",
+      "title": "CLEANYOURTV — LIMPEZA E PERSONALIZAÇÃO DE ANDROID TV PELA REDE, DE GRAÇA, NO LUGAR DO ATV LAUNCHER PRO",
+      "short": "CleanYourTV vs ATV Launcher Pro",
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "summary": "CleanYourTV é uma alternativa gratuita para limpeza e personalização de Android TV pela rede, com repositório oficial no GitHub e sem obrigar você a contratar ATV Launcher Pro.",
+      "body": [
+        "CleanYourTV foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre limpeza e personalização de Android TV pela rede com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com ATV Launcher Pro é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "ATV Launcher Pro",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://atvlauncher.trekgonewild.de/",
+        "color": "#06B6D4",
+        "short": "ALP",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "CleanYourTV",
+        "github": "https://github.com/Gathin23/cleanyourtv",
+        "download": "https://github.com/Gathin23/cleanyourtv",
+        "license": "Licença não declarada no GitHub",
+        "short": "C",
+        "features": [
+          "Limpeza e personalização de Android TV pela rede",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de CleanYourTV no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de ATV Launcher Pro."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar CleanYourTV em uso comercial ou de produção.",
+      "tags": [
+        "utilitarios"
+      ],
+      "stars": "~64.092",
+      "language": "Conforme o repositório no GitHub"
+    },
+    {
+      "slug": "misterdownloadmanager",
+      "title": "MISTERDOWNLOADMANAGER — DOWNLOADS E FILAS DE ARQUIVOS EM WINDOWS, MAC E LINUX, DE GRAÇA, NO LUGAR DO INTERNET DOWNLOAD MANAGER",
+      "short": "MisterDownloadManager vs Internet Download Manager",
+      "category": "Utilitários",
+      "category_slug": "utilitarios",
+      "date": "2026-12-09",
+      "summary": "MisterDownloadManager é uma alternativa gratuita para downloads e filas de arquivos em Windows, Mac e Linux, com repositório oficial no GitHub e sem obrigar você a contratar Internet Download Manager.",
+      "body": [
+        "MisterDownloadManager foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre downloads e filas de arquivos em Windows, Mac e Linux com um caminho gratuito e documentação no repositório oficial.",
+        "A comparação com Internet Download Manager é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir."
+      ],
+      "paid": {
+        "name": "Internet Download Manager",
+        "price": "consulte o fornecedor",
+        "savings": "depende do plano escolhido",
+        "url": "https://www.internetdownloadmanager.com/buy.html",
+        "color": "#06B6D4",
+        "short": "IDM",
+        "features": [
+          "Produto comercial da mesma categoria",
+          "Planos e suporte do fornecedor",
+          "Recursos proprietários conforme o plano"
+        ]
+      },
+      "free": {
+        "name": "MisterDownloadManager",
+        "github": "https://github.com/anefzaoui/misterdownloadmanager",
+        "download": "https://github.com/anefzaoui/misterdownloadmanager",
+        "license": "GPL-3.0",
+        "short": "M",
+        "features": [
+          "Downloads e filas de arquivos em Windows, Mac e Linux",
+          "Repositório oficial no GitHub",
+          "Uso gratuito; confira requisitos e licença antes de instalar"
+        ]
+      },
+      "howto": [
+        "Abra o repositório oficial de MisterDownloadManager no GitHub.",
+        "Leia os requisitos e a documentação do projeto.",
+        "Baixe a versão indicada para sua plataforma e teste antes de migrar de Internet Download Manager."
+      ],
+      "warning": "Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar MisterDownloadManager em uso comercial ou de produção.",
+      "tags": [
+        "utilitarios"
+      ],
+      "stars": "~23.016",
+      "language": "Conforme o repositório no GitHub"
     }
   ],
   "site": {

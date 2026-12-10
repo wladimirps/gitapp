@@ -94,13 +94,17 @@ def share_row(p):
 
 
 def ensure_generic_images(posts):
-    """App gratuito sem imagem própria: gera uma capa genérica (SVG) na identidade verde neon."""
+    """Gera capas SVG quando não houver captura oficial disponível.
+
+    As capas deixam explícito qual lado é gratuito e qual é pago; assim todo
+    comparativo continua visualmente completo sem reutilizar logos ou imagens
+    de terceiros fora de contexto.
+    """
     for p in posts:
         free = p["free"]
-        if free.get("image"):
-            continue
-        rel = f'assets/img/{p["slug"]}-free.svg'
-        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="{esc(free["name"])}">
+        if not free.get("image"):
+            rel = f'assets/img/{p["slug"]}-free.svg'
+            svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="{esc(free["name"])}">
 <defs><radialGradient id="g" cx="75%" cy="20%" r="80%"><stop offset="0" stop-color="#B6FF00" stop-opacity=".30"/><stop offset="1" stop-color="#B6FF00" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="675" fill="#111315"/><rect width="1200" height="675" fill="url(#g)"/>
 <g stroke="#B6FF00" stroke-width="3" fill="none" opacity=".55"><path d="M0 520h260l60-60h220"/><path d="M0 590h180l50 50h300"/><path d="M1200 140h-240l-60 60h-180"/></g>
@@ -110,9 +114,26 @@ def ensure_generic_images(posts):
 <text x="600" y="505" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="6" fill="#737B80">OPEN SOURCE</text>
 </svg>
 """
-        with open(os.path.join(ROOT, rel), "w", encoding="utf-8") as fh:
-            fh.write(svg)
-        free["image"] = rel
+            with open(os.path.join(ROOT, rel), "w", encoding="utf-8") as fh:
+                fh.write(svg)
+            free["image"] = rel
+
+        paid = p["paid"]
+        if not paid.get("image"):
+            rel = f'assets/img/{p["slug"]}-paid.svg'
+            color = paid.get("color", "#3B82F6")
+            svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="{esc(paid["name"])}">
+<defs><radialGradient id="g" cx="75%" cy="20%" r="80%"><stop offset="0" stop-color="{esc(color)}" stop-opacity=".42"/><stop offset="1" stop-color="{esc(color)}" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="675" fill="#111315"/><rect width="1200" height="675" fill="url(#g)"/>
+<g stroke="{esc(color)}" stroke-width="3" fill="none" opacity=".62"><path d="M0 520h260l60-60h220"/><path d="M0 590h180l50 50h300"/><path d="M1200 140h-240l-60 60h-180"/></g>
+<text x="600" y="360" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="210" font-weight="900" fill="{esc(color)}">{esc(paid["short"])}</text>
+<text x="600" y="450" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="52" font-weight="800" fill="#F2F4F2">{esc(paid["name"])}</text>
+<text x="600" y="505" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="6" fill="#9BA4A9">VERSÃO PAGA</text>
+</svg>
+"""
+            with open(os.path.join(ROOT, rel), "w", encoding="utf-8") as fh:
+                fh.write(svg)
+            paid["image"] = rel
 
 
 def side_img(s):
@@ -249,7 +270,8 @@ def trending(posts):
 
 def vs_card(p, big=False):
     paid, free = p["paid"], p["free"]
-    pre = "" if paid["price"].lower().startswith("a partir de") else "A partir de"
+    price_text = paid["price"].lower()
+    pre = "" if price_text.startswith(("a partir de", "consulte", "verifique")) else "A partir de"
     paid_lis = "".join(f"<li>{esc(x)}</li>" for x in paid["features"])
     free_lis = "".join(f"<li>{esc(x)}</li>" for x in free["features"])
     title = p["title"]
@@ -368,7 +390,9 @@ def page(title, desc, active, body, extra_head="", og_image=None):
 def write(path, content):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        f.write(content)
+        # Os trechos HTML são montados com strings multilinha indentadas.
+        # Normalizar as linhas evita espaços residuais nos arquivos publicados.
+        f.write("\n".join(line.rstrip() for line in content.splitlines()) + "\n")
 
 
 def build():
@@ -568,13 +592,15 @@ def build():
   <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ {esc(p["stars"])}</div></div>
 </div>"""
         paras = "".join(f"<p>{esc(x)}</p>" for x in p["body"])
+        license_declared = not free["license"].lower().startswith("licença não declarada")
+        open_code = f'Sim ({esc(free["license"])})' if license_declared else 'Não confirmado no GitHub'
         table = f"""
 <table class="compare-table">
 <tr><th></th><th>{esc(free["name"])} <span class="free-col">(grátis)</span></th><th>{esc(paid["name"])} (pago)</th></tr>
 <tr><td>Preço</td><td class="free-col">US$ 0</td><td>{esc(paid["price"])}</td></tr>
 <tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>{esc(paid["price"])}</td></tr>
 <tr><td>Economia em 1 ano</td><td class="free-col">{esc(paid["savings"])}</td><td>—</td></tr>
-<tr><td>Código aberto</td><td class="free-col">Sim ({esc(free["license"])})</td><td>Não</td></tr>
+<tr><td>Código aberto</td><td class="free-col">{open_code}</td><td>Não</td></tr>
 </table>"""
         warn = f'<div class="warning"><b>Atenção:</b> {esc(p["warning"])}</div>' if p.get("warning") else ""
         steps = "".join(f"<li>{esc(s)}</li>" for s in p["howto"])

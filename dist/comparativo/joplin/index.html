@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOPLIN — ANOTAÇÕES COM SINCRONIZAÇÃO E PRIVACIDADE, DE GRAÇA, NO LUGAR DO EVERNOTE — GitApp</title>
+<meta name="description" content="Joplin é uma alternativa gratuita para anotações com sincronização e privacidade, com repositório oficial no GitHub e sem obrigar você a contratar Evernote.">
+<meta property="og:title" content="JOPLIN — ANOTAÇÕES COM SINCRONIZAÇÃO E PRIVACIDADE, DE GRAÇA, NO LUGAR DO EVERNOTE — GitApp">
+<meta property="og:description" content="Joplin é uma alternativa gratuita para anotações com sincronização e privacidade, com repositório oficial no GitHub e sem obrigar você a contratar Evernote.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/joplin-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/joplin-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Produtividade</span>
+<h1>JOPLIN — ANOTAÇÕES COM SINCRONIZAÇÃO E PRIVACIDADE, DE GRAÇA, NO LUGAR DO EVERNOTE</h1>
+<p class="lede">Joplin é uma alternativa gratuita para anotações com sincronização e privacidade, com repositório oficial no GitHub e sem obrigar você a contratar Evernote.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-09 · Linguagem: Conforme o repositório no GitHub · <a href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/joplin-paid.svg" alt="Evernote" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Evernote</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Produto comercial da mesma categoria</li><li>Planos e suporte do fornecedor</li><li>Recursos proprietários conforme o plano</li></ul>
+    <div class="price-line"><span class="from"></span><span class="price">consulte o fornecedor</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://evernote.com/compare-plans" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/joplin-free.svg" alt="Joplin" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Joplin</h2>
+    <div class="role">Licença: Licença não declarada no GitHub</div>
+    <ul><li>Anotações com sincronização e privacidade</li><li>Repositório oficial no GitHub</li><li>Uso gratuito; confira requisitos e licença antes de instalar</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">consulte o fornecedor</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">depende do plano escolhido</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">Licença não declarada no GitHub</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~57.533</div></div>
+</div>
+<div class="prose">
+<p>Joplin foi selecionado na curadoria de projetos populares e ativos do GitHub. Ele cobre anotações com sincronização e privacidade com um caminho gratuito e documentação no repositório oficial.</p><p>A comparação com Evernote é de categoria e finalidade: os dois produtos atendem ao mesmo tipo de necessidade, mas podem ter diferenças de recursos, suporte e facilidade de implantação. Consulte a página oficial do produto pago antes de decidir.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Joplin <span class="free-col">(grátis)</span></th><th>Evernote (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>consulte o fornecedor</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>consulte o fornecedor</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">depende do plano escolhido</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Não confirmado no GitHub</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Verifique requisitos, compatibilidade e a licença declarada no repositório antes de adotar Joplin em uso comercial ou de produção.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Abra o repositório oficial de Joplin no GitHub.</li><li>Leia os requisitos e a documentação do projeto.</li><li>Baixe a versão indicada para sua plataforma e teste antes de migrar de Evernote.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">⬇ Baixar Joplin grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://evernote.com/compare-plans" target="_blank" rel="noopener">Ver Evernote ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fjoplin%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fjoplin%2F&text=JOPLIN%20%E2%80%94%20ANOTA%C3%87%C3%95ES%20COM%20SINCRONIZA%C3%87%C3%83O%20E%20PRIVACIDADE%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20EVERNOTE" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fjoplin%2F&text=JOPLIN%20%E2%80%94%20ANOTA%C3%87%C3%95ES%20COM%20SINCRONIZA%C3%87%C3%83O%20E%20PRIVACIDADE%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20EVERNOTE" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=JOPLIN%20%E2%80%94%20ANOTA%C3%87%C3%95ES%20COM%20SINCRONIZA%C3%87%C3%83O%20E%20PRIVACIDADE%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20EVERNOTE%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fjoplin%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="ZULIP — CHAT DE EQUIPE ORGANIZADO POR TÓPICOS, DE GRAÇA, NO LUGAR DO SLACK Zulip vs Slack Zulip Slack Produtividade">
+
+<a class="banner" href="/comparativo/zulip/" aria-label="Zulip vs Slack">
+  <span class="banner-side banner-paid has-img" style="background:#3B82F6">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/zulip-paid.svg" alt="Slack" loading="lazy" decoding="async"><span class="banner-mono">S</span>
+    <span class="banner-name">Slack</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/zulip-free.svg" alt="Zulip" loading="lazy" decoding="async"><span class="banner-mono">Z</span>
+    <span class="banner-name">Zulip</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/zulip/">ZULIP — CHAT DE EQUIPE ORGANIZADO POR TÓPICOS, DE GRAÇA, NO LUGAR DO SLACK</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 09 de dez. de 2026</div>
+  <p>Zulip é uma alternativa gratuita para chat de equipe organizado por tópicos, com repositório oficial no GitHub e sem obrigar você a contratar Slack.</p>
+  <a class="btn btn-leia" href="/comparativo/zulip/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzulip%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzulip%2F&text=ZULIP%20%E2%80%94%20CHAT%20DE%20EQUIPE%20ORGANIZADO%20POR%20T%C3%93PICOS%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20SLACK" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzulip%2F&text=ZULIP%20%E2%80%94%20CHAT%20DE%20EQUIPE%20ORGANIZADO%20POR%20T%C3%93PICOS%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20SLACK" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=ZULIP%20%E2%80%94%20CHAT%20DE%20EQUIPE%20ORGANIZADO%20POR%20T%C3%93PICOS%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20SLACK%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fzulip%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter Yogurt vs Otter.ai Yogurt Otter.ai Pro Produtividade">
+
+<a class="banner" href="/comparativo/yogurt/" aria-label="Yogurt vs Otter.ai">
+  <span class="banner-side banner-paid has-img" style="background:#0B5FFF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/yogurt-paid.jpg" alt="Otter.ai Pro" loading="lazy" decoding="async"><span class="banner-mono">OT</span>
+    <span class="banner-name">Otter.ai Pro</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/yogurt-free.webp" alt="Yogurt" loading="lazy" decoding="async"><span class="banner-mono">YO</span>
+    <span class="banner-name">Yogurt</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/yogurt/">Yogurt — notas de reunião com IA, privadas e sem bot na chamada, no lugar do Otter</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 09 de dez. de 2026</div>
+  <p>App que grava, transcreve e resume suas reuniões no próprio computador, sem bot entrando na chamada e sem enviar o áudio para servidores de terceiros — alternativa gratuita ao Otter, Granola e Fireflies.</p>
+  <a class="btn btn-leia" href="/comparativo/yogurt/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F&text=Yogurt%20%E2%80%94%20notas%20de%20reuni%C3%A3o%20com%20IA%2C%20privadas%20e%20sem%20bot%20na%20chamada%2C%20no%20lugar%20do%20Otter" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F&text=Yogurt%20%E2%80%94%20notas%20de%20reuni%C3%A3o%20com%20IA%2C%20privadas%20e%20sem%20bot%20na%20chamada%2C%20no%20lugar%20do%20Otter" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Yogurt%20%E2%80%94%20notas%20de%20reuni%C3%A3o%20com%20IA%2C%20privadas%20e%20sem%20bot%20na%20chamada%2C%20no%20lugar%20do%20Otter%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fyogurt%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="VIKUNJA — TAREFAS, LISTAS E ORGANIZAÇÃO PESSOAL, DE GRAÇA, NO LUGAR DO TODOIST Vikunja vs Todoist Vikunja Todoist Produtividade">
+
+<a class="banner" href="/comparativo/vikunja/" aria-label="Vikunja vs Todoist">
+  <span class="banner-side banner-paid has-img" style="background:#3B82F6">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/vikunja-paid.svg" alt="Todoist" loading="lazy" decoding="async"><span class="banner-mono">T</span>
+    <span class="banner-name">Todoist</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/vikunja-free.svg" alt="Vikunja" loading="lazy" decoding="async"><span class="banner-mono">V</span>
+    <span class="banner-name">Vikunja</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/vikunja/">VIKUNJA — TAREFAS, LISTAS E ORGANIZAÇÃO PESSOAL, DE GRAÇA, NO LUGAR DO TODOIST</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 09 de dez. de 2026</div>
+  <p>Vikunja é uma alternativa gratuita para tarefas, listas e organização pessoal, com repositório oficial no GitHub e sem obrigar você a contratar Todoist.</p>
+  <a class="btn btn-leia" href="/comparativo/vikunja/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fvikunja%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fvikunja%2F&text=VIKUNJA%20%E2%80%94%20TAREFAS%2C%20LISTAS%20E%20ORGANIZA%C3%87%C3%83O%20PESSOAL%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20TODOIST" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fvikunja%2F&text=VIKUNJA%20%E2%80%94%20TAREFAS%2C%20LISTAS%20E%20ORGANIZA%C3%87%C3%83O%20PESSOAL%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20TODOIST" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=VIKUNJA%20%E2%80%94%20TAREFAS%2C%20LISTAS%20E%20ORGANIZA%C3%87%C3%83O%20PESSOAL%2C%20DE%20GRA%C3%87A%2C%20NO%20LUGAR%20DO%20TODOIST%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fvikunja%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
