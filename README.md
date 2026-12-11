@@ -34,7 +34,7 @@ original e para o código no GitHub.
 - Por padrão mostra os 10 comparativos com mais estrelas no GitHub (campo `stars`).
 - Para escolher manualmente, adicione em `content/posts.json` → `site.carrossel`
   uma lista de slugs na ordem desejada, ex.: `"carrossel": ["wsm", "rustdesk"]`.
-- Gira a cada 6 s; pausa com o mouse em cima, no botão ❚❚ ou se o visitante
+- Cada slide é o destaque completo (título + pago × grátis) e desliza na horizontal a cada 7 s; setas ‹ › nas laterais avançam ou voltam. Pausa com o mouse em cima, no botão ❚❚ ou se o visitante
   preferir menos movimento. Clicar na imagem abre o comparativo.
 
 ## Regras do conteúdo

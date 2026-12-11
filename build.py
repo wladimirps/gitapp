@@ -275,8 +275,14 @@ def trending(posts):
     return (f'<div class="trending"><span class="label">🔥 Em Alta:</span>{chips}</div>')
 
 
-def vs_card(p, big=False):
+def vs_card(p, big=False, link=None):
     paid, free = p["paid"], p["free"]
+
+    def shot(cls, img):
+        # No carrossel a imagem é clicável e leva à postagem; na página do post continua só imagem.
+        if link and img:
+            return f'<a class="{cls} shot-link" href="{link}" aria-label="Abrir o comparativo {esc(p["short"])}">{img}</a>'
+        return f'<div class="{cls}">{img}</div>'
     price_text = paid["price"].lower()
     pre = "" if price_text.startswith(("a partir de", "consulte", "verifique")) else "A partir de"
     paid_lis = "".join(f"<li>{esc(x)}</li>" for x in paid["features"])
@@ -292,7 +298,7 @@ def vs_card(p, big=False):
 {head}
 <div class="vs-grid">
   <div class="vs-panel vs-panel-paid">
-    <div class="vs-shot vs-shot-paid">{side_img(paid)}</div>
+    {shot("vs-shot vs-shot-paid", side_img(paid))}
     <span class="pill pill-blue">Versão paga</span>
     <h2>{esc(paid["name"])}</h2>
     <div class="role">Aplicativo original — versão paga</div>
@@ -302,7 +308,7 @@ def vs_card(p, big=False):
   </div>
   <div class="vs-badge">VS</div>
   <div class="vs-panel vs-panel-free">
-    <div class="vs-shot vs-shot-free">{side_img(free)}</div>
+    {shot("vs-shot vs-shot-free", side_img(free))}
     <span class="pill pill-green">Uso grátis</span>
     <h2>{esc(free["name"])}</h2>
     <div class="role">Licença: {esc(free["license"])}</div>
@@ -429,36 +435,27 @@ def top_carrossel(posts, site, limite=10):
 def carrossel_html(itens):
     slides, dots = [], []
     for i, p in enumerate(itens):
-        free = p["free"]; url = f'/comparativo/{p["slug"]}/'
-        img = free.get("image") or ""
-        ativo = " is-active" if i == 0 else ""
+        url = f'/comparativo/{p["slug"]}/'
         slides.append(f"""
-  <div class="car-slide{ativo}" role="group" aria-roledescription="slide" aria-label="{i + 1} de {len(itens)}: {esc(free["name"])}"{'' if i == 0 else ' aria-hidden="true"'}>
-    <a class="car-img" href="{url}" tabindex="{0 if i == 0 else -1}" aria-label="Abrir o comparativo {esc(p["short"])}">
-      <img src="/{esc(img)}" alt="{esc(free["name"])}" {'fetchpriority="high"' if i == 0 else 'loading="lazy"'} decoding="async">
-      <span class="car-rank">#{i + 1}</span>
-    </a>
-    <div class="car-info">
-      <div class="car-meta"><span class="pill pill-green">★ {esc(estrelas_txt(p))} estrelas</span><span class="cat-badge">{esc(p["category"])}</span></div>
-      <h2><a href="{url}" tabindex="{0 if i == 0 else -1}">{esc(p["title"])}</a></h2>
-      <p>{esc(p["summary"])}</p>
-      <div class="car-vs"><span class="car-free">{esc(free["name"])}</span><span class="car-x">no lugar de</span><span class="car-paid">{esc(p["paid"]["name"])}</span></div>
-      <a class="btn btn-free" href="{url}" tabindex="{0 if i == 0 else -1}">Ver comparativo →</a>
-    </div>
-  </div>""")
-        dots.append(f'<button class="car-dot{ativo}" type="button" aria-label="Ir para o destaque {i + 1}: {esc(free["name"])}"{" aria-current=\"true\"" if i == 0 else ""}></button>')
+    <div class="car-slide" role="group" aria-roledescription="slide" aria-label="{i + 1} de {len(itens)}: {esc(p["free"]["name"])}">
+      <span class="pill pill-green">🔥 Top {i + 1} do GitHub</span>
+      <span class="pill pill-ghost">★ {esc(estrelas_txt(p))} estrelas</span>
+      <span class="cat-badge">{esc(p["category"])}</span>
+      <h2 class="car-title"><a href="{url}">{esc(p["title"])}</a></h2>
+      <p class="lede">{esc(p["summary"])}</p>
+      {vs_card(p, link=url)}
+    </div>""")
+        dots.append(f'<button class="car-dot" type="button" aria-label="Ir para o destaque {i + 1}: {esc(p["free"]["name"])}"></button>')
     return f"""
-<section class="carrossel" aria-roledescription="carrossel" aria-label="Top 10 apps open source em alta no GitHub">
-  <div class="car-head">
-    <span class="pill pill-green">🔥 Top 10 do GitHub</span>
-    <span class="car-sub">Os projetos mais estrelados que já comparamos — clique para ver o comparativo</span>
+<section class="hero carrossel" aria-roledescription="carrossel" aria-label="Top 10 apps open source do GitHub">
+  <div class="car-viewport">
+    <div class="car-track">{"".join(slides)}
+    </div>
   </div>
-  <div class="car-track" aria-live="off">{"".join(slides)}
-  </div>
+  <button class="car-nav car-prev" type="button" aria-label="Destaque anterior">‹</button>
+  <button class="car-nav car-next" type="button" aria-label="Próximo destaque">›</button>
   <div class="car-foot">
-    <button class="car-nav car-prev" type="button" aria-label="Destaque anterior">‹</button>
     <div class="car-dots">{"".join(dots)}</div>
-    <button class="car-nav car-next" type="button" aria-label="Próximo destaque">›</button>
     <button class="car-pause" type="button" aria-label="Pausar rotação automática">❚❚</button>
   </div>
   <div class="car-bar"><span></span></div>
@@ -471,16 +468,19 @@ def carrossel_html(itens):
 CARROSSEL_JS = """<script>
 (function(){
   var c=document.querySelector('.carrossel'); if(!c) return;
+  var track=c.querySelector('.car-track');
   var slides=[].slice.call(c.querySelectorAll('.car-slide')), dots=[].slice.call(c.querySelectorAll('.car-dot'));
   var bar=c.querySelector('.car-bar span'), btnPausa=c.querySelector('.car-pause');
-  var atual=0, TEMPO=6000, timer=null, parado=false, pausadoPeloUsuario=false;
+  var atual=0, TEMPO=7000, timer=null, parado=false, pausadoPeloUsuario=false;
   var reduzir=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduzir) track.style.transition='none';
   function mostrar(i){
-    atual=(i+slides.length)%slides.length;
+    atual=(i+slides.length)%slides.length;                 /* do último volta ao primeiro e vice-versa */
+    track.style.transform='translateX('+(-100*atual)+'%)';   /* desliza o trilho na horizontal */
     slides.forEach(function(s,k){
-      var on=k===atual; s.classList.toggle('is-active',on);
+      var on=k===atual;
       if(on) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden','true');
-      s.querySelectorAll('a').forEach(function(a){a.tabIndex=on?0:-1;});
+      s.querySelectorAll('a,button').forEach(function(a){a.tabIndex=on?0:-1;});
     });
     dots.forEach(function(d,k){d.classList.toggle('is-active',k===atual); if(k===atual) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current');});
     reiniciar();
@@ -506,9 +506,11 @@ CARROSSEL_JS = """<script>
   c.addEventListener('focusin',function(){parar(true);}); c.addEventListener('focusout',function(){parar(false);});
   document.addEventListener('visibilitychange',function(){parar(document.hidden);});
   c.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')mostrar(atual-1); if(e.key==='ArrowRight')mostrar(atual+1);});
-  var x0=null;
-  c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
-  c.addEventListener('touchend',function(e){if(x0===null)return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40) mostrar(atual+(dx<0?1:-1)); x0=null;});
+  /* arrastar no celular: para a esquerda avança, para a direita volta */
+  var x0=null,y0=null;
+  c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX; y0=e.touches[0].clientY;},{passive:true});
+  c.addEventListener('touchend',function(e){if(x0===null)return; var dx=e.changedTouches[0].clientX-x0, dy=e.changedTouches[0].clientY-y0;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)) mostrar(atual+(dx<0?1:-1)); x0=null;});
   if(reduzir){btnPausa.style.display='none';}
   mostrar(0);
 })();
