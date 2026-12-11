@@ -8,6 +8,7 @@ rode python3 build.py e suba o resultado para o GitHub (push na main).
 import html
 import json
 import os
+import re
 import shutil
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -401,6 +402,119 @@ def write(path, content):
         f.write("\n".join(line.rstrip() for line in content.splitlines()) + "\n")
 
 
+def estrelas_num(p):
+    """Converte '~137.175' (texto do post) em número para ordenar; 0 se não houver."""
+    return int(re.sub(r"[^0-9]", "", str(p.get("stars") or "")) or 0)
+
+
+def estrelas_txt(p):
+    """137175 -> '137 mil'; abaixo de mil mostra o número inteiro."""
+    n = estrelas_num(p)
+    return f"{n // 1000} mil" if n >= 1000 else str(n)
+
+
+def top_carrossel(posts, site, limite=10):
+    """Lista do carrossel da home.
+
+    Se content/posts.json tiver site.carrossel (lista de slugs), usa essa ordem
+    (curadoria manual). Senão, pega os 10 projetos com mais estrelas no GitHub.
+    """
+    by_slug = {p["slug"]: p for p in posts}
+    manual = [by_slug[x] for x in site.get("carrossel", []) if x in by_slug]
+    if manual:
+        return manual[:limite]
+    return sorted(posts, key=estrelas_num, reverse=True)[:limite]
+
+
+def carrossel_html(itens):
+    slides, dots = [], []
+    for i, p in enumerate(itens):
+        free = p["free"]; url = f'/comparativo/{p["slug"]}/'
+        img = free.get("image") or ""
+        ativo = " is-active" if i == 0 else ""
+        slides.append(f"""
+  <div class="car-slide{ativo}" role="group" aria-roledescription="slide" aria-label="{i + 1} de {len(itens)}: {esc(free["name"])}"{'' if i == 0 else ' aria-hidden="true"'}>
+    <a class="car-img" href="{url}" tabindex="{0 if i == 0 else -1}" aria-label="Abrir o comparativo {esc(p["short"])}">
+      <img src="/{esc(img)}" alt="{esc(free["name"])}" {'fetchpriority="high"' if i == 0 else 'loading="lazy"'} decoding="async">
+      <span class="car-rank">#{i + 1}</span>
+    </a>
+    <div class="car-info">
+      <div class="car-meta"><span class="pill pill-green">★ {esc(estrelas_txt(p))} estrelas</span><span class="cat-badge">{esc(p["category"])}</span></div>
+      <h2><a href="{url}" tabindex="{0 if i == 0 else -1}">{esc(p["title"])}</a></h2>
+      <p>{esc(p["summary"])}</p>
+      <div class="car-vs"><span class="car-free">{esc(free["name"])}</span><span class="car-x">no lugar de</span><span class="car-paid">{esc(p["paid"]["name"])}</span></div>
+      <a class="btn btn-free" href="{url}" tabindex="{0 if i == 0 else -1}">Ver comparativo →</a>
+    </div>
+  </div>""")
+        dots.append(f'<button class="car-dot{ativo}" type="button" aria-label="Ir para o destaque {i + 1}: {esc(free["name"])}"{" aria-current=\"true\"" if i == 0 else ""}></button>')
+    return f"""
+<section class="carrossel" aria-roledescription="carrossel" aria-label="Top 10 apps open source em alta no GitHub">
+  <div class="car-head">
+    <span class="pill pill-green">🔥 Top 10 do GitHub</span>
+    <span class="car-sub">Os projetos mais estrelados que já comparamos — clique para ver o comparativo</span>
+  </div>
+  <div class="car-track" aria-live="off">{"".join(slides)}
+  </div>
+  <div class="car-foot">
+    <button class="car-nav car-prev" type="button" aria-label="Destaque anterior">‹</button>
+    <div class="car-dots">{"".join(dots)}</div>
+    <button class="car-nav car-next" type="button" aria-label="Próximo destaque">›</button>
+    <button class="car-pause" type="button" aria-label="Pausar rotação automática">❚❚</button>
+  </div>
+  <div class="car-bar"><span></span></div>
+</section>
+{CARROSSEL_JS}"""
+
+
+# Rotação automática a cada 6 s; pausa com o mouse em cima, com foco no teclado,
+# com a aba escondida ou se o usuário preferir menos movimento. Arrastar no celular troca o slide.
+CARROSSEL_JS = """<script>
+(function(){
+  var c=document.querySelector('.carrossel'); if(!c) return;
+  var slides=[].slice.call(c.querySelectorAll('.car-slide')), dots=[].slice.call(c.querySelectorAll('.car-dot'));
+  var bar=c.querySelector('.car-bar span'), btnPausa=c.querySelector('.car-pause');
+  var atual=0, TEMPO=6000, timer=null, parado=false, pausadoPeloUsuario=false;
+  var reduzir=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function mostrar(i){
+    atual=(i+slides.length)%slides.length;
+    slides.forEach(function(s,k){
+      var on=k===atual; s.classList.toggle('is-active',on);
+      if(on) s.removeAttribute('aria-hidden'); else s.setAttribute('aria-hidden','true');
+      s.querySelectorAll('a').forEach(function(a){a.tabIndex=on?0:-1;});
+    });
+    dots.forEach(function(d,k){d.classList.toggle('is-active',k===atual); if(k===atual) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current');});
+    reiniciar();
+  }
+  function reiniciar(){
+    clearTimeout(timer);
+    if(bar){bar.style.transition='none'; bar.style.width='0';}
+    if(parado||pausadoPeloUsuario||reduzir) return;
+    if(bar){void bar.offsetWidth; bar.style.transition='width '+TEMPO+'ms linear'; bar.style.width='100%';}
+    timer=setTimeout(function(){mostrar(atual+1);},TEMPO);
+  }
+  function parar(v){parado=v; reiniciar();}
+  c.querySelector('.car-prev').addEventListener('click',function(){mostrar(atual-1);});
+  c.querySelector('.car-next').addEventListener('click',function(){mostrar(atual+1);});
+  dots.forEach(function(d,k){d.addEventListener('click',function(){mostrar(k);});});
+  btnPausa.addEventListener('click',function(){
+    pausadoPeloUsuario=!pausadoPeloUsuario;
+    btnPausa.textContent=pausadoPeloUsuario?'▶':'❚❚';
+    btnPausa.setAttribute('aria-label',pausadoPeloUsuario?'Retomar rotação automática':'Pausar rotação automática');
+    reiniciar();
+  });
+  c.addEventListener('mouseenter',function(){parar(true);}); c.addEventListener('mouseleave',function(){parar(false);});
+  c.addEventListener('focusin',function(){parar(true);}); c.addEventListener('focusout',function(){parar(false);});
+  document.addEventListener('visibilitychange',function(){parar(document.hidden);});
+  c.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')mostrar(atual-1); if(e.key==='ArrowRight')mostrar(atual+1);});
+  var x0=null;
+  c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  c.addEventListener('touchend',function(e){if(x0===null)return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40) mostrar(atual+(dx<0?1:-1)); x0=null;});
+  if(reduzir){btnPausa.style.display='none';}
+  mostrar(0);
+})();
+</script>"""
+
+
 def build():
     site, posts = load_posts()
     ensure_generic_images(posts)
@@ -423,7 +537,7 @@ def build():
     cards = "".join(post_card(p) for p in posts)
     home_body = f"""
 <div class="layout light"><div>
-<section class="hero">{vs_card(featured, big=True)}</section>
+{carrossel_html(top_carrossel(posts, site))}
 <div class="section-head"><h2>Últimos <span class="hl">comparativos</span></h2><a href="/comparativos/">Ver todos →</a></div>
 <div class="grid">{cards}</div>
 <div class="empty" id="busca-vazia" style="display:none">Nenhum comparativo encontrado para essa busca.</div>

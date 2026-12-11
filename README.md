@@ -29,6 +29,14 @@ original e para o código no GitHub.
 3. Commit + push na branch `main` — o Cloudflare Pages publica
    automaticamente a cada push.
 
+## Carrossel da home (Top 10)
+
+- Por padrão mostra os 10 comparativos com mais estrelas no GitHub (campo `stars`).
+- Para escolher manualmente, adicione em `content/posts.json` → `site.carrossel`
+  uma lista de slugs na ordem desejada, ex.: `"carrossel": ["wsm", "rustdesk"]`.
+- Gira a cada 6 s; pausa com o mouse em cima, no botão ❚❚ ou se o visitante
+  preferir menos movimento. Clicar na imagem abre o comparativo.
+
 ## Regras do conteúdo
 
 - Preços sempre verificados na página oficial do fornecedor; nunca inventar.
