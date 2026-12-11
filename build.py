@@ -609,7 +609,7 @@ def build():
 <div class="page-head"><span class="pill pill-green">▦ Programas</span>
 <h1>Diretório de <span class="hl">programas</span></h1>
 <p>Todos os aplicativos gratuitos do GitApp, com o software pago que cada um substitui e o preço dele.</p></div>
-{rows}
+<div class="dir-list">{rows}</div>
 </div>
 {sidebar(posts, picks)}
 </div>

@@ -326,11 +326,15 @@ img, svg { display: block; }
 .dir-sub { font-size: 13.5px; margin-top: 4px; color: var(--muted); }
 .dir-sub b { color: var(--text); }
 .dir-row .links { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
-@media (max-width: 760px) {
+/* A linha se adapta à largura da lista (não só da tela): */
+.dir-list { container-type: inline-size; }
+@container (max-width: 700px) {            /* lista média: botões descem para baixo das miniaturas e do texto */
+  .dir-row { grid-template-columns: 232px minmax(0, 1fr); }
+  .dir-row .links { grid-column: 1 / -1; justify-content: flex-start; }
+}
+@container (max-width: 480px) {            /* lista estreita (celular): tudo empilhado */
   .dir-row { grid-template-columns: 1fr; gap: 10px; padding: 12px; }
-  .dir-thumbs { justify-content: flex-start; }
   .dir-mini { width: calc(50% - 17px); height: 84px; }
-  .dir-row .links { justify-content: flex-start; }
 }
 .tips { max-width: 780px; }
 .tips h2 { font-size: 20px; margin: 26px 0 8px; }
