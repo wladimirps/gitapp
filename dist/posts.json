@@ -1,5 +1,23 @@
 [
   {
+    "slug": "idroid",
+    "title": "iDroid — rode o iOS no Android, sem root e sem emulação",
+    "short": "iDroid vs Corellium",
+    "category": "Utilitários",
+    "free": "iDroid",
+    "paid": "Corellium",
+    "url": "/comparativo/idroid/"
+  },
+  {
+    "slug": "batteryhub",
+    "title": "BatteryHub — a bateria do mouse, do fone e do controle na barra de tarefas",
+    "short": "BatteryHub vs Bluetooth Battery Monitor",
+    "category": "Utilitários",
+    "free": "BatteryHub",
+    "paid": "Bluetooth Battery Monitor",
+    "url": "/comparativo/batteryhub/"
+  },
+  {
     "slug": "zulip",
     "title": "ZULIP — CHAT DE EQUIPE ORGANIZADO POR TÓPICOS, DE GRAÇA, NO LUGAR DO SLACK",
     "short": "Zulip vs Slack",
