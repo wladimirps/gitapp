@@ -367,6 +367,16 @@ document.addEventListener('DOMContentLoaded', function () {
 """
 
 
+def _css_ver():
+    """Versão do CSS = hash do conteúdo: o navegador baixa de novo só quando o arquivo muda."""
+    import hashlib
+    with open(os.path.join(ROOT, "assets", "style.css"), "rb") as fh:
+        return hashlib.sha1(fh.read()).hexdigest()[:10]
+
+
+CSS_VER = _css_ver()
+
+
 def page(title, desc, active, body, extra_head="", og_image=None):
     og = ""
     if og_image:
@@ -386,7 +396,7 @@ def page(title, desc, active, body, extra_head="", og_image=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
 <script>try{{var t=localStorage.getItem('gitapp-theme');if(!t){{t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}}document.documentElement.setAttribute('data-theme',t);}}catch(e){{document.documentElement.setAttribute('data-theme','dark');}}</script>
 {extra_head}
 </head>
