@@ -1,5 +1,32 @@
 [
   {
+    "slug": "opengym",
+    "title": "openGym — treino de academia completo no iPhone, Apple Watch e Android, sem assinatura",
+    "short": "openGym vs Hevy Pro",
+    "category": "Produtividade",
+    "free": "openGym",
+    "paid": "Hevy Pro",
+    "url": "/comparativo/opengym/"
+  },
+  {
+    "slug": "filee",
+    "title": "Filee — converta 270 formatos arrastando o arquivo, sem upload e sem instalar o Office",
+    "short": "Filee vs UniConverter",
+    "category": "Utilitários",
+    "free": "Filee",
+    "paid": "Wondershare UniConverter",
+    "url": "/comparativo/filee/"
+  },
+  {
+    "slug": "argus",
+    "title": "Argus — um Gerenciador de Tarefas moderno para o Windows, com histórico e regras de prioridade",
+    "short": "Argus vs Process Lasso Pro",
+    "category": "Utilitários",
+    "free": "Argus",
+    "paid": "Process Lasso Pro",
+    "url": "/comparativo/argus/"
+  },
+  {
     "slug": "idroid",
     "title": "iDroid — rode o iOS no Android, sem root e sem emulação",
     "short": "iDroid vs Corellium",

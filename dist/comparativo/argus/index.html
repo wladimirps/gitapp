@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argus — um Gerenciador de Tarefas moderno para o Windows, com histórico e regras de prioridade — GitApp</title>
+<meta name="description" content="Um Gerenciador de Tarefas para Windows 10/11 feito em Rust: processos em árvore, uso de CPU, memória, disco e GPU, regras de prioridade, inicialização, conexões de rede e 7 dias de histórico — grátis e em português.">
+<meta property="og:title" content="Argus — um Gerenciador de Tarefas moderno para o Windows, com histórico e regras de prioridade — GitApp">
+<meta property="og:description" content="Um Gerenciador de Tarefas para Windows 10/11 feito em Rust: processos em árvore, uso de CPU, memória, disco e GPU, regras de prioridade, inicialização, conexões de rede e 7 dias de histórico — grátis e em português.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/argus-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/argus-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Utilitários</span>
+<h1>Argus — um Gerenciador de Tarefas moderno para o Windows, com histórico e regras de prioridade</h1>
+<p class="lede">Um Gerenciador de Tarefas para Windows 10/11 feito em Rust: processos em árvore, uso de CPU, memória, disco e GPU, regras de prioridade, inicialização, conexões de rede e 7 dias de histórico — grátis e em português.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-11 · Linguagem: Rust · <a href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/argus-paid.svg" alt="Process Lasso Pro" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Process Lasso Pro</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Regras persistentes de prioridade e afinidade de CPU</li><li>ProBalance e Performance Mode</li><li>Modo de eficiência por processo</li><li>Planos de energia automáticos</li><li>Também oferece edição gratuita com recursos limitados</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">US$ 39,95 (licença vitalícia, 1 PC) — em promoção por US$ 23,97 em 10/12/2026</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://bitsum.com/get-lasso-pro/" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/argus-free.svg" alt="Argus" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Argus</h2>
+    <div class="role">Licença: AGPL-3.0</div>
+    <ul><li>Processos por app, em árvore ou em lista (CPU, memória, disco e GPU)</li><li>Regras de prioridade e de modo de eficiência</li><li>Serviços, inicialização, conexões TCP/UDP e portas</li><li>Descobre qual processo está usando um arquivo</li><li>Histórico de 7 dias e atalho global Ctrl+Alt+Esc</li><li>Interface em português do Brasil e mais 13 idiomas</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/Ray-lea/Argus/releases/latest" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">US$ 39,95 (licença vitalícia, 1 PC) — em promoção por US$ 23,97 em 10/12/2026</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 39,95 (ou US$ 23,97 na promoção)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">AGPL-3.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~7.300</div></div>
+</div>
+<div class="prose">
+<p>O Argus é um substituto moderno para o Gerenciador de Tarefas do Windows. Ele mostra os processos agrupados por aplicativo, em árvore ou em lista, com uso de CPU, memória, disco e GPU de cada um, e deixa encerrar um processo ou a árvore inteira com um clique.</p><p>A diferença está no que vem além do básico: regras de prioridade e de modo de eficiência por programa, gráficos de desempenho de CPU, memória, disco, rede, GPU e bateria, gerenciamento de serviços e de itens de inicialização, lista de conexões TCP/UDP e portas abertas — e um histórico de 7 dias para descobrir o que pesou no PC ontem à tarde. Dá até para arrastar um arquivo para a janela e ver qual processo está segurando ele.</p><p>É o tipo de controle fino que o Process Lasso Pro vende em licença. O Argus é feito em Rust, tem interface nativa (com efeito Mica no Windows 11), atalho global Ctrl+Alt+Esc e tradução para português do Brasil.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Argus <span class="free-col">(grátis)</span></th><th>Process Lasso Pro (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>US$ 39,95 (licença vitalícia, 1 PC) — em promoção por US$ 23,97 em 10/12/2026</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>US$ 39,95 (licença vitalícia, 1 PC) — em promoção por US$ 23,97 em 10/12/2026</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 39,95 (ou US$ 23,97 na promoção)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (AGPL-3.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Projeto novo e em desenvolvimento rápido. Exige placa de vídeo com suporte a DirectX 11. Recursos que mexem em serviços e prioridades podem pedir modo administrador — use com cuidado.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o instalador Argus_&lt;versão&gt;_x64-setup.exe (ou a versão portátil) na página de releases do GitHub ou no site argustask.com.</li><li>Instale no Windows 10 22H2 ou no Windows 11 (x64 ou ARM64). O programa funciona sem direitos de administrador; o modo administrador é opcional.</li><li>Abra com Ctrl+Alt+Esc, troque o idioma para português nas configurações e crie suas regras de prioridade.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/Ray-lea/Argus/releases/latest" target="_blank" rel="noopener">⬇ Baixar Argus grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/Ray-lea/Argus" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://bitsum.com/get-lasso-pro/" target="_blank" rel="noopener">Ver Process Lasso Pro ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fargus%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fargus%2F&text=Argus%20%E2%80%94%20um%20Gerenciador%20de%20Tarefas%20moderno%20para%20o%20Windows%2C%20com%20hist%C3%B3rico%20e%20regras%20de%20prioridade" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fargus%2F&text=Argus%20%E2%80%94%20um%20Gerenciador%20de%20Tarefas%20moderno%20para%20o%20Windows%2C%20com%20hist%C3%B3rico%20e%20regras%20de%20prioridade" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Argus%20%E2%80%94%20um%20Gerenciador%20de%20Tarefas%20moderno%20para%20o%20Windows%2C%20com%20hist%C3%B3rico%20e%20regras%20de%20prioridade%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fargus%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Filee — converta 270 formatos arrastando o arquivo, sem upload e sem instalar o Office Filee vs UniConverter Filee Wondershare UniConverter Utilitários">
+
+<a class="banner" href="/comparativo/filee/" aria-label="Filee vs UniConverter">
+  <span class="banner-side banner-paid has-img" style="background:#0071E3">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/filee-paid.svg" alt="Wondershare UniConverter" loading="lazy" decoding="async"><span class="banner-mono">UC</span>
+    <span class="banner-name">Wondershare UniConverter</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/filee-free.svg" alt="Filee" loading="lazy" decoding="async"><span class="banner-mono">FI</span>
+    <span class="banner-name">Filee</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/filee/">Filee — converta 270 formatos arrastando o arquivo, sem upload e sem instalar o Office</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 11 de dez. de 2026</div>
+  <p>Segure uma tecla, arraste o arquivo e solte no formato: imagens, PDF, documentos do Office, vídeo, áudio, e-books e compactados, tudo offline no seu PC — grátis e de código aberto.</p>
+  <a class="btn btn-leia" href="/comparativo/filee/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ffilee%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ffilee%2F&text=Filee%20%E2%80%94%20converta%20270%20formatos%20arrastando%20o%20arquivo%2C%20sem%20upload%20e%20sem%20instalar%20o%20Office" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ffilee%2F&text=Filee%20%E2%80%94%20converta%20270%20formatos%20arrastando%20o%20arquivo%2C%20sem%20upload%20e%20sem%20instalar%20o%20Office" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Filee%20%E2%80%94%20converta%20270%20formatos%20arrastando%20o%20arquivo%2C%20sem%20upload%20e%20sem%20instalar%20o%20Office%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ffilee%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="iDroid — rode o iOS no Android, sem root e sem emulação iDroid vs Corellium iDroid Corellium Utilitários">
+
+<a class="banner" href="/comparativo/idroid/" aria-label="iDroid vs Corellium">
+  <span class="banner-side banner-paid has-img" style="background:#1E40AF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/idroid-paid.svg" alt="Corellium" loading="lazy" decoding="async"><span class="banner-mono">CO</span>
+    <span class="banner-name">Corellium</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/idroid-free.svg" alt="iDroid" loading="lazy" decoding="async"><span class="banner-mono">ID</span>
+    <span class="banner-name">iDroid</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/idroid/">iDroid — rode o iOS no Android, sem root e sem emulação</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 10 de dez. de 2026</div>
+  <p>Roda o iOS sem modificações dentro de um app comum no Android: sem root, sem flash e sem emulação de CPU — abre o app e você está no iOS, com até 120 fps.</p>
+  <a class="btn btn-leia" href="/comparativo/idroid/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fidroid%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fidroid%2F&text=iDroid%20%E2%80%94%20rode%20o%20iOS%20no%20Android%2C%20sem%20root%20e%20sem%20emula%C3%A7%C3%A3o" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fidroid%2F&text=iDroid%20%E2%80%94%20rode%20o%20iOS%20no%20Android%2C%20sem%20root%20e%20sem%20emula%C3%A7%C3%A3o" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=iDroid%20%E2%80%94%20rode%20o%20iOS%20no%20Android%2C%20sem%20root%20e%20sem%20emula%C3%A7%C3%A3o%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fidroid%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="BatteryHub — a bateria do mouse, do fone e do controle na barra de tarefas BatteryHub vs Bluetooth Battery Monitor BatteryHub Bluetooth Battery Monitor Utilitários">
+
+<a class="banner" href="/comparativo/batteryhub/" aria-label="BatteryHub vs Bluetooth Battery Monitor">
+  <span class="banner-side banner-paid has-img" style="background:#0B5FFF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/batteryhub-paid.svg" alt="Bluetooth Battery Monitor" loading="lazy" decoding="async"><span class="banner-mono">BB</span>
+    <span class="banner-name">Bluetooth Battery Monitor</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/batteryhub-free.svg" alt="BatteryHub" loading="lazy" decoding="async"><span class="banner-mono">BH</span>
+    <span class="banner-name">BatteryHub</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/batteryhub/">BatteryHub — a bateria do mouse, do fone e do controle na barra de tarefas</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 10 de dez. de 2026</div>
+  <p>Mostra a bateria do mouse, do fone, do teclado e do controle sem fio direto na barra de tarefas do Windows 10/11 — sem abrir o software pesado de cada fabricante.</p>
+  <a class="btn btn-leia" href="/comparativo/batteryhub/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fbatteryhub%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fbatteryhub%2F&text=BatteryHub%20%E2%80%94%20a%20bateria%20do%20mouse%2C%20do%20fone%20e%20do%20controle%20na%20barra%20de%20tarefas" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fbatteryhub%2F&text=BatteryHub%20%E2%80%94%20a%20bateria%20do%20mouse%2C%20do%20fone%20e%20do%20controle%20na%20barra%20de%20tarefas" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=BatteryHub%20%E2%80%94%20a%20bateria%20do%20mouse%2C%20do%20fone%20e%20do%20controle%20na%20barra%20de%20tarefas%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fbatteryhub%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
