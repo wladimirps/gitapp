@@ -569,13 +569,31 @@ def build():
           page("Comparativos — GitApp | Tudo no Free.com", site["description"], "/comparativos/", comp_body))
 
     # ---- programas (diretório) ----
+    def mini(lado, cls, rotulo):
+        """Miniatura de um lado do comparativo (imagem pequena + selo Pago/Grátis)."""
+        img = lado.get("image")
+        foto = (f'<img src="/{esc(img)}" alt="{esc(lado["name"])}" loading="lazy" decoding="async" '
+                f'style="object-position:{esc(lado.get("image_pos", "center"))}" class="fit-{esc(lado.get("image_fit", "cover"))}">') if img else ""
+        return f'<span class="dir-mini {cls}">{foto}<span class="dir-tag">{rotulo}</span></span>'
+
     rows = ""
     for p in sorted(posts, key=lambda x: x["free"]["name"].lower()):
-        rows += (f'<div class="dir-row"><div><div class="nm">{esc(p["free"]["name"])}</div>'
-                 f'<div class="ds">{esc(p["category"])} · Licença: {esc(p["free"]["license"])} · ★ {esc(p["stars"])} no GitHub</div></div>'
-                 f'<div class="ds">no lugar de <b style="color:#fff">{esc(p["paid"]["name"])}</b> — {esc(p["paid"]["price"])}</div>'
-                 f'<div class="links"><a class="btn btn-free btn-sm" href="/comparativo/{p["slug"]}/">Ver comparativo →</a> '
-                 f'<a class="btn btn-ghost btn-sm" href="{esc(p["free"]["github"])}" target="_blank" rel="noopener">GitHub ↗</a></div></div>')
+        url = f'/comparativo/{p["slug"]}/'
+        rows += f"""
+<div class="dir-row">
+  <a class="dir-thumbs" href="{url}" aria-label="Ver comparativo {esc(p["short"])}">
+    {mini(p["paid"], "mini-paid", "Pago")}<span class="dir-vs">VS</span>{mini(p["free"], "mini-free", "Grátis")}
+  </a>
+  <div class="dir-info">
+    <a class="nm" href="{url}">{esc(p["free"]["name"])}</a>
+    <div class="ds">{esc(p["category"])} · Licença: {esc(p["free"]["license"])} · ★ {esc(p["stars"])} no GitHub</div>
+    <div class="dir-sub">no lugar de <b>{esc(p["paid"]["name"])}</b> <span>— {esc(p["paid"]["price"])}</span></div>
+  </div>
+  <div class="links">
+    <a class="btn btn-free btn-sm" href="{url}">Ver comparativo →</a>
+    <a class="btn btn-ghost btn-sm" href="{esc(p["free"]["github"])}" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</div>"""
     prog_body = f"""
 <div class="layout light"><div>
 <div class="page-head"><span class="pill pill-green">▦ Programas</span>
