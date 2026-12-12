@@ -4480,42 +4480,16 @@
    "title": "BatteryHub — a bateria do mouse, do fone e do controle na barra de tarefas"
   },
   {
-   "slug": "argus",
-   "date": "2026-12-11",
-   "featured": false,
-   "category": "Utilitários",
-   "category_slug": "utilitarios",
-   "tags": [
-    "sistemas-operacionais"
-   ],
-   "title": "Argus — um Gerenciador de Tarefas moderno para o Windows, com histórico e regras de prioridade",
-   "short": "Argus vs Process Lasso Pro",
-   "summary": "Um Gerenciador de Tarefas para Windows 10/11 feito em Rust: processos em árvore, uso de CPU, memória, disco e GPU, regras de prioridade, inicialização, conexões de rede e 7 dias de histórico — grátis e em português.",
    "body": [
     "O Argus é um substituto moderno para o Gerenciador de Tarefas do Windows. Ele mostra os processos agrupados por aplicativo, em árvore ou em lista, com uso de CPU, memória, disco e GPU de cada um, e deixa encerrar um processo ou a árvore inteira com um clique.",
     "A diferença está no que vem além do básico: regras de prioridade e de modo de eficiência por programa, gráficos de desempenho de CPU, memória, disco, rede, GPU e bateria, gerenciamento de serviços e de itens de inicialização, lista de conexões TCP/UDP e portas abertas — e um histórico de 7 dias para descobrir o que pesou no PC ontem à tarde. Dá até para arrastar um arquivo para a janela e ver qual processo está segurando ele.",
     "É o tipo de controle fino que o Process Lasso Pro vende em licença. O Argus é feito em Rust, tem interface nativa (com efeito Mica no Windows 11), atalho global Ctrl+Alt+Esc e tradução para português do Brasil."
    ],
-   "paid": {
-    "name": "Process Lasso Pro",
-    "short": "PL",
-    "color": "#1F6FEB",
-    "price": "US$ 39,95 (licença vitalícia, 1 PC) — em promoção por US$ 23,97 em 10/12/2026",
-    "savings": "US$ 39,95 (ou US$ 23,97 na promoção)",
-    "url": "https://bitsum.com/get-lasso-pro/",
-    "features": [
-     "Regras persistentes de prioridade e afinidade de CPU",
-     "ProBalance e Performance Mode",
-     "Modo de eficiência por processo",
-     "Planos de energia automáticos",
-     "Também oferece edição gratuita com recursos limitados"
-    ]
-   },
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-11",
+   "featured": false,
    "free": {
-    "name": "Argus",
-    "short": "AG",
-    "license": "AGPL-3.0",
-    "github": "https://github.com/Ray-lea/Argus",
     "download": "https://github.com/Ray-lea/Argus/releases/latest",
     "features": [
      "Processos por app, em árvore ou em lista (CPU, memória, disco e GPU)",
@@ -4524,54 +4498,54 @@
      "Descobre qual processo está usando um arquivo",
      "Histórico de 7 dias e atalho global Ctrl+Alt+Esc",
      "Interface em português do Brasil e mais 13 idiomas"
-    ]
+    ],
+    "github": "https://github.com/Ray-lea/Argus",
+    "license": "AGPL-3.0",
+    "name": "Argus",
+    "short": "AG"
    },
    "howto": [
     "Baixe o instalador Argus_<versão>_x64-setup.exe (ou a versão portátil) na página de releases do GitHub ou no site argustask.com.",
     "Instale no Windows 10 22H2 ou no Windows 11 (x64 ou ARM64). O programa funciona sem direitos de administrador; o modo administrador é opcional.",
     "Abra com Ctrl+Alt+Esc, troque o idioma para português nas configurações e crie suas regras de prioridade."
    ],
-   "warning": "Projeto novo e em desenvolvimento rápido. Exige placa de vídeo com suporte a DirectX 11. Recursos que mexem em serviços e prioridades podem pedir modo administrador — use com cuidado.",
+   "language": "Rust",
+   "paid": {
+    "color": "#1F6FEB",
+    "features": [
+     "Regras persistentes de prioridade e afinidade de CPU",
+     "ProBalance e Performance Mode",
+     "Modo de eficiência por processo",
+     "Planos de energia automáticos",
+     "Também oferece edição gratuita com recursos limitados"
+    ],
+    "name": "Process Lasso Pro",
+    "price": "US$ 39,95 (licença vitalícia, 1 PC) — em promoção por US$ 23,97 em 10/12/2026",
+    "savings": "US$ 39,95 (ou US$ 23,97 na promoção)",
+    "short": "PL",
+    "url": "https://bitsum.com/get-lasso-pro/"
+   },
+   "short": "Argus vs Process Lasso Pro",
+   "slug": "argus",
    "stars": "~7.300",
-   "language": "Rust"
+   "summary": "Um Gerenciador de Tarefas para Windows 10/11 feito em Rust: processos em árvore, uso de CPU, memória, disco e GPU, regras de prioridade, inicialização, conexões de rede e 7 dias de histórico — grátis e em português.",
+   "tags": [
+    "sistemas-operacionais"
+   ],
+   "title": "Argus — um Gerenciador de Tarefas moderno para o Windows, com histórico e regras de prioridade",
+   "warning": "Projeto novo e em desenvolvimento rápido. Exige placa de vídeo com suporte a DirectX 11. Recursos que mexem em serviços e prioridades podem pedir modo administrador — use com cuidado."
   },
   {
-   "slug": "filee",
-   "date": "2026-12-11",
-   "featured": false,
-   "category": "Utilitários",
-   "category_slug": "utilitarios",
-   "tags": [
-    "utilitarios"
-   ],
-   "title": "Filee — converta 270 formatos arrastando o arquivo, sem upload e sem instalar o Office",
-   "short": "Filee vs UniConverter",
-   "summary": "Segure uma tecla, arraste o arquivo e solte no formato: imagens, PDF, documentos do Office, vídeo, áudio, e-books e compactados, tudo offline no seu PC — grátis e de código aberto.",
    "body": [
     "O Filee virou sensação no GitHub com uma ideia simples: segure Ctrl, arraste um arquivo no Explorador e um menu circular de formatos aparece no cursor. Solte sobre o formato desejado e pronto — a conversão acontece no seu computador, sem mandar nada para a internet.",
     "Ele cobre cerca de 270 formatos: imagens, PDF, Word, Excel e PowerPoint (sem precisar do Office instalado), vídeo, áudio, e-books e arquivos compactados. Converte vários arquivos em paralelo, encontra sozinho rotas de várias etapas quando não existe conversão direta, recorta antes de converter, vigia pastas e converte tudo que cair nelas, e ainda tem menu de botão direito e um comando filee para scripts.",
     "É o trabalho que programas como o Wondershare UniConverter cobram por assinatura — aqui grátis, com licença MIT, interface em português e sem enviar seus arquivos para servidor nenhum."
    ],
-   "paid": {
-    "name": "Wondershare UniConverter",
-    "short": "UC",
-    "color": "#0071E3",
-    "price": "US$ 39,99/ano (plano perpétuo: US$ 55,99) — Windows",
-    "savings": "US$ 39,99 em 1 ano",
-    "url": "https://videoconverter.wondershare.com/buy/video-converter-win.html",
-    "features": [
-     "Conversão de vídeo, áudio e imagem em lote",
-     "Compressão de vídeo",
-     "Download de vídeos de sites",
-     "Edição básica (cortar, recortar, marca d'água)",
-     "Ferramentas de IA com créditos"
-    ]
-   },
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-11",
+   "featured": false,
    "free": {
-    "name": "Filee",
-    "short": "FI",
-    "license": "MIT",
-    "github": "https://github.com/KnifeLemon/Filee",
     "download": "https://github.com/KnifeLemon/Filee/releases/latest",
     "features": [
      "Cerca de 270 formatos, 100% offline",
@@ -4580,54 +4554,54 @@
      "Conversão em lote e rotas de várias etapas automáticas",
      "Pastas vigiadas, botão direito e linha de comando",
      "Interface em português e tema claro/escuro"
-    ]
+    ],
+    "github": "https://github.com/KnifeLemon/Filee",
+    "license": "MIT",
+    "name": "Filee",
+    "short": "FI"
    },
    "howto": [
     "Baixe o instalador para Windows na página de releases do GitHub, instale pela Microsoft Store ou rode no PowerShell: winget install KnifeLemon.Filee",
     "Na instalação, marque as opções de menu de botão direito e de linha de comando, se quiser.",
     "Segure Ctrl, arraste um arquivo e solte no formato desejado no menu circular. O arquivo convertido aparece ao lado do original."
    ],
-   "warning": "As versões para macOS (ainda sem notarização da Apple) e Linux são prévias. No Linux, o gesto de arrastar exige X11; no Wayland, use a área de soltar ou o menu do gerenciador de arquivos. Alguns formatos usam componentes de terceiros, com licenças próprias.",
+   "language": "C#",
+   "paid": {
+    "color": "#0071E3",
+    "features": [
+     "Conversão de vídeo, áudio e imagem em lote",
+     "Compressão de vídeo",
+     "Download de vídeos de sites",
+     "Edição básica (cortar, recortar, marca d'água)",
+     "Ferramentas de IA com créditos"
+    ],
+    "name": "Wondershare UniConverter",
+    "price": "US$ 39,99/ano (plano perpétuo: US$ 55,99) — Windows",
+    "savings": "US$ 39,99 em 1 ano",
+    "short": "UC",
+    "url": "https://videoconverter.wondershare.com/buy/video-converter-win.html"
+   },
+   "short": "Filee vs UniConverter",
+   "slug": "filee",
    "stars": "~21.000",
-   "language": "C#"
+   "summary": "Segure uma tecla, arraste o arquivo e solte no formato: imagens, PDF, documentos do Office, vídeo, áudio, e-books e compactados, tudo offline no seu PC — grátis e de código aberto.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Filee — converta 270 formatos arrastando o arquivo, sem upload e sem instalar o Office",
+   "warning": "As versões para macOS (ainda sem notarização da Apple) e Linux são prévias. No Linux, o gesto de arrastar exige X11; no Wayland, use a área de soltar ou o menu do gerenciador de arquivos. Alguns formatos usam componentes de terceiros, com licenças próprias."
   },
   {
-   "slug": "opengym",
-   "date": "2026-12-11",
-   "featured": false,
-   "category": "Produtividade",
-   "category_slug": "produtividade",
-   "tags": [
-    "produtividade"
-   ],
-   "title": "openGym — treino de academia completo no iPhone, Apple Watch e Android, sem assinatura",
-   "short": "openGym vs Hevy Pro",
-   "summary": "Monte rotinas, registre séries e cargas, veja o mapa dos músculos treinados e importe seu histórico do Hevy, Strong e FitNotes — grátis, sem conta obrigatória e em português.",
    "body": [
     "O openGym é um app de treino de academia e peso corporal de código aberto que chegou ao topo das tendências do GitHub. Você monta uma rotina para cada dia da semana a partir de mais de 5.600 exercícios com animações, busca por músculo ou equipamento, e segue o treino guiado com as cargas já preenchidas, cronômetro de descanso e aviso de recorde pessoal.",
     "Ele acompanha a evolução de verdade: regras de progressão de carga, estimativa de 1RM, mapa de músculos treinados, em recuperação e esquecidos, gráfico de peso corporal, fotos de progresso e um calendário anual de atividade. Integra com Apple Health e Health Connect, tem app para Apple Watch e importa o histórico de Hevy, Strong, FitNotes e Apple Health.",
     "Tudo o que os apps pagos de treino cobram por mês, sem assinatura e sem obrigar a criar conta: os dados ficam no celular, e quem quiser pode hospedar o próprio servidor para sincronizar."
    ],
-   "paid": {
-    "name": "Hevy Pro",
-    "short": "HV",
-    "color": "#1E90FF",
-    "price": "US$ 2,99/mês ou US$ 23,99/ano (App Store dos EUA)",
-    "savings": "US$ 23,99 em 1 ano",
-    "url": "https://www.hevyapp.com/hevy-pricing-comparison/",
-    "features": [
-     "Rotinas e exercícios personalizados ilimitados",
-     "Histórico de gráficos ilimitado",
-     "Medidas corporais ilimitadas",
-     "Hevy Trainer",
-     "Apps para iPhone, Android, web e relógios"
-    ]
-   },
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-11",
+   "featured": false,
    "free": {
-    "name": "openGym",
-    "short": "OG",
-    "license": "AGPL-3.0",
-    "github": "https://github.com/DuarteSantos8/openGym",
     "download": "https://github.com/DuarteSantos8/openGym/releases/latest",
     "features": [
      "Mais de 5.600 exercícios com animação",
@@ -4636,16 +4610,213 @@
      "Importa de Hevy, Strong, FitNotes e Apple Health",
      "Apple Watch, widgets e Health Connect",
      "26 idiomas, sem conta obrigatória"
-    ]
+    ],
+    "github": "https://github.com/DuarteSantos8/openGym",
+    "license": "AGPL-3.0",
+    "name": "openGym",
+    "short": "OG"
    },
    "howto": [
     "No iPhone ou iPad, instale pela App Store (o app do Apple Watch vem junto).",
     "No Android, baixe o APK na página de releases do GitHub — a versão Standard (cerca de 315 MB) já atende a maioria dos celulares.",
     "Monte sua rotina da semana e, se vier de outro app, importe o histórico em Configurações."
    ],
-   "warning": "O APK é grande (de 315 MB a 760 MB, conforme a qualidade das animações). A versão para Google Play ainda está em teste fechado. As imagens e animações dos exercícios têm licença própria, separada da licença AGPL do código.",
+   "language": "TypeScript",
+   "paid": {
+    "color": "#1E90FF",
+    "features": [
+     "Rotinas e exercícios personalizados ilimitados",
+     "Histórico de gráficos ilimitado",
+     "Medidas corporais ilimitadas",
+     "Hevy Trainer",
+     "Apps para iPhone, Android, web e relógios"
+    ],
+    "name": "Hevy Pro",
+    "price": "US$ 2,99/mês ou US$ 23,99/ano (App Store dos EUA)",
+    "savings": "US$ 23,99 em 1 ano",
+    "short": "HV",
+    "url": "https://www.hevyapp.com/hevy-pricing-comparison/"
+   },
+   "short": "openGym vs Hevy Pro",
+   "slug": "opengym",
    "stars": "~25.700",
-   "language": "TypeScript"
+   "summary": "Monte rotinas, registre séries e cargas, veja o mapa dos músculos treinados e importe seu histórico do Hevy, Strong e FitNotes — grátis, sem conta obrigatória e em português.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "openGym — treino de academia completo no iPhone, Apple Watch e Android, sem assinatura",
+   "warning": "O APK é grande (de 315 MB a 760 MB, conforme a qualidade das animações). A versão para Google Play ainda está em teste fechado. As imagens e animações dos exercícios têm licença própria, separada da licença AGPL do código."
+  },
+  {
+   "body": [
+    "O Reims-Go coloca o macOS para rodar dentro do seu PC com Windows. É um aplicativo de desktop único, sem instalação: ele baixa o instalador direto dos servidores da Apple, cria a máquina virtual e cuida do dia a dia dela numa janela só — com área de transferência compartilhada, pastas compartilhadas, arrastar e soltar arquivos e até SSH e VS Code Remote-SSH para dentro do macOS virtual.",
+    "O diferencial é a GPU: os gráficos Metal do macOS rodam na sua placa de vídeo dedicada do Windows através do Vulkan, em vez da tela lenta e sem aceleração das VMs comuns. A instalação também dispensa terminal — um clique no modo de recuperação inicia o processo — e há pontos de restauração com um clique, clones instantâneos da VM, modo bandeja e linha de comando para quem prefere.",
+    "O comparativo aqui é invertido em relação ao Parallels Desktop: o Parallels roda o Windows dentro de um Mac e custa US$ 99,99 por ano na edição Standard; o Reims-Go faz o caminho contrário, trazendo o macOS para o PC que você já tem, de graça e com código aberto. O preço dessa liberdade é o estágio do projeto: ele é novo, os testes se concentraram em GPUs NVIDIA RTX com o macOS Tahoe 26, e a licença da Apple só permite virtualizar o macOS em hardware Apple — leia o aviso abaixo antes de usar."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-11",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.16/reims-go-v0.2.16-windows-amd64.exe",
+    "features": [
+     "macOS virtualizado no Windows 10/11 x64",
+     "Gráficos Metal acelerados via Vulkan na GPU dedicada",
+     "Instalador baixado direto da Apple, sem digitar comandos",
+     "Área de transferência, pastas compartilhadas e arrastar e soltar",
+     "Pontos de restauração e clones instantâneos da VM",
+     "Executável único e portátil, sem instalação"
+    ],
+    "github": "https://github.com/Nwflower/Reims-Go",
+    "license": "Apache-2.0",
+    "name": "Reims-Go",
+    "short": "RG"
+   },
+   "howto": [
+    "Baixe o reims-go-v0.2.16-windows-amd64.exe na página de releases do GitHub e dê dois cliques — não precisa instalar.",
+    "Na primeira abertura, escolha uma pasta de dados, deixe o app conferir o PC e instalar o runtime; se a virtualização estiver desligada, ele liga com um clique e pede para reiniciar o Windows.",
+    "Clique no + da barra lateral, escolha o instalador offline como fonte e inicie a VM.",
+    "No terminal de recuperação, clique no ícone de teclado para começar a instalação do macOS e, quando o Assistente de Configuração aparecer, saia do modo de recuperação e instale as Guest Tools pela página da VM."
+   ],
+   "language": "Go",
+   "paid": {
+    "color": "#D22630",
+    "features": [
+     "Windows, Linux e macOS em máquinas virtuais no Mac",
+     "Apps do Windows ao lado dos apps do Mac, sem reiniciar",
+     "Aceleração 3D DirectX e OpenGL",
+     "Área de transferência e pastas compartilhadas",
+     "Teste grátis de 14 dias"
+    ],
+    "name": "Parallels Desktop",
+    "price": "US$ 99,99/ano (Standard; Pro US$ 119,99/ano)",
+    "savings": "US$ 99,99 em 1 ano",
+    "short": "PD",
+    "url": "https://www.parallels.com/products/desktop/full/"
+   },
+   "short": "Reims-Go vs Parallels Desktop",
+   "slug": "reims-go",
+   "stars": "~3.831",
+   "summary": "Um lançador portátil que cria uma máquina virtual do macOS no Windows x86 com gráficos Metal acelerados pela sua GPU — instalação guiada, sem digitar comandos e sem mensalidade.",
+   "tags": [
+    "sistemas-operacionais"
+   ],
+   "title": "Reims-Go — macOS com aceleração de GPU dentro do Windows, sem comprar um Mac",
+   "warning": "Projeto em desenvolvimento inicial: os testes se concentraram em GPUs NVIDIA RTX e no macOS Tahoe 26; GPUs AMD e vídeo integrado ainda não foram verificados. Requisitos: Windows 10 ou 11 de 64 bits com virtualização ativada na BIOS, GPU dedicada compatível com Vulkan (RTX recomendada), pelo menos 16 GB de RAM e 150 GB livres fora do disco do sistema. O executável ainda não é assinado, então o Windows SmartScreen pode bloquear a primeira abertura (Mais informações → Executar assim mesmo). E atenção à licença: a Apple só permite virtualizar o macOS em hardware Apple — rodar num PC comum pode violar os termos dela; o próprio projeto recomenda uso apenas para estudo e pesquisa pessoal e não distribui nenhum arquivo da Apple."
+  },
+  {
+   "body": [
+    "O NeonClipping faz o trabalho do Opus Clip sem sair da sua máquina: você cola o link de um vídeo longo do YouTube, da Twitch ou do Kick (ou usa um MP4 seu) e ele devolve cortes verticais 9:16 com legendas queimadas, título e gancho para cada trecho. Nada é enviado para servidor nenhum — sem conta, sem assinatura e sem sistema de créditos.",
+    "Para ser rápido, ele não assiste ao vídeo inteiro: baixa só o áudio, aproveita as legendas do próprio YouTube quando existem, procura os momentos de maior energia (picos de volume, vozes levantadas, ação na tela) e pede a um modelo de linguagem local, via Ollama, para pontuar cada trecho e escrever título e gancho. Só os trechos escolhidos são baixados em vídeo. Nos testes do projeto, uma live de 85 minutos virou cortes em 97 segundos. Depois de gerar, dá para editar cada corte: 11 layouts de câmera e gameplay, 5 estilos de legenda, 52 idiomas de legenda e exportação em 1080p (com opção 4K).",
+    "O Opus Clip cobra a partir de US$ 15 por mês no plano Starter (o Pro sai por US$ 29 por mês) e processa tudo nos servidores dele, com limite de créditos por minuto de vídeo. O NeonClipping troca a conveniência da nuvem por uma instalação local: em compensação, não tem limite de minutos, não coloca marca d'água e os seus vídeos nunca saem do PC."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-11",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/iamajmeena/neonclipping/releases/latest/download/NeonClipping-Setup.bat",
+    "features": [
+     "Cortes 9:16 com legenda a partir de um link, em ~2 minutos",
+     "100% local: sem conta, sem créditos, sem upload",
+     "YouTube, Twitch, Kick ou MP4 próprio",
+     "11 layouts de facecam e gameplay, com busca automática da câmera",
+     "5 estilos de legenda em 52 idiomas, com exportação SRT",
+     "Cortes ao vivo durante a live, com controle pelo celular"
+    ],
+    "github": "https://github.com/iamajmeena/neonclipping",
+    "license": "AGPL-3.0",
+    "name": "NeonClipping",
+    "short": "NC"
+   },
+   "howto": [
+    "No Windows, baixe o NeonClipping-Setup.bat pelo link de download e dê dois cliques: ele confere o PC, instala Python e FFmpeg se faltarem, cria um atalho na área de trabalho e abre o app.",
+    "Cole o link do vídeo (YouTube, Twitch ou Kick) ou escolha um MP4 do seu computador.",
+    "Ajuste a duração mínima e máxima dos cortes e aperte o botão de gerar — os cortes aparecem um a um, com prévia e download em MP4.",
+    "Se quiser títulos e notas melhores, instale o Ollama com um modelo local; sem ele, os cortes são escolhidos só pelo áudio e pelo movimento."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#6D4AFF",
+    "features": [
+     "Cortes automáticos com IA a partir de vídeos longos",
+     "Legendas animadas e reenquadramento 9:16",
+     "Nota de viralidade para cada corte",
+     "Editor de texto e linha do tempo",
+     "Publicação e agendamento nas redes sociais"
+    ],
+    "name": "Opus Clip",
+    "price": "US$ 15/mês (Starter; Pro US$ 29/mês)",
+    "savings": "US$ 180 em 1 ano",
+    "short": "OC",
+    "url": "https://www.opus.pro/pricing"
+   },
+   "short": "NeonClipping vs Opus Clip",
+   "slug": "neonclipping",
+   "stars": "~3.514",
+   "summary": "Cole um link do YouTube, Twitch ou Kick e receba cortes verticais 9:16 com legendas em cerca de dois minutos — tudo processado localmente, sem conta, sem créditos e sem enviar o vídeo para a nuvem.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "NeonClipping — cortes verticais com legenda a partir de um link, rodando no seu PC",
+   "warning": "É um projeto novo e a instalação local pede Python (3.10 a 3.13) e FFmpeg — o instalador do Windows cuida disso, mas o de Mac/Linux ainda não foi testado num Mac de verdade pelo autor. Vídeos sem legenda do YouTube dependem de reconhecimento de voz local, que pode ser mais lento e menos preciso, e a qualidade das legendas varia por idioma. Uma GPU NVIDIA ajuda bastante na velocidade, mas não é obrigatória."
+  },
+  {
+   "body": [
+    "O LangCore Live2D Studio é um estúdio de avatar estilo VTuber que abre direto no navegador — desktop ou celular — sem instalar nada e sem usar o SDK fechado do Live2D. A personagem de demonstração foi decomposta de uma única folha de personagem em 47 camadas alinhadas, e o motor próprio em WebGL2 deforma cada parte com malhas de Bézier, máscaras de hardware e física de pêndulos acoplados para cabelo, saia e acessórios.",
+    "O rastreamento facial usa MediaPipe com os 52 parâmetros do padrão ARKit, rodando 100% no seu aparelho: o modo de privacidade vem ligado por padrão e mostra só os pontos do rosto, escondendo o vídeo da webcam. Dá para inspecionar cada uma das 47 camadas com zoom, carregar personagens e acessórios de repositórios públicos do GitHub com um parâmetro na URL e usar a skill de agente que acompanha o projeto para repetir o fluxo com um personagem novo.",
+    "O Live2D Cubism Editor, a ferramenta oficial, cobra US$ 88,48 no primeiro ano da assinatura PRO para uso independente (a versão FREE existe, mas com limites de malhas, parâmetros e textura). O LangCore não substitui o editor profissional para produzir um modelo do zero — ele é um estúdio de demonstração e experimentação, aberto e gratuito, que mostra até onde dá para chegar só com o navegador. Para quem quer testar avatar animado e rastreamento facial sem pagar assinatura, é um ótimo ponto de partida."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-11",
+   "featured": false,
+   "free": {
+    "download": "https://langcore-live2d-studio.togetherconsider.workers.dev",
+    "features": [
+     "Roda no navegador, sem instalação e sem SDK fechado",
+     "Personagem em 47 camadas com física Physics3",
+     "Rastreamento facial ARKit 52 local, com modo de privacidade",
+     "Inspeção de cada camada com zoom de 50% a 500%",
+     "Personagens e acessórios carregados de repositórios do GitHub",
+     "Interface para desktop e celular em 5 idiomas"
+    ],
+    "github": "https://github.com/Misakago/langcore-live2d-studio",
+    "license": "AGPL-3.0",
+    "name": "LangCore Live2D Studio",
+    "short": "LC"
+   },
+   "howto": [
+    "Abra a demonstração pelo link de download — funciona no navegador do PC ou do celular, sem instalar nada.",
+    "Explore os controles de expressão, física e camadas da personagem de demonstração.",
+    "Ative o rastreamento facial e permita o uso da webcam: o processamento é local e o modo de privacidade esconde o vídeo, mostrando só os pontos do rosto.",
+    "Para rodar a sua própria cópia, clone o repositório no GitHub e siga o início rápido do README (npm install e npm run dev)."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#F39800",
+    "features": [
+     "Editor profissional de rig e animação Live2D",
+     "Malhas, deformadores e parâmetros sem os limites da versão FREE",
+     "Física e sincronia labial para expressões",
+     "Exportação de vídeo e dados do modelo",
+     "Teste do PRO por 42 dias"
+    ],
+    "name": "Live2D Cubism Editor",
+    "price": "US$ 88,48/ano (PRO indie, 1º ano)",
+    "savings": "US$ 88,48 em 1 ano",
+    "short": "CE",
+    "url": "https://store.live2d.com/en/"
+   },
+   "short": "LangCore Live2D Studio vs Live2D Cubism Editor",
+   "slug": "langcore-live2d-studio",
+   "stars": "~2.636",
+   "summary": "Um estúdio Live2D que roda inteiro no navegador, sem SDK fechado: personagem em 47 camadas, física de cabelo e roupa e rastreamento facial ARKit 52 processado localmente, sem enviar sua webcam para servidor nenhum.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "LangCore Live2D Studio — avatar Live2D animado no navegador, com rastreamento facial local",
+   "warning": "Projeto recém-lançado (dezembro de 2026) e ainda em evolução rápida. O código é AGPL-3.0, mas a arte e os modelos da personagem têm licença separada CC BY-NC-ND 4.0 — uso comercial dos assets exige permissão por escrito. Ele não é um substituto completo do Cubism Editor para criar um modelo profissional do zero: o foco é o estúdio no navegador, o rig de demonstração e o rastreamento facial."
   }
  ],
  "site": {

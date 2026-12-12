@@ -1,5 +1,14 @@
 [
   {
+    "slug": "reims-go",
+    "title": "Reims-Go — macOS com aceleração de GPU dentro do Windows, sem comprar um Mac",
+    "short": "Reims-Go vs Parallels Desktop",
+    "category": "Utilitários",
+    "free": "Reims-Go",
+    "paid": "Parallels Desktop",
+    "url": "/comparativo/reims-go/"
+  },
+  {
     "slug": "opengym",
     "title": "openGym — treino de academia completo no iPhone, Apple Watch e Android, sem assinatura",
     "short": "openGym vs Hevy Pro",
@@ -7,6 +16,24 @@
     "free": "openGym",
     "paid": "Hevy Pro",
     "url": "/comparativo/opengym/"
+  },
+  {
+    "slug": "neonclipping",
+    "title": "NeonClipping — cortes verticais com legenda a partir de um link, rodando no seu PC",
+    "short": "NeonClipping vs Opus Clip",
+    "category": "Multimídia",
+    "free": "NeonClipping",
+    "paid": "Opus Clip",
+    "url": "/comparativo/neonclipping/"
+  },
+  {
+    "slug": "langcore-live2d-studio",
+    "title": "LangCore Live2D Studio — avatar Live2D animado no navegador, com rastreamento facial local",
+    "short": "LangCore Live2D Studio vs Live2D Cubism Editor",
+    "category": "Multimídia",
+    "free": "LangCore Live2D Studio",
+    "paid": "Live2D Cubism Editor",
+    "url": "/comparativo/langcore-live2d-studio/"
   },
   {
     "slug": "filee",
