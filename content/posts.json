@@ -4817,6 +4817,180 @@
    ],
    "title": "LangCore Live2D Studio — avatar Live2D animado no navegador, com rastreamento facial local",
    "warning": "Projeto recém-lançado (dezembro de 2026) e ainda em evolução rápida. O código é AGPL-3.0, mas a arte e os modelos da personagem têm licença separada CC BY-NC-ND 4.0 — uso comercial dos assets exige permissão por escrito. Ele não é um substituto completo do Cubism Editor para criar um modelo profissional do zero: o foco é o estúdio no navegador, o rig de demonstração e o rastreamento facial."
+  },
+  {
+   "body": [
+    "O Reloc roda no próprio iPhone ou iPad e simula a localização como se fosse um acessório GPS conectado ao aparelho. Ele cria um acessório virtual no sistema e envia as coordenadas nesse formato, então não precisa de computador, de arquivo de pareamento, de VPN nem de Wi-Fi — funciona até só na rede móvel, a partir do iOS/iPadOS 16.",
+    "Dá para fixar um ponto no mapa, buscar um endereço, digitar coordenadas, desenhar ou importar um trajeto (GPX) com ritmo de caminhada, corrida, bicicleta ou carro, e até andar livremente com um joystick virtual de 360°. Tem favoritos com etiquetas, backup em JSON, atalhos do iOS para começar e parar a simulação e mapas alternativos além do Apple Maps.",
+    "O Tenorshare iAnyGo faz o mesmo tipo de simulação a partir do computador (ou de apps próprios) e cobra US$ 12,95 por mês na edição Desktop, segundo a página oficial. O Reloc é gratuito e de código aberto (AGPL-3.0), mas pede instalação manual por assinatura própria, fora da App Store — e o autor anunciou o fim das atualizações do projeto, então ele deve ser tratado como uma ferramenta de teste, não como um produto em evolução. Leia o aviso abaixo antes de usar."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-12",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Reukix/Reloc/releases/latest",
+    "features": [
+     "Localização simulada direto no iPhone/iPad, sem computador",
+     "Ponto fixo, trajetos desenhados ou importados em GPX",
+     "Joystick virtual de 360° com velocidades ajustáveis",
+     "Atalhos do iOS para iniciar, trocar de rota e parar",
+     "Favoritos, backup em JSON e mapas alternativos",
+     "Sem VPN, sem pareamento e sem jailbreak"
+    ],
+    "github": "https://github.com/Reukix/Reloc",
+    "license": "AGPL-3.0",
+    "name": "Reloc",
+    "short": "RE"
+   },
+   "howto": [
+    "Baixe o IPA da versão mais recente na página de releases do GitHub (evite baixar pelo Safari do iOS, que pode truncar o arquivo; prefira o computador ou outro navegador).",
+    "Assine e instale o IPA com a sua ferramenta de assinatura própria — o app não está na App Store.",
+    "Abra o Reloc, escolha o ponto no mapa, busque um endereço ou digite as coordenadas, e toque em iniciar a localização.",
+    "Se a localização do sistema não trocar de imediato, use a opção de atualizar os serviços de localização do app e desligue e religue a Localização nos Ajustes pelo tempo indicado.",
+    "Ao terminar, toque em parar e restaurar para voltar ao GPS real do aparelho."
+   ],
+   "language": "Swift",
+   "paid": {
+    "color": "#0A84FF",
+    "features": [
+     "Muda a localização do iPhone e do Android com um clique",
+     "Rotas de um ou vários pontos e joystick de 360°",
+     "Importa e exporta rotas em GPX",
+     "Histórico e favoritos de localização",
+     "Teste grátis de 1 hora"
+    ],
+    "name": "Tenorshare iAnyGo",
+    "price": "US$ 12,95/mês (Desktop, página oficial)",
+    "savings": "US$ 155,40 em 1 ano",
+    "short": "IA",
+    "url": "https://www.tenorshare.com/products/ianygo-change-gps-location-iphone.html"
+   },
+   "short": "Reloc vs Tenorshare iAnyGo",
+   "slug": "reloc",
+   "stars": "~5.386",
+   "summary": "Um app para iPhone e iPad que simula a localização no nível de acessório, direto no aparelho: ponto fixo no mapa, trajetos, joystick virtual e atalhos, sem computador, sem VPN e sem mensalidade.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Reloc — simulação de localização no iPhone sem computador, sem VPN e sem assinatura",
+   "warning": "Uso responsável: simular localização pode violar os termos de uso de jogos, redes sociais e outros apps baseados em localização, e pode levar a restrições ou banimento da conta — o próprio projeto diz que ele é apenas para desenvolvimento e testes, e não oferece suporte para contornar regras de outros serviços. Atenção também ao estado do projeto: o autor anunciou que o Reloc parou de receber atualizações e manutenção, então correções para versões futuras do iOS não são garantidas. A instalação é manual, por assinatura própria do IPA (não assinado), e simulações a mais de 15 km do local real podem sofrer retorno à posição verdadeira pelas verificações do iOS, exigindo os ajustes descritos no README."
+  },
+  {
+   "body": [
+    "O Captae é um downloader e biblioteca de mídia que roda na sua máquina, no macOS, no Windows e no Linux. Você cola um link — ou clica no botão de download que a extensão coloca ao lado do vídeo no navegador — e ele escolhe a qualidade, baixa e guarda o arquivo numa biblioteca local, onde dá para buscar até por uma frase falada nas legendas e pular direto para aquele segundo.",
+    "Ele baixa só um trecho do vídeo, grava transmissões ao vivo a partir do momento em que você manda, assina canais e playlists para ficar de olho em vídeos novos, converte formatos, corta e junta trechos, gera legendas transcrevendo a fala no próprio computador e ainda conversa com assistentes de IA pelo protocolo MCP, para baixar e encontrar material a partir de um pedido em linguagem natural. Arquivos, biblioteca e sessões de login ficam só no seu computador.",
+    "O 4K Video Downloader Plus é o nome mais conhecido dessa categoria, com plano gratuito limitado e licenças pagas para liberar os recursos principais. O Captae entrega o download sem esses limites de quantidade, soma a biblioteca pesquisável e a transcrição local, e é gratuito e de código aberto (AGPL-3.0) — em troca, é um projeto novo, a extensão ainda é instalada manualmente e a interface ainda não tem português."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-12",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/sol1560/Captae/releases/latest",
+    "features": [
+     "Baixa vídeos e áudios de milhares de sites (via yt-dlp)",
+     "Biblioteca local pesquisável por título, etiquetas e legendas",
+     "Baixa só um trecho ou grava uma live em andamento",
+     "Transcrição de fala para legenda no próprio computador",
+     "Extensão de navegador com botão de download no vídeo",
+     "Servidor MCP para assistentes de IA baixarem e buscarem material"
+    ],
+    "github": "https://github.com/sol1560/Captae",
+    "license": "AGPL-3.0",
+    "name": "Captae",
+    "short": "CA"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema na página de releases do GitHub: .dmg para macOS (Apple Silicon), instalador .exe para Windows 10/11 ou .deb/.AppImage para Linux.",
+    "Instale e abra o Captae — as ferramentas de download e conversão já vêm dentro do pacote, sem instalar nada à parte.",
+    "Cole o link do vídeo, escolha a qualidade (dá para baixar só um trecho ou só o áudio) e acompanhe na tela de downloads.",
+    "Opcional: instale a extensão de navegador seguindo a página própria dentro do app, para baixar direto da página do vídeo.",
+    "Na biblioteca, busque por uma frase das legendas para encontrar o trecho exato, cortar ou converter o arquivo."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#1F7A3F",
+    "features": [
+     "Baixa vídeos, playlists e canais em alta resolução",
+     "Baixa legendas junto com o vídeo",
+     "Modo inteligente com formato e pasta predefinidos",
+     "Versões para Windows, macOS e Linux",
+     "Plano gratuito com limites de quantidade"
+    ],
+    "name": "4K Video Downloader Plus",
+    "price": "preço não divulgado",
+    "savings": "não calculável — preço não verificado na página oficial",
+    "short": "4K",
+    "url": "https://www.4kdownload.com/"
+   },
+   "short": "Captae vs 4K Video Downloader Plus",
+   "slug": "captae",
+   "stars": "~2.410",
+   "summary": "Um downloader para macOS, Windows e Linux que baixa vídeos e áudios, grava lives, transcreve a fala e guarda tudo numa biblioteca local pesquisável pelas legendas — com extensão de navegador e integração com assistentes de IA.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "Captae — baixe vídeos e organize sua biblioteca de mídia local, sem licença paga",
+   "warning": "Baixe apenas conteúdo que você tem o direito de baixar, respeitando os termos de uso de cada site e a lei do seu país. O Captae não contorna DRM: conteúdo protegido de serviços de streaming é recusado pelo próprio app. É um projeto novo (lançado no fim de novembro de 2026): o instalador do Windows ainda não tem assinatura de código, então o SmartScreen pede confirmação na primeira abertura, a extensão de navegador ainda não está nas lojas e é carregada em modo de desenvolvedor, e a interface tem 8 idiomas, mas ainda sem português."
+  },
+  {
+   "body": [
+    "O ACE Music V1 Flash gera músicas inteiras a partir de texto rodando na sua própria máquina: você descreve o estilo, cola a letra se quiser, e ele compõe e canta faixas de até 10 minutos em estéreo, em 30 idiomas ou só instrumentais. O áudio chega em streaming, mais rápido do que toca — dá para começar a ouvir poucos segundos depois de apertar o botão, enquanto o restante ainda está sendo gerado.",
+    "Ele roda em Apple Silicon, placas NVIDIA e AMD, Vulkan ou até só na CPU, a partir de uma GPU de notebook com 8 GB, segundo o projeto. Dá para pedir primeiro a partitura em notação ABC e editar melodia e acordes antes de gerar, fazer cover de uma música enviada, refazer só o final de uma faixa e exportar em FLAC, MP3 ou WAV. O programa é ao mesmo tempo app de desktop, página local no navegador, linha de comando e serviço com API.",
+    "O Suno é a referência paga desse tipo de geração, com planos de assinatura que liberam os modelos mais avançados e direitos de uso comercial. O ACE Music V1 Flash troca a assinatura e a fila na nuvem pelo seu próprio hardware: o código é aberto (Apache-2.0) e não há limite de créditos, mas a primeira instalação baixa os modelos e pede uma máquina razoável — confira os requisitos no aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-12",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest",
+    "features": [
+     "Canções completas de até 10 minutos, com vocal em 30 idiomas",
+     "Streaming mais rápido que a reprodução, direto no seu PC",
+     "Apple Silicon, NVIDIA, AMD, Vulkan ou CPU (a partir de 8 GB de GPU)",
+     "Partitura editável em notação ABC e cover de música enviada",
+     "App de desktop, página local, linha de comando e API",
+     "200 exemplos prontos e exportação em FLAC, MP3 e WAV"
+    ],
+    "github": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "license": "Apache-2.0",
+    "name": "ACE Music V1 Flash",
+    "short": "AM"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema na página de releases do GitHub: .dmg para macOS, .exe ou .msi para Windows, .deb, .rpm ou .AppImage para Linux.",
+    "Na primeira abertura, o app escolhe a configuração para a sua GPU e baixa os modelos — reserve espaço e tempo para esse download inicial.",
+    "Descreva a música que você quer (estilo, andamento, clima) e, se quiser, cole a letra.",
+    "Aperte para gerar e ouça em streaming enquanto a faixa é escrita; as versões ficam guardadas na biblioteca local.",
+    "Exporte a versão escolhida em FLAC, MP3 ou WAV pelo app ou pela linha de comando."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Músicas completas com vocal a partir de texto e letra",
+     "Modelos mais avançados nos planos pagos",
+     "Direitos de uso comercial nos planos pagos",
+     "Separação de faixas (stems) e edição da música",
+     "Roda na nuvem, sem exigir hardware próprio"
+    ],
+    "name": "Suno",
+    "price": "preço não divulgado",
+    "savings": "não calculável — preço não verificado na página oficial",
+    "short": "SU",
+    "url": "https://suno.com/pricing"
+   },
+   "short": "ACE Music V1 Flash vs Suno",
+   "slug": "ace-music",
+   "stars": "~1.270",
+   "summary": "Um gerador de música local que cria canções completas, com vocal, a partir de uma descrição e da letra — ouvindo em streaming enquanto a música ainda está sendo escrita, sem assinatura na nuvem.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "ACE Music V1 Flash — músicas completas a partir de texto, geradas no seu próprio computador",
+   "warning": "Confira o hardware antes: o guia de instalação fala em cerca de 13 GB de disco e a partir de 8 GB de memória de GPU, e a primeira execução baixa os modelos. No macOS o app ainda não é assinado pela Apple, então pode ser preciso liberar a abertura pelo Terminal, como o README explica. O código é Apache-2.0, mas os pesos do modelo têm uma licença comunitária própria do projeto — leia essa licença antes de uso comercial, e tenha cuidado com direitos autorais ao gerar covers ou imitar artistas e letras de terceiros."
   }
  ],
  "site": {

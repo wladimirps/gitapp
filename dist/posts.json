@@ -1,5 +1,32 @@
 [
   {
+    "slug": "reloc",
+    "title": "Reloc — simulação de localização no iPhone sem computador, sem VPN e sem assinatura",
+    "short": "Reloc vs Tenorshare iAnyGo",
+    "category": "Utilitários",
+    "free": "Reloc",
+    "paid": "Tenorshare iAnyGo",
+    "url": "/comparativo/reloc/"
+  },
+  {
+    "slug": "captae",
+    "title": "Captae — baixe vídeos e organize sua biblioteca de mídia local, sem licença paga",
+    "short": "Captae vs 4K Video Downloader Plus",
+    "category": "Multimídia",
+    "free": "Captae",
+    "paid": "4K Video Downloader Plus",
+    "url": "/comparativo/captae/"
+  },
+  {
+    "slug": "ace-music",
+    "title": "ACE Music V1 Flash — músicas completas a partir de texto, geradas no seu próprio computador",
+    "short": "ACE Music V1 Flash vs Suno",
+    "category": "Multimídia",
+    "free": "ACE Music V1 Flash",
+    "paid": "Suno",
+    "url": "/comparativo/ace-music/"
+  },
+  {
     "slug": "reims-go",
     "title": "Reims-Go — macOS com aceleração de GPU dentro do Windows, sem comprar um Mac",
     "short": "Reims-Go vs Parallels Desktop",
