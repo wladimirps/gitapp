@@ -1,5 +1,32 @@
 [
   {
+    "slug": "nekodrop",
+    "title": "nekodrop — AirDrop nativo no Windows com a placa Wi-Fi do notebook, sem adaptador e sem assinatura",
+    "short": "nekodrop vs AirDroid Personal",
+    "category": "Utilitários",
+    "free": "nekodrop",
+    "paid": "AirDroid Personal",
+    "url": "/comparativo/nekodrop/"
+  },
+  {
+    "slug": "libredesk",
+    "title": "LibreDesk — atendimento ao cliente no seu servidor, sem mensalidade por agente",
+    "short": "LibreDesk vs Zendesk",
+    "category": "Produtividade",
+    "free": "LibreDesk",
+    "paid": "Zendesk",
+    "url": "/comparativo/libredesk/"
+  },
+  {
+    "slug": "jiumi",
+    "title": "Jiumi — veja o que os apps do Android fazem em segundo plano, sem root e sem assinatura",
+    "short": "Jiumi vs GlassWire",
+    "category": "Segurança",
+    "free": "Jiumi",
+    "paid": "GlassWire",
+    "url": "/comparativo/jiumi/"
+  },
+  {
     "slug": "reloc",
     "title": "Reloc — simulação de localização no iPhone sem computador, sem VPN e sem assinatura",
     "short": "Reloc vs Tenorshare iAnyGo",

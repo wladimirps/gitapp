@@ -4991,6 +4991,182 @@
    ],
    "title": "ACE Music V1 Flash — músicas completas a partir de texto, geradas no seu próprio computador",
    "warning": "Confira o hardware antes: o guia de instalação fala em cerca de 13 GB de disco e a partir de 8 GB de memória de GPU, e a primeira execução baixa os modelos. No macOS o app ainda não é assinado pela Apple, então pode ser preciso liberar a abertura pelo Terminal, como o README explica. O código é Apache-2.0, mas os pesos do modelo têm uma licença comunitária própria do projeto — leia essa licença antes de uso comercial, e tenha cuidado com direitos autorais ao gerar covers ou imitar artistas e letras de terceiros."
+  },
+  {
+   "body": [
+    "O nekodrop faz o Windows aparecer na lista do AirDrop do iPhone, do iPad e do Mac usando a placa Wi-Fi que já está no notebook — sem adaptador USB, sem máquina virtual, sem Mac e sem instalar nada no aparelho da Apple. Você recebe arquivos aceitando ou recusando pela notificação do Windows e envia pelo menu de contexto do Explorador de Arquivos, arrastando para a janela flutuante ou colando com Ctrl+V. Em placas compatíveis de Intel e MediaTek, o mesmo adaptador continua conectado ao Wi-Fi enquanto transfere.",
+    "Além do AirDrop nativo, ele conversa com outros protocolos de compartilhamento próximo — Quick Share, LocalSend e os compartilhamentos de marcas como Xiaomi, OPPO e Huawei, vários ainda experimentais e desligados por padrão. O projeto relata transferências medidas na casa de dezenas de MB/s em hardware testado pelo autor, mas a velocidade e até o funcionamento dependem da placa Wi-Fi: há uma lista de compatibilidade por modelo, e placas Qualcomm e Broadcom estão fora por enquanto.",
+    "O AirDroid Personal resolve um problema vizinho — transferir arquivos e controlar o celular a partir do PC — com conta e assinatura: o Premium custa US$ 29,99 por ano no plano anual, segundo a página oficial. O nekodrop é gratuito e de código aberto (GPL-2.0) e dispensa conta, mas assume o controle da placa de rede, então pede cautela na instalação. Leia o aviso abaixo antes de baixar."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-13",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/zheznanohana/nekodrop/releases/latest",
+    "features": [
+     "AirDrop nativo no Windows, sem app no iPhone, iPad ou Mac",
+     "Usa a placa Wi-Fi interna do notebook, sem adaptador USB",
+     "Wi-Fi e AirDrop ao mesmo tempo em placas Intel e MediaTek compatíveis",
+     "Enviar pelo botão direito do Explorador, arrastar e soltar ou Ctrl+V",
+     "Também fala Quick Share, LocalSend e compartilhamentos de outras marcas",
+     "Sem conta e sem assinatura; restauração do Wi-Fi do Windows em um clique"
+    ],
+    "github": "https://github.com/zheznanohana/nekodrop",
+    "license": "GPL-2.0",
+    "name": "nekodrop",
+    "short": "NE"
+   },
+   "howto": [
+    "Confira se a sua placa Wi-Fi está na lista de compatibilidade do projeto (modelos selecionados de Intel, MediaTek e Realtek; Qualcomm e Broadcom ainda não) e crie um ponto de restauração do Windows.",
+    "Baixe o instalador apenas da página de releases do GitHub ou da homepage oficial do projeto e instale no Windows 10 (2004+) ou 11 de 64 bits, com o Bluetooth ligado.",
+    "Abra o nekodrop pela bandeja do sistema e ative a opção de permitir o recebimento.",
+    "No iPhone, abra o AirDrop para \"Todos\" por 10 minutos (ou use o modo só contatos com seu Apple ID) e envie o arquivo para o PC que aparecer na lista.",
+    "Para enviar do PC, clique com o botão direito no arquivo e escolha enviar com o nekodrop, depois selecione o aparelho próximo. Se algo der errado com o Wi-Fi, use o atalho de restauração do menu Iniciar."
+   ],
+   "language": "C#",
+   "paid": {
+    "color": "#00B578",
+    "features": [
+     "Transferência de arquivos entre celular e PC sem cabo",
+     "Controle remoto e espelhamento de tela do Android",
+     "Notificações e SMS do celular no computador",
+     "Gerenciamento e backup de arquivos, fotos e vídeos",
+     "Conta multiplataforma para Android, iOS, Windows e Mac"
+    ],
+    "name": "AirDroid Personal",
+    "price": "US$ 29,99/ano (Premium anual, página oficial)",
+    "savings": "US$ 29,99 em 1 ano",
+    "short": "AD",
+    "url": "https://www.airdroid.com/pay/"
+   },
+   "short": "nekodrop vs AirDroid Personal",
+   "slug": "nekodrop",
+   "stars": "~3.595",
+   "summary": "AirDrop de verdade no Windows usando a placa Wi-Fi do próprio notebook: o PC aparece na lista do iPhone, recebe e envia arquivos sem adaptador, sem máquina virtual e sem assinatura.",
+   "tags": [
+    "sistemas-operacionais"
+   ],
+   "title": "nekodrop — AirDrop nativo no Windows com a placa Wi-Fi do notebook, sem adaptador e sem assinatura",
+   "warning": "Confira a placa antes: o nekodrop só funciona com modelos selecionados de Intel, MediaTek e Realtek (Qualcomm e Broadcom estão sem suporte), e em algumas placas o Wi-Fi fica interrompido durante a transferência. Como ele assume o controle do adaptador de rede, o próprio projeto recomenda criar um ponto de restauração do Windows antes de instalar e baixar somente do GitHub Releases ou da homepage oficial — o README alerta para um site falso, fora desses canais, que distribui um pacote malicioso. Vários protocolos além do AirDrop são experimentais e vêm desligados. O projeto não é afiliado à Apple."
+  },
+  {
+   "body": [
+    "O LibreDesk é uma central de atendimento ao cliente que você roda no seu próprio servidor, distribuída como um único binário: e-mail, chat ao vivo do site e WhatsApp caem na mesma caixa de entrada compartilhada, onde a equipe organiza por times, etiquetas, status personalizados e busca. Não há mensalidade por agente nem planos pagos — todos os recursos vêm incluídos, e os dados das conversas ficam na sua infraestrutura.",
+    "Por cima da caixa de entrada ele traz o que se espera de um help desk completo: central de ajuda pesquisável e multilíngue, assistente de IA que responde no chat a partir da base de conhecimento e passa para um humano quando não sabe, copiloto para o agente rascunhar respostas, automações de etiquetar/atribuir/rotear, macros, atribuição automática por capacidade, SLA, pesquisas de satisfação e relatórios. Administração inclui permissões por ação, login via Google, Microsoft ou outro provedor OIDC, API e webhooks.",
+    "O Zendesk é a referência paga desse mercado e cobra por agente: o plano Suite Team, que inclui chat e mensagens, custa R$ 359 por agente/mês pago anualmente na página oficial brasileira. O LibreDesk troca essa mensalidade pelo custo e pelo trabalho de manter o próprio servidor — ele precisa de PostgreSQL e Redis ao lado do binário, e backup, atualização e segurança passam a ser seus. Para equipes que já têm onde hospedar, a conta muda de figura."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-13",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/abhinavxd/libredesk/releases/latest",
+    "features": [
+     "Caixa de entrada compartilhada para e-mail, chat ao vivo e WhatsApp",
+     "Widget de chat para o site e WhatsApp pela Meta Cloud API",
+     "Central de ajuda multilíngue com busca",
+     "Assistente de IA no chat e copiloto para o agente",
+     "Automações, macros, atribuição automática e SLA",
+     "Permissões por ação, SSO (OIDC), API e webhooks, sem custo por agente"
+    ],
+    "github": "https://github.com/abhinavxd/libredesk",
+    "license": "AGPL-3.0",
+    "name": "LibreDesk",
+    "short": "LD"
+   },
+   "howto": [
+    "Prepare um servidor ou VPS com PostgreSQL e Redis — ou use o deploy de um clique no Railway, que provisiona app, banco e Redis.",
+    "Baixe o binário da página de releases do GitHub (ou suba com Docker Compose usando os arquivos do repositório) e ajuste o config.toml.",
+    "Rode a instalação e defina a senha do usuário System pelos comandos indicados na documentação, depois acesse a interface no navegador.",
+    "Conecte suas caixas de e-mail, adicione o widget de chat ao site e, se for usar, ligue um número de WhatsApp pela Meta Cloud API.",
+    "Crie times, etiquetas e automações, publique a central de ajuda e convide os agentes — sem custo por assento."
+   ],
+   "language": "Go",
+   "paid": {
+    "color": "#03363D",
+    "features": [
+     "Tickets, chat ao vivo, mensagens, redes sociais e voz",
+     "Agentes de IA e copiloto para a equipe",
+     "Central de ajuda e gestão do conhecimento",
+     "Automação de fluxos, relatórios e análises",
+     "Mais de 1.800 aplicativos e integrações",
+     "Cobrança por agente, com avaliação gratuita de 14 dias"
+    ],
+    "name": "Zendesk",
+    "price": "R$ 359/agente/mês (Suite Team, pago anualmente, página oficial)",
+    "savings": "R$ 4.308 por agente em 1 ano",
+    "short": "ZE",
+    "url": "https://www.zendesk.com.br/pricing/"
+   },
+   "short": "LibreDesk vs Zendesk",
+   "slug": "libredesk",
+   "stars": "~4.208",
+   "summary": "Uma central de atendimento self-hosted em um único binário — e-mail, chat e WhatsApp na mesma caixa de entrada, com central de ajuda, IA e automações, sem mensalidade por agente.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "LibreDesk — atendimento ao cliente no seu servidor, sem mensalidade por agente",
+   "warning": "Self-hosted significa responsabilidade sua: o LibreDesk roda como binário único, mas exige PostgreSQL e Redis, e backup, atualizações, certificado e segurança do servidor ficam por sua conta — não há versão hospedada oficial. O WhatsApp depende da Meta Cloud API, com as regras e possíveis custos da Meta, e os recursos de IA usam o provedor que você configurar. Antes de migrar uma operação real, teste com a demonstração do projeto e confira se os canais e relatórios que você usa estão cobertos."
+  },
+  {
+   "body": [
+    "O Jiumi mostra o que os aplicativos do seu Android fazem quando você não está olhando: quais leem localização, área de transferência, contatos ou identificadores do aparelho, quais se conectam à rede e transferem dados em segundo plano, e quais continuam tentando depois de ter uma permissão negada. Cada registro diz se o app estava em primeiro ou segundo plano, com visão por dia, por semana e por até 30 dias, ranking por aplicativo e uma lista de \"precisa de atenção\" para o comportamento mais suspeito.",
+    "Ele não precisa de root nem de computador: pelo método recomendado, a depuração sem fio do próprio Android, um monitor lê os registros que o sistema já guarda — acessos a permissões, tabela de conexões, rastros do sistema — e organiza tudo no aparelho, sem enviar nada para fora e sem conta. Vendo o comportamento, você decide o que fazer na mesma tela: desligar permissões uma a uma, bloquear a rede de um app específico, desativar ou desinstalar aplicativos pré-instalados, sempre com confirmação e possibilidade de desfazer.",
+    "O GlassWire é a referência paga em monitoramento de rede e privacidade, com gráfico de tráfego por aplicativo e firewall: o Premium Personal custa US$ 2,99 por mês pago anualmente na página oficial, desbloqueando histórico ilimitado, bloqueio com um clique e modos como \"perguntar antes de conectar\". O Jiumi cobre o lado Android dessa vigilância de graça e com código aberto (Apache-2.0), indo além da rede ao registrar também o uso de permissões sensíveis — mas pede uma configuração inicial com depuração sem fio e só enxerga o que o sistema registra. Veja o aviso abaixo."
+   ],
+   "category": "Segurança",
+   "category_slug": "seguranca",
+   "date": "2026-12-13",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/ybblab/Jiumi/releases/latest",
+    "features": [
+     "Registra acessos a permissões e atividade de rede, em primeiro e segundo plano",
+     "Visões de hoje, 7 e 30 dias, com ranking por aplicativo",
+     "Lista de atenção: envios em segundo plano e tentativas repetidas",
+     "Desligar permissões, bloquear a rede de um app, desativar e desinstalar",
+     "Sem root e sem computador, pela depuração sem fio do Android",
+     "Registros guardados só no aparelho, sem conta; APK de cerca de 4 MB"
+    ],
+    "github": "https://github.com/ybblab/Jiumi",
+    "license": "Apache-2.0",
+    "name": "Jiumi",
+    "short": "JI"
+   },
+   "howto": [
+    "Em um celular ARM de 64 bits com Android 11 ou superior, baixe o APK da página de releases do GitHub e instale (ele não está na Play Store).",
+    "Na primeira abertura, escolha o método de conexão — o recomendado é a depuração sem fio: conecte ao Wi-Fi, ative as opções de desenvolvedor e informe o código de pareamento de 6 dígitos que o Android mostra.",
+    "Na aba de monitoramento, toque em iniciar; uma notificação permanente mostra o tempo de monitoramento e permite parar.",
+    "Depois de algumas horas ou dias, revise a visão geral, o ranking por aplicativo e a lista de itens que precisam de atenção.",
+    "Para agir, abra o aplicativo na lista e desligue permissões, bloqueie a rede dele ou desative/desinstale — cada mudança pede confirmação e pode ser desfeita."
+   ],
+   "language": "Kotlin",
+   "paid": {
+    "color": "#2E7D5B",
+    "features": [
+     "Gráfico de tráfego de rede em tempo real, por aplicativo",
+     "Firewall com bloqueio em um clique e perfis",
+     "Modo \"perguntar antes de conectar\" e modo de bloqueio total",
+     "Histórico e registros de alerta ilimitados no Premium",
+     "Mapa mundial interativo das conexões e alertas de segurança",
+     "Versão gratuita para monitoramento básico"
+    ],
+    "name": "GlassWire",
+    "price": "US$ 2,99/mês (Premium Personal, pago anualmente, página oficial)",
+    "savings": "US$ 35,88 em 1 ano",
+    "short": "GW",
+    "url": "https://www.glasswire.com/pricing/"
+   },
+   "short": "Jiumi vs GlassWire",
+   "slug": "jiumi",
+   "stars": "~2.847",
+   "summary": "Um monitor de privacidade para Android, sem root, que registra quais apps leem seus dados e se conectam à rede em segundo plano — e deixa você cortar permissões, rede ou o próprio app.",
+   "tags": [
+    "seguranca"
+   ],
+   "title": "Jiumi — veja o que os apps do Android fazem em segundo plano, sem root e sem assinatura",
+   "warning": "Requer Android 11 ou superior em aparelho ARM de 64 bits e uma configuração inicial (depuração sem fio, Shizuku ou root); o APK é distribuído só pelas releases do GitHub. O Jiumi registra comportamento e conexões, mas não vê conteúdo de mensagens, senhas nem o conteúdo do tráfego, e conexões muito curtas podem escapar entre uma leitura e outra — trate os registros como indício, não como prova completa. Desativar ou desinstalar componentes do sistema pode quebrar funções do celular: confirme com calma e use a opção de desfazer. O monitoramento consome bateria extra enquanto roda. Confira também a plataforma ao comparar: o preço citado é o do GlassWire Premium Personal da página oficial, e o GlassWire tem versão gratuita para monitoramento básico."
   }
  ],
  "site": {
