@@ -1,5 +1,32 @@
 [
   {
+    "slug": "rscode",
+    "title": "RSCode — o VS Code reconstruído em Rust, rápido, leve e sem assinatura",
+    "short": "RSCode vs Cursor",
+    "category": "Desenvolvimento",
+    "free": "RSCode",
+    "paid": "Cursor (Grok Build)",
+    "url": "/comparativo/rscode/"
+  },
+  {
+    "slug": "pagekin",
+    "title": "Pagekin — escreva seu romance com IA sem assinatura, com os textos no seu computador",
+    "short": "Pagekin vs Sudowrite",
+    "category": "Produtividade",
+    "free": "Pagekin",
+    "paid": "Sudowrite",
+    "url": "/comparativo/pagekin/"
+  },
+  {
+    "slug": "hyperframes",
+    "title": "HyperFrames — editor de vídeo com IA open source da HeyGen, sem assinatura",
+    "short": "HyperFrames vs Runway",
+    "category": "Multimídia",
+    "free": "HyperFrames",
+    "paid": "Runway",
+    "url": "/comparativo/hyperframes/"
+  },
+  {
     "slug": "nekodrop",
     "title": "nekodrop — AirDrop nativo no Windows com a placa Wi-Fi do notebook, sem adaptador e sem assinatura",
     "short": "nekodrop vs AirDroid Personal",

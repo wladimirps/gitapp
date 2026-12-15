@@ -5167,6 +5167,183 @@
    ],
    "title": "Jiumi — veja o que os apps do Android fazem em segundo plano, sem root e sem assinatura",
    "warning": "Requer Android 11 ou superior em aparelho ARM de 64 bits e uma configuração inicial (depuração sem fio, Shizuku ou root); o APK é distribuído só pelas releases do GitHub. O Jiumi registra comportamento e conexões, mas não vê conteúdo de mensagens, senhas nem o conteúdo do tráfego, e conexões muito curtas podem escapar entre uma leitura e outra — trate os registros como indício, não como prova completa. Desativar ou desinstalar componentes do sistema pode quebrar funções do celular: confirme com calma e use a opção de desfazer. O monitoramento consome bateria extra enquanto roda. Confira também a plataforma ao comparar: o preço citado é o do GlassWire Premium Personal da página oficial, e o GlassWire tem versão gratuita para monitoramento básico."
+  },
+  {
+   "body": [
+    "O HyperFrames é o editor de vídeo com IA que a HeyGen abriu o código: você descreve o vídeo que quer, traz suas próprias filmagens ou pede para refazer um vídeo de que gostou, e recebe um projeto de verdade, editável até o quadro. Pediu um título maior, um corte mais rápido ou legendas novas? Ele muda só aquilo, sem regenerar o resto. Dá para usar no navegador, sem instalar nada, ou no aplicativo para Mac, Windows e Linux, editando por texto ou apontando na tela.",
+    "Por baixo da interface, ele é um framework gratuito e open source (Apache-2.0) que transforma HTML, CSS, JavaScript, mídia e animações em vídeos MP4 determinísticos — o mesmo projeto rende sempre o mesmo vídeo. Quem programa pode rodar localmente pela linha de comando ou deixar um agente de IA (como Claude Code, Codex ou Cursor) montar e ajustar as cenas, sem precisar de React.",
+    "O Runway é a referência paga em geração e edição de vídeo com IA, vendida por créditos: o plano Standard custa US$ 12 por mês pago anualmente na página oficial, com 625 créditos mensais, acesso aos modelos de vídeo e imagem, sem marca d'água e upscale para 4K. O HyperFrames cobre a edição e a montagem de graça e com código aberto — mas atenção ao aviso abaixo: o Studio hospedado tem plano grátis e plano Pro próprio com créditos, e o uso local pode depender de agente de IA e da linha de comando."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-14",
+   "featured": false,
+   "free": {
+    "download": "https://hyperframes.studio/studio/download",
+    "features": [
+     "Descreva o vídeo, traga suas filmagens ou refaça um existente",
+     "Projeto editável quadro a quadro: título, cortes e legendas",
+     "Studio no navegador, sem instalar, e app para Mac, Windows e Linux",
+     "Transforma HTML, CSS e JavaScript em MP4 determinístico",
+     "Uso local pela linha de comando ou com agentes de IA",
+     "Código aberto da HeyGen, licença Apache-2.0"
+    ],
+    "github": "https://github.com/heygen-com/hyperframes",
+    "license": "Apache-2.0",
+    "name": "HyperFrames",
+    "short": "HF"
+   },
+   "howto": [
+    "Para testar sem instalar, abra o HyperFrames Studio no navegador e entre com uma conta gratuita da HeyGen.",
+    "Descreva o vídeo que você quer ou envie suas filmagens, e deixe o agente montar a primeira versão do projeto.",
+    "Ajuste pedindo mudanças pontuais — título maior, corte mais rápido, legendas novas — ou editando direto na tela.",
+    "Para trabalhar no seu computador, baixe o aplicativo para Mac, Windows ou Linux na página de download.",
+    "Quem programa pode clonar o repositório no GitHub e rodar localmente pela linha de comando, com ou sem um agente de IA."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Geração de vídeo e imagem com IA a partir de texto e referências",
+     "625 créditos por mês no Standard, sem marca d'água",
+     "Acesso a todos os modelos de vídeo e imagem da plataforma",
+     "Upscale para 4K e ferramentas de edição no navegador",
+     "Até 3 projetos e 20 GB de armazenamento no Standard",
+     "Plano gratuito com créditos únicos para testar"
+    ],
+    "name": "Runway",
+    "price": "US$ 12/mês (Standard, pago anualmente, página oficial)",
+    "savings": "US$ 144 em 1 ano",
+    "short": "RW",
+    "url": "https://runway.com/pricing"
+   },
+   "short": "HyperFrames vs Runway",
+   "slug": "hyperframes",
+   "stars": "~104.208",
+   "summary": "Descreva o vídeo, traga suas filmagens ou refaça um vídeo existente e ajuste título, cortes e legendas quadro a quadro — por baixo, o HyperFrames transforma HTML, CSS e JavaScript em MP4, com Studio no navegador e app para Mac, Windows e Linux.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "HyperFrames — editor de vídeo com IA open source da HeyGen, sem assinatura",
+   "warning": "O código é open source (Apache-2.0) e roda de graça localmente, mas o Studio hospedado da HeyGen tem plano gratuito e plano Pro próprio com créditos — geração com os modelos hospedados pode consumir créditos pagos. O uso local completo pode depender de agente de IA e da linha de comando (Node.js), então quem não programa deve começar pelo Studio no navegador. O preço citado é o do Runway Standard pago anualmente; no mensal ele custa US$ 15, e os créditos não acumulam de um mês para o outro."
+  },
+  {
+   "body": [
+    "O RSCode pega o Visual Studio Code e reconstrói o aplicativo como programa nativo em Rust (com a interface GPUI): mesma cara, mesmos atalhos, mesmas configurações e a mesma API de extensões, conferidos parte a parte contra o código original. Não é um fork — o repositório guarda só a versão em Rust, e as extensões rodam sem modificação no hospedeiro de extensões do próprio VS Code, vindas da galeria Open VSX.",
+    "A promessa é desempenho: nos testes publicados pelo projeto, abrindo uma pasta com mais de 22 mil arquivos, ele fica pronto em cerca de 2,3 segundos contra 12,2 do VS Code, com pico de memória em torno de 223 MiB contra mais de 1.200 MiB. São números do próprio projeto, medidos num Mac Studio — vale testar na sua máquina —, mas a direção é clara: um editor familiar, bem mais leve. Tem builds para macOS, Linux e Windows, com download nas releases do GitHub.",
+    "O Cursor é o editor baseado no VS Code vendido por assinatura, hoje chamado Grok Build e vendido dentro da The X Subscription: o plano de entrada Plus custa US$ 80 por ano na página oficial, e o plano comparável ao antigo Cursor Pro é o Premium, de US$ 30 por mês. A diferença honesta: o que o Cursor vende é a IA integrada — agentes, modelos e revisão de código —, e o RSCode deixa os recursos de IA de fora de propósito. Se você quer o editor rápido e leve sem pagar assinatura, ele entrega; se quer programar com agente de IA dentro do editor, aí o pago continua fazendo sentido. Veja o aviso abaixo."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-14",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/rokartur/rscode/releases/latest",
+    "features": [
+     "VS Code reconstruído como app nativo em Rust (GPUI)",
+     "Mesma cara, atalhos, configurações e API de extensões",
+     "Extensões sem modificação, vindas da galeria Open VSX",
+     "Nos testes do projeto: pronto em ~2,3 s e ~223 MiB de pico de memória",
+     "Builds para macOS, Linux e Windows nas releases",
+     "Código aberto, licença Apache-2.0, sem conta e sem assinatura"
+    ],
+    "github": "https://github.com/rokartur/rscode",
+    "license": "Apache-2.0",
+    "name": "RSCode",
+    "short": "RS"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema (macOS, Linux ou Windows) na página de releases do GitHub.",
+    "Instale e abra uma pasta de projeto — a interface, os atalhos e as configurações seguem o padrão do VS Code.",
+    "Instale suas extensões pela galeria Open VSX integrada; outras galerias podem ser adicionadas como lojas.",
+    "Compare na sua máquina: tempo para abrir seu projeto maior e consumo de memória contra o editor atual.",
+    "Mantenha o editor antigo instalado nas primeiras semanas, enquanto confirma que suas extensões e fluxos funcionam."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#000000",
+    "features": [
+     "Editor baseado no VS Code com agentes de IA integrados",
+     "Modelos Grok e Composer incluídos na cota semanal de uso",
+     "Plano Premium (US$ 30/mês) comparável ao antigo Cursor Pro",
+     "Agentes na nuvem, automações e revisão de código nos planos superiores",
+     "Assinatura única que também cobre Grok e benefícios do X",
+     "Plano gratuito com uso limitado para testar"
+    ],
+    "name": "Cursor (Grok Build)",
+    "price": "US$ 80/ano (Plus, The X Subscription, página oficial)",
+    "savings": "US$ 80 em 1 ano",
+    "short": "CU",
+    "url": "https://grok.com/pricing"
+   },
+   "short": "RSCode vs Cursor",
+   "slug": "rscode",
+   "stars": "~8.529",
+   "summary": "O Visual Studio Code reconstruído como aplicativo nativo em Rust, com a mesma cara, atalhos, configurações e API de extensões — prometendo abrir mais rápido e usar bem menos memória, para macOS, Linux e Windows.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "RSCode — o VS Code reconstruído em Rust, rápido, leve e sem assinatura",
+   "warning": "O RSCode não tem os recursos de IA do Cursor — ele os deixa de fora de propósito; a economia citada é a do plano de entrada Plus da The X Subscription (US$ 80/ano; o Premium comparável ao antigo Pro custa US$ 30/mês, e quem já assina o Pro legado de US$ 20/mês pode mantê-lo). É um projeto jovem, criado no fim de novembro de 2026: os números de desempenho são do próprio projeto e a cobertura declarada é de 632 de 633 itens conferidos, mas extensões e fluxos específicos podem falhar — teste antes de trocar de vez. As extensões vêm da Open VSX, então nem toda extensão da loja oficial da Microsoft estará disponível."
+  },
+  {
+   "body": [
+    "O Pagekin é um programa gratuito para escrever romances e web novels longos com ajuda de IA, sem deixar a IA tomar o volante: ela rascunha, e cada revisão é comparada trecho a trecho com o original para você decidir o que fica — nada é sobrescrito sem a sua aprovação. Para segurar uma história longa, ele monta o blueprint de cada capítulo, acompanha o estado e as relações dos personagens capítulo a capítulo e rastreia os ganchos (foreshadowing) com o capítulo em que devem ser pagos, avisando quando vencem.",
+    "Os textos ficam no seu computador, numa pasta de obra com banco SQLite local, e o modelo de IA é você quem escolhe: serviços em nuvem compatíveis (OpenAI, Gemini, Anthropic, DeepSeek) com a sua chave, ou um modelo local via Ollama, rodando tudo offline. Dá para importar um manuscrito antigo e continuar dele. Tem instaladores para Windows, macOS e Linux (prévia), e o código é aberto sob a licença GPL-3.0.",
+    "O Sudowrite é a referência paga em escrita de ficção com IA, vendido por créditos: o plano Hobby & Student custa US$ 10 por mês pago anualmente na página oficial, com 300.000 créditos mensais e as ferramentas de escrita, reescrita e continuidade de série. O Pagekin entrega a estrutura de obra longa de graça e com os arquivos na sua máquina — o custo que pode restar é o do modelo em nuvem, pago à parte ao provedor, ou zero com Ollama local. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-14",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/EthanYoQ/Pagekin/releases/latest",
+    "features": [
+     "Blueprint de capítulos e arquitetura da obra antes de escrever",
+     "Linha do tempo de personagens: estado e relações por capítulo",
+     "Rastreamento de ganchos/foreshadowing com lembrete de vencimento",
+     "Revisão por trechos comparada ao original — você aprova cada mudança",
+     "Textos guardados no seu computador, em pasta local com SQLite",
+     "Modelo à sua escolha: nuvem com sua chave ou Ollama 100% local"
+    ],
+    "github": "https://github.com/EthanYoQ/Pagekin",
+    "license": "GPL-3.0",
+    "name": "Pagekin",
+    "short": "PK"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema (Windows, macOS ou Linux) na página de releases do GitHub e instale.",
+    "Nas configurações, adicione um modelo: a chave de um serviço em nuvem ou o endereço do Ollama rodando no seu computador.",
+    "Crie uma obra nova — ou importe um manuscrito antigo — e monte a base: cenário, arquitetura e blueprint dos capítulos.",
+    "Escreva capítulo a capítulo, revisando cada sugestão da IA trecho a trecho antes de aceitar.",
+    "Acompanhe a linha do tempo dos personagens e os ganchos pendentes para não perder a continuidade da história."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#5B4BC4",
+    "features": [
+     "Escrita de ficção com IA: escrever, reescrever, descrever e expandir",
+     "300.000 créditos por mês no Hobby & Student",
+     "Imita seu estilo e mantém a continuidade ao longo da série",
+     "Modelos próprios para ficção (Muse e Ballad) e mais de 30 modelos",
+     "Chat de brainstorm, pesquisa e edição voltado para ficção",
+     "Teste gratuito sem cartão de crédito"
+    ],
+    "name": "Sudowrite",
+    "price": "US$ 10/mês (Hobby & Student, pago anualmente, página oficial)",
+    "savings": "US$ 120 em 1 ano",
+    "short": "SW",
+    "url": "https://editor.sudowrite.com/pricing"
+   },
+   "short": "Pagekin vs Sudowrite",
+   "slug": "pagekin",
+   "stars": "~3.336",
+   "summary": "Software gratuito de escrita de romances e web novels com IA: blueprint de capítulos, linha do tempo de personagens, rastreamento de ganchos e revisão por trechos, com os textos guardados no próprio computador e o modelo de IA escolhido por você.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "Pagekin — escreva seu romance com IA sem assinatura, com os textos no seu computador",
+   "warning": "O programa é gratuito (GPL-3.0), mas modelos em nuvem são pagos à parte, direto ao provedor que você configurar — só com Ollama local o custo é zero, e aí a qualidade depende do modelo que seu computador aguenta rodar. Os instaladores não são assinados/notarizados: o Windows pode avisar sobre editor desconhecido e o macOS pode bloquear a abertura — baixe somente da release oficial no GitHub e siga o guia de instalação do projeto. A versão para Linux é prévia, e a interface e a documentação nascem em chinês (há README em inglês e japonês), então alguns textos podem aparecer sem tradução. O preço citado é o do Sudowrite Hobby & Student pago anualmente; no mensal ele custa US$ 19."
   }
  ],
  "site": {
