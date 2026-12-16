@@ -1,5 +1,95 @@
 [
   {
+    "slug": "strata",
+    "title": "Strata — modelos de IA grandes em qualquer PC com instalador de um clique",
+    "short": "Strata vs ChatGPT Plus",
+    "category": "Utilitários",
+    "free": "Strata",
+    "paid": "ChatGPT Plus",
+    "url": "/comparativo/strata/"
+  },
+  {
+    "slug": "ponytail",
+    "title": "Ponytail — faz seu agente de IA escrever menos código e revisar melhor, grátis",
+    "short": "Ponytail vs CodeRabbit",
+    "category": "Desenvolvimento",
+    "free": "Ponytail",
+    "paid": "CodeRabbit",
+    "url": "/comparativo/ponytail/"
+  },
+  {
+    "slug": "orca",
+    "title": "Orca — vários agentes de código trabalhando em paralelo, grátis e open source",
+    "short": "Orca vs Grok Build",
+    "category": "Desenvolvimento",
+    "free": "Orca",
+    "paid": "Grok Build Premium",
+    "url": "/comparativo/orca/"
+  },
+  {
+    "slug": "magnitude",
+    "title": "Magnitude — rode modelos de IA grandes no seu PC ou Mac, sem pagar por token",
+    "short": "Magnitude vs Google AI Pro",
+    "category": "Utilitários",
+    "free": "Magnitude",
+    "paid": "Google AI Pro",
+    "url": "/comparativo/magnitude/"
+  },
+  {
+    "slug": "langbot",
+    "title": "LangBot — agentes de IA no WhatsApp, Telegram, Discord e Slack, grátis e open source",
+    "short": "LangBot vs Chatbase",
+    "category": "Produtividade",
+    "free": "LangBot",
+    "paid": "Chatbase",
+    "url": "/comparativo/langbot/"
+  },
+  {
+    "slug": "icm-architect",
+    "title": "ICM Architect — organize processos em pastas que qualquer agente de IA entende, grátis",
+    "short": "ICM Architect vs Notion Business",
+    "category": "Produtividade",
+    "free": "ICM Architect",
+    "paid": "Notion Business",
+    "url": "/comparativo/icm-architect/"
+  },
+  {
+    "slug": "hindsight",
+    "title": "Hindsight — memória de longo prazo para agentes de IA, grátis e self-hosted",
+    "short": "Hindsight vs Mem0",
+    "category": "Desenvolvimento",
+    "free": "Hindsight",
+    "paid": "Mem0",
+    "url": "/comparativo/hindsight/"
+  },
+  {
+    "slug": "decepticon",
+    "title": "Decepticon — agente autônomo de testes de invasão para red team, grátis e open source",
+    "short": "Decepticon vs XBOW",
+    "category": "Segurança",
+    "free": "Decepticon",
+    "paid": "XBOW",
+    "url": "/comparativo/decepticon/"
+  },
+  {
+    "slug": "context-mode",
+    "title": "Context Mode — reduz em até 98% o que entra na memória do seu agente de IA, grátis",
+    "short": "Context Mode vs Augment Code",
+    "category": "Desenvolvimento",
+    "free": "Context Mode",
+    "paid": "Augment Code Standard",
+    "url": "/comparativo/context-mode/"
+  },
+  {
+    "slug": "archify",
+    "title": "Archify — transforme ideias e código em diagramas interativos, grátis",
+    "short": "Archify vs Eraser",
+    "category": "Desenvolvimento",
+    "free": "Archify",
+    "paid": "Eraser Business",
+    "url": "/comparativo/archify/"
+  },
+  {
     "slug": "re-pixel",
     "title": "RePixel — amplie e restaure imagens com IA no seu computador, sem assinatura",
     "short": "RePixel vs Topaz Gigapixel",

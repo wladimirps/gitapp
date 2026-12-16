@@ -5521,6 +5521,597 @@
    ],
    "title": "PixelPerch — Dynamic Island e dock de vidro para o Windows 11, grátis e leve",
    "warning": "O PixelPerch é só para Windows 11. Baixe pelo GitHub, onde ele é gratuito para sempre: a versão da Microsoft Store passa a custar US$ 1,99, mas é o mesmo aplicativo, com os mesmos recursos e atualizações — o preço é só pela conveniência da loja. E o preço do ObjectDock não aparece na página oficial da Stardock (verificado em 2026-12-15), por isso a economia em 1 ano não é calculável; confira o valor atual no site do fornecedor antes de comprar."
+  },
+  {
+   "body": [
+    "O Orca foi o repositório que mais ganhou estrelas na semana segundo o GitHub Trending semanal de 15/12/2026: mais de 20 mil. Ele é um orquestrador de agentes de programação: você abre várias tarefas ao mesmo tempo e cada agente (Claude Code, Codex e outros) trabalha numa worktree própria do Git, sem um atrapalhar o outro. Dá para alternar entre chat e terminal, deixar um agente coordenador dividir a tarefa entre outros, revisar os diffs, montar commits e pull requests e ainda acompanhar tudo pelo app de iOS ou Android.",
+    "É gratuito e open source sob a licença MIT, com instaladores para macOS, Windows e Linux nas releases do GitHub. O detalhe importante é que o Orca não traz modelos de IA: ele usa as assinaturas que você já tem dos agentes. Ou seja, ele é grátis, mas os agentes que ele comanda podem não ser.",
+    "Do lado pago, o Grok Build (a ferramenta de programação da X) só libera agentes na nuvem a partir do plano Premium, de US$ 30/mês ou US$ 300/ano, conforme a página oficial. Com o Orca, a camada de orquestração, paralelismo e revisão sai de graça e roda no seu computador ou num servidor seu."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/stablyai/orca/releases/latest",
+    "features": [
+     "Vários agentes em paralelo, cada um na sua worktree",
+     "Funciona com Claude Code, Codex e outros agentes",
+     "Alterna entre chat e terminal sem perder o contexto",
+     "Revisão de diffs, commits e pull requests no app",
+     "Execução local, via SSH ou em servidor remoto",
+     "App de iOS e Android para acompanhar os agentes"
+    ],
+    "github": "https://github.com/stablyai/orca",
+    "license": "MIT",
+    "name": "Orca",
+    "short": "OR"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema na página de releases do GitHub (no Mac também dá para usar o Homebrew).",
+    "Abra o Orca e aponte para a pasta de um projeto que use Git.",
+    "Conecte os agentes que você já usa, como Claude Code ou Codex, com as suas próprias contas.",
+    "Crie uma tarefa por agente: cada um ganha uma worktree separada e trabalha em paralelo.",
+    "Revise os diffs no próprio app e gere o commit ou o pull request quando estiver bom."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#6B7280",
+    "features": [
+     "Editor e agentes de programação da X",
+     "Agentes na nuvem a partir do plano Premium",
+     "Automações e revisão de código nos planos superiores",
+     "Cota semanal de uso dos modelos Grok",
+     "Planos de US$ 8 a US$ 200 por mês",
+     "Conta e assinatura obrigatórias"
+    ],
+    "name": "Grok Build Premium",
+    "price": "US$ 30/mês ou US$ 300/ano (Premium, página oficial)",
+    "savings": "US$ 300 em 1 ano (plano anual)",
+    "short": "GB",
+    "url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing"
+   },
+   "short": "Orca vs Grok Build",
+   "slug": "orca",
+   "stars": "~188.650",
+   "summary": "Um app para Windows, macOS e Linux que coloca Claude Code, Codex e outros agentes de programação para trabalhar em paralelo, cada um na sua cópia do projeto, com revisão de diffs, Git e acompanhamento pelo celular.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Orca — vários agentes de código trabalhando em paralelo, grátis e open source",
+   "warning": "O Orca é gratuito, mas não inclui IA: os agentes que ele comanda (Claude Code, Codex e outros) usam as suas assinaturas e podem gerar custo. A comparação com o Grok Build considera só a orquestração. Preço do Grok Build verificado na página oficial em 2026-12-16."
+  },
+  {
+   "body": [
+    "O Magnitude ganhou mais de 8 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele resolve um problema conhecido de quem quer IA local: modelos grandes não cabem na placa de vídeo. O Magnitude divide o modelo entre a VRAM, a memória RAM e o SSD, e compila otimizações para o seu hardware exato, seja Apple Silicon, NVIDIA, AMD, Intel ou só o processador.",
+    "Ele é gratuito e open source sob a licença Apache-2.0, com instalador para macOS, Windows e Linux, versão de linha de comando para servidores e Docker. Roda modelos GGUF do Hugging Face e se conecta com um clique a agentes como Codex, OpenCode e Hermes. Nada sai da sua máquina e não existe custo por token.",
+    "O Google AI Pro, assinatura que dá acesso aos modelos Gemini na nuvem, custa US$ 19,99/mês na página oficial. Com o Magnitude você troca a assinatura por um modelo aberto rodando no seu computador: perde em velocidade e no tamanho dos modelos de ponta, mas ganha privacidade e custo zero de uso."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/magnitudedev/magnitude/releases/latest",
+    "features": [
+     "Divide o modelo entre GPU, RAM e SSD",
+     "Funciona com Apple Silicon, NVIDIA, AMD, Intel ou só CPU",
+     "Roda modelos GGUF do Hugging Face",
+     "App para Windows, macOS e Linux, CLI e Docker",
+     "Conecta agentes como Codex, OpenCode e Hermes",
+     "Tudo local: sem custo por token e sem enviar dados"
+    ],
+    "github": "https://github.com/magnitudedev/magnitude",
+    "license": "Apache-2.0",
+    "name": "Magnitude",
+    "short": "MG"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema nas releases do GitHub ou no site do projeto.",
+    "Abra o app e escolha um dos modelos recomendados para o seu hardware.",
+    "Aguarde o download do modelo: ele pode ter vários GB, então tenha espaço no SSD.",
+    "Converse com o modelo no app ou ligue um agente de programação com um clique.",
+    "Se ficar lento, prefira um modelo menor ou um SSD NVMe mais rápido."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#1A73E8",
+    "features": [
+     "Modelos Gemini na nuvem com limites maiores",
+     "Janela de contexto de 1 milhão de tokens",
+     "Deep Research",
+     "Gemini no Gmail, Docs e outros apps do Google",
+     "5 TB de armazenamento na nuvem",
+     "Assinatura mensal obrigatória"
+    ],
+    "name": "Google AI Pro",
+    "price": "US$ 19,99/mês (página oficial)",
+    "savings": "US$ 239,88 em 1 ano",
+    "short": "AI",
+    "url": "https://gemini.google/subscriptions/?currencyCode=USD"
+   },
+   "short": "Magnitude vs Google AI Pro",
+   "slug": "magnitude",
+   "stars": "~21.138",
+   "summary": "Motor de inferência open source que espalha o modelo de IA entre placa de vídeo, memória RAM e SSD, para rodar modelos grandes em computadores comuns, com app para Windows, macOS e Linux.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Magnitude — rode modelos de IA grandes no seu PC ou Mac, sem pagar por token",
+   "warning": "O desempenho depende muito do seu hardware: a placa de vídeo precisa ao menos comportar a parte ativa do modelo, e um SSD lento deixa tudo mais devagar. Modelos locais ainda ficam atrás dos modelos de ponta na nuvem. O README avisa que a atualização dentro do app falha nas versões 0.3.21 e 0.3.22; nesses casos, baixe o instalador novo. Preço do Google AI Pro verificado na página oficial em 2026-12-16."
+  },
+  {
+   "body": [
+    "O Hindsight ganhou mais de 8 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele dá memória de longo prazo a agentes de IA com três operações: guardar (retain), lembrar (recall) e refletir (reflect). A busca roda quatro estratégias ao mesmo tempo, semântica, por palavra-chave, em grafo e por tempo, e o sistema consolida o que aprendeu em observações e modelos mentais.",
+    "O núcleo é gratuito e open source sob a licença MIT. Sobe com um único comando Docker (API na porta 8888 e interface na 9999), por pip ou em Kubernetes, e tem mais de 60 integrações, endpoint MCP por banco de memória e suporte a mais de 25 provedores de LLM. Existe também o Hindsight Cloud, hospedado e cobrado por uso.",
+    "O Mem0, a camada de memória paga mais conhecida, tem plano gratuito com limites e um plano Custom para volumes maiores, recursos de memória em grafo, SSO e suporte, com preço sob consulta na página oficial. Hospedando o Hindsight você fica com memória em grafo e sem teto de uso, pagando só a sua infraestrutura."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/hindsightai/hindsight#quick-start",
+    "features": [
+     "Guardar, lembrar e refletir sobre memórias",
+     "Busca semântica, por palavra-chave, em grafo e por tempo",
+     "Bancos de memória isolados com endpoint MCP",
+     "Mais de 60 integrações e 25 provedores de LLM",
+     "Filtro opcional de segredos e dados pessoais",
+     "Sobe com um comando Docker"
+    ],
+    "github": "https://github.com/hindsightai/hindsight",
+    "license": "MIT",
+    "name": "Hindsight",
+    "short": "HS"
+   },
+   "howto": [
+    "Instale o Docker no servidor ou no seu computador.",
+    "Rode o comando docker run indicado no README do projeto.",
+    "Abra a interface na porta 9999 e configure a chave do seu provedor de LLM.",
+    "Crie um banco de memória para o seu agente.",
+    "Conecte o agente pela API (porta 8888), pelos clientes Python e Node.js ou pelo endpoint MCP."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#7C3AED",
+    "features": [
+     "Camada de memória gerenciada para agentes",
+     "Plano gratuito com limites mensais de uso",
+     "Memória em grafo e perfis de usuário no plano Custom",
+     "SSO, logs de auditoria e SLA",
+     "Implantação local só no plano Custom",
+     "Preço definido em contrato"
+    ],
+    "name": "Mem0",
+    "price": "preço sob consulta (plano Custom; há plano gratuito com limites)",
+    "savings": "não calculável — preço sob consulta",
+    "short": "M0",
+    "url": "https://mem0.ai/pricing"
+   },
+   "short": "Hindsight vs Mem0",
+   "slug": "hindsight",
+   "stars": "~74.020",
+   "summary": "Camada de memória para agentes de IA que guarda, busca e reflete sobre o que foi aprendido, com busca semântica, por palavra-chave, em grafo e por tempo. Roda no seu servidor com um comando Docker.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Hindsight — memória de longo prazo para agentes de IA, grátis e self-hosted",
+   "warning": "O Hindsight usa um provedor de LLM para processar as memórias, então a chave e o custo desse provedor são seus (ou use um modelo local). Para produção, o projeto recomenda um PostgreSQL externo. O preço do Mem0 não aparece na página oficial (plano Custom, verificado em 2026-12-16), por isso a economia não é calculável."
+  },
+  {
+   "body": [
+    "O Strata ganhou mais de 7,8 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. A proposta é simples: um instalador para Windows, Linux ou Mac que, na primeira execução, baixa o motor certo para a sua placa de vídeo e deixa modelos grandes de chat, programação e imagem prontos para usar. O projeto diz que todos os pacotes começam numa placa de 6 GB ou num Mac com 16 GB.",
+    "É gratuito e open source sob a licença MIT, sem conta e sem assinatura. Funciona com GeForce RTX 20 a 50, Radeon RX 7000 e 9000, Intel Arc no Linux e Apple Silicon a partir do M1, e expõe uma API compatível com OpenAI e Anthropic para outras ferramentas usarem o modelo local.",
+    "O ChatGPT Plus é a assinatura mais conhecida de IA na nuvem, mas a página oficial de preços não mostra o valor em texto, então não dá para calcular a economia aqui. Com o Strata você roda um modelo aberto em casa, sem limite de mensagens e sem enviar seus dados para fora."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Niko1221/Strata/releases/latest",
+    "features": [
+     "Instalador de um clique para Windows, Linux e Mac",
+     "Baixa o motor certo para a sua placa de vídeo",
+     "NVIDIA, AMD, Intel Arc e Apple Silicon",
+     "Pacotes a partir de placa de 6 GB ou Mac de 16 GB",
+     "API compatível com OpenAI e Anthropic",
+     "Sem conta e sem assinatura"
+    ],
+    "github": "https://github.com/Niko1221/Strata",
+    "license": "MIT",
+    "name": "Strata",
+    "short": "ST"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema na página de releases do GitHub.",
+    "Instale e abra o Strata: na primeira vez ele baixa o motor para a sua placa de vídeo.",
+    "Escolha um pacote de modelo compatível com a memória da sua placa (Compact, Balanced ou Ultra).",
+    "Converse no app ou aponte o Claude Code, o Codex ou outra ferramenta para a API local.",
+    "Se a máquina for modesta, comece pelo pacote menor."
+   ],
+   "language": "C++",
+   "paid": {
+    "color": "#10A37F",
+    "features": [
+     "Modelos de raciocínio avançados",
+     "Mais mensagens e uploads",
+     "Geração de imagens",
+     "Deep research ampliado",
+     "Acesso ao Codex no desktop, web e celular",
+     "Assinatura mensal com limites de uso"
+    ],
+    "name": "ChatGPT Plus",
+    "price": "preço não divulgado",
+    "savings": "não calculável — preço não verificado na página oficial",
+    "short": "GP",
+    "url": "https://chatgpt.com/pricing/"
+   },
+   "short": "Strata vs ChatGPT Plus",
+   "slug": "strata",
+   "stars": "~64.847",
+   "summary": "Instalador de um clique para rodar modelos de IA grandes em placas de vídeo comuns de NVIDIA, AMD, Intel e no Mac, com API compatível com OpenAI e Anthropic para ligar ferramentas como Claude Code e Codex.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Strata — modelos de IA grandes em qualquer PC com instalador de um clique",
+   "warning": "Os modelos ocupam de 10 GB a quase 30 GB em disco, e o desempenho depende da placa de vídeo e da memória. Algumas placas aparecem como experimentais (Radeon RX 6800/6900) e o Intel Arc só funciona no Linux. O preço do ChatGPT Plus não aparece em texto na página oficial (verificado em 2026-12-16), por isso a economia não é calculável."
+  },
+  {
+   "body": [
+    "O Ponytail ganhou quase 6,8 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele é uma skill (um conjunto de instruções) que faz o agente de IA pensar como \"o dev sênior mais preguiçoso da sala\": antes de escrever código, o agente verifica se aquilo é mesmo necessário, se já existe no projeto ou na biblioteca padrão. O projeto diz que validação, tratamento de erros, segurança e acessibilidade nunca são cortados.",
+    "É gratuito sob a licença MIT e funciona com Claude Code, Codex, OpenCode, Gemini e outros, com adaptações para Cursor, Windsurf, Copilot e Kiro. Além do modo principal, traz comandos para revisar o diff atual, auditar o repositório inteiro e listar atalhos deixados no código. Pelos números do próprio projeto, o agente escreve 53% menos código e gasta 45% menos tokens.",
+    "O CodeRabbit, revisor de código por IA pago, cobra por revisão: 1 Carrot (cerca de US$ 1) no plano Essentials e 3 Carrots (cerca de US$ 3) no Advanced, segundo a página oficial. O Ponytail não substitui um revisor externo em pull requests, mas leva a revisão e a disciplina para dentro do agente que você já usa, sem custo extra."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/DietrichGebert/ponytail#install",
+    "features": [
+     "Agente escreve só o código necessário",
+     "Testes, segurança e acessibilidade preservados",
+     "Comando de revisão do diff atual",
+     "Auditoria do repositório inteiro",
+     "Níveis de intensidade lite, full e ultra",
+     "Funciona com Claude Code, Codex e outros agentes"
+    ],
+    "github": "https://github.com/DietrichGebert/ponytail",
+    "license": "MIT",
+    "name": "Ponytail",
+    "short": "PT"
+   },
+   "howto": [
+    "No Claude Code, adicione o marketplace do projeto e instale o plugin ponytail, como mostra o README.",
+    "No Codex, use os comandos de plugin indicados no README; em outros agentes, copie o AGENTS.md para o projeto.",
+    "Ative com /ponytail e escolha a intensidade: lite, full ou ultra.",
+    "Use /ponytail-review para revisar o diff atual antes do commit.",
+    "Rode /ponytail-audit de vez em quando para revisar o repositório inteiro."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#FF6B2B",
+    "features": [
+     "Revisão automática de pull requests por IA",
+     "Revisão de segurança contínua no plano Advanced",
+     "Mapa de impacto das mudanças",
+     "Análise de impacto na arquitetura",
+     "Cobrança por revisão em créditos (Carrots)",
+     "Enterprise sob consulta"
+    ],
+    "name": "CodeRabbit",
+    "price": "US$ 1 por revisão (Essentials) ou US$ 3 por revisão (Advanced), página oficial",
+    "savings": "não calculável — cobrança por revisão",
+    "short": "CR",
+    "url": "https://www.coderabbit.ai/pricing"
+   },
+   "short": "Ponytail vs CodeRabbit",
+   "slug": "ponytail",
+   "stars": "~214.660",
+   "summary": "Skill gratuita para agentes de programação como Claude Code e Codex que corta código desnecessário, mantém testes e segurança, e traz comandos de revisão e auditoria do repositório.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Ponytail — faz seu agente de IA escrever menos código e revisar melhor, grátis",
+   "warning": "Os ganhos citados (menos código, menos tokens, mais testes) são do benchmark do próprio projeto. Alguns recursos, como o painel de custo e tokens, funcionam só no Claude Code. O CodeRabbit cobra por revisão, então a economia depende de quantas revisões você faz; preço verificado na página oficial em 2026-12-16."
+  },
+  {
+   "body": [
+    "O Archify ganhou mais de 5,2 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele é uma skill para agentes como Claude Code, Codex e Cursor que gera diagramas interativos a partir de uma ideia, de um plano ou do próprio código do projeto: arquitetura, fluxo de trabalho, sequência, fluxo de dados, ciclo de vida, modelo de dados, classes, árvore, linha do tempo e cascata.",
+    "É gratuito e open source sob a licença Apache-2.0. Além dos diagramas, faz diagnóstico de arquitetura, respostas de uma página em 4 estilos, explicações de pull requests e até um vídeo em 1080p contando a história do projeto. A instalação é um único comando npx.",
+    "O Eraser, ferramenta paga de diagramas com IA, cobra US$ 45 por membro por mês no plano Business anual (US$ 60 no mensal), segundo a página oficial; o plano gratuito fica limitado a 3 arquivos e 3 créditos de IA. Com o Archify você gera os diagramas pelo agente que já usa, sem limite de arquivos."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/tt-a1i/archify#install",
+    "features": [
+     "10 tipos de diagrama interativo",
+     "Diagnóstico de arquitetura do projeto",
+     "Explicação visual de pull requests",
+     "Respostas de uma página em 4 estilos",
+     "Vídeo em 1080p contando o projeto",
+     "Funciona com Claude Code, Codex e Cursor"
+    ],
+    "github": "https://github.com/tt-a1i/archify",
+    "license": "Apache-2.0",
+    "name": "Archify",
+    "short": "AR"
+   },
+   "howto": [
+    "Tenha um agente de IA instalado, como Claude Code, Codex ou Cursor.",
+    "Instale a skill com o comando npx indicado no README do projeto.",
+    "Abra o projeto e peça ao agente um diagrama, por exemplo: \"gere o diagrama de arquitetura\".",
+    "Abra o diagrama interativo gerado e ajuste o pedido se precisar.",
+    "Para pull requests, use a skill archify-pr para gerar a explicação visual."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#E5484D",
+    "features": [
+     "Diagramas gerados por IA a partir de texto",
+     "Edição por diagram-as-code ou por IA",
+     "Documentos técnicos com IA",
+     "Arquivos ilimitados nos planos pagos",
+     "Integração com repositórios Git",
+     "Plano grátis limitado a 3 arquivos"
+    ],
+    "name": "Eraser Business",
+    "price": "US$ 45/membro/mês no anual (US$ 60 no mensal), página oficial",
+    "savings": "US$ 540 por membro em 1 ano (plano anual)",
+    "short": "ER",
+    "url": "https://www.eraser.io/pricing"
+   },
+   "short": "Archify vs Eraser",
+   "slug": "archify",
+   "stars": "~111.452",
+   "summary": "Skill gratuita para agentes de IA que transforma uma ideia, um plano ou um código em diagramas interativos de 10 tipos, respostas de uma página, diagnóstico de arquitetura e explicações de pull requests.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Archify — transforme ideias e código em diagramas interativos, grátis",
+   "warning": "O Archify depende de um agente de IA para funcionar, e o uso desse agente pode ter custo. Ele não é um editor de desenho genérico: o próprio projeto diz que não edita diagramas Mermaid. O README traz anúncios de patrocinadores com ofertas próprias, que não fazem parte do Archify. Preço do Eraser verificado na página oficial em 2026-12-16."
+  },
+  {
+   "body": [
+    "O LangBot ganhou mais de 5 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele é uma plataforma para criar robôs de atendimento e agentes de IA que trabalham dentro das conversas: Discord, Telegram, Slack, LINE, e-mail, Matrix e vários apps chineses, com WhatsApp, Signal e iMessage disponíveis por ponte via Matrix.",
+    "É gratuito e open source sob a licença Apache-2.0. Tem conversas com várias etapas, chamada de ferramentas, base de conhecimento própria, plugins, suporte a MCP, controle de acesso, limite de uso e painel web. Liga em mais de 20 provedores de IA, como OpenAI, Anthropic, Gemini, DeepSeek e Ollama, e também em Dify, n8n e Coze. Sobe com um comando uvx ou com Docker Compose.",
+    "O Chatbase, plataforma paga de agentes de atendimento com IA, começa em US$ 40/mês no plano Hobby, segundo a página oficial. Hospedando o LangBot você monta o mesmo tipo de agente sem mensalidade, pagando só o modelo de IA e o servidor."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/langbot-app/LangBot/releases/latest",
+    "features": [
+     "Robôs para Telegram, Discord, Slack, LINE e mais",
+     "WhatsApp, Signal e iMessage via ponte Matrix",
+     "Base de conhecimento, plugins e MCP",
+     "Mais de 20 provedores de IA, incluindo Ollama",
+     "Integra com Dify, n8n, Coze e Langflow",
+     "Painel web com controle de acesso e limites"
+    ],
+    "github": "https://github.com/langbot-app/LangBot",
+    "license": "Apache-2.0",
+    "name": "LangBot",
+    "short": "LB"
+   },
+   "howto": [
+    "Instale o uv e rode o comando uvx langbot (ou use o Docker Compose da pasta docker do repositório).",
+    "Abra o painel em http://localhost:5300 e crie o usuário administrador.",
+    "Cadastre o provedor de IA e a chave de API (ou um modelo local pelo Ollama).",
+    "Conecte a plataforma de conversa, como Telegram, Discord ou Slack, com o token do robô.",
+    "Adicione a base de conhecimento e teste o agente numa conversa."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#2563EB",
+    "features": [
+     "Agentes de atendimento com IA",
+     "Treinamento com os documentos da empresa",
+     "Canais como WhatsApp e Slack",
+     "Painel de conversas e análises",
+     "Planos de US$ 40 a US$ 500 por mês",
+     "Enterprise sob consulta"
+    ],
+    "name": "Chatbase",
+    "price": "US$ 40/mês (Hobby, página oficial)",
+    "savings": "US$ 480 em 1 ano",
+    "short": "CB",
+    "url": "https://www.chatbase.com/llm-info"
+   },
+   "short": "LangBot vs Chatbase",
+   "slug": "langbot",
+   "stars": "~25.285",
+   "summary": "Plataforma open source para colocar agentes de IA dentro de apps de conversa como Telegram, Discord, Slack, LINE e WhatsApp (via ponte), com base de conhecimento, plugins, MCP e painel web.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "LangBot — agentes de IA no WhatsApp, Telegram, Discord e Slack, grátis e open source",
+   "warning": "O WhatsApp não tem conexão direta: ele entra por uma ponte via Matrix, o que exige configuração extra. O custo do modelo de IA continua sendo seu, a menos que use um modelo local. Preço do Chatbase verificado na página oficial em 2026-12-16; o valor do plano anual não aparece lá."
+  },
+  {
+   "body": [
+    "O Context Mode ganhou quase 5 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele ataca um problema de quem usa agentes de programação: logs, arquivos e respostas de ferramentas enchem a janela de contexto e o agente perde o fio da meada. O plugin roda essas ferramentas numa sandbox, guarda a saída num banco SQLite com busca e entrega ao agente só o que importa. O projeto cita um exemplo em que 315 KB viram 5,4 KB.",
+    "É gratuito, local e sem telemetria, e funciona com mais de 15 plataformas, entre elas Claude Code, Codex, Gemini CLI, Copilot, Cursor, OpenCode, Kiro e Zed. A licença é a Elastic License 2.0: o código está aberto para ler e usar, mas não é uma licença open source no sentido da OSI, porque proíbe, por exemplo, oferecer o próprio plugin como serviço gerenciado.",
+    "O Augment Code, assistente pago conhecido pelo seu motor de contexto, custa US$ 20/mês no plano Standard, segundo a página oficial. O Context Mode não é um assistente completo, mas leva a economia de contexto para o agente que você já usa, sem mensalidade."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://www.npmjs.com/package/context-mode",
+    "features": [
+     "Saída de ferramentas fora da janela de contexto",
+     "Sandbox e busca em SQLite FTS5",
+     "Continuidade da sessão depois da compactação",
+     "Mais de 15 plataformas suportadas",
+     "Roda local, sem telemetria",
+     "Instalação por plugin ou npm"
+    ],
+    "github": "https://github.com/mksglu/context-mode",
+    "image": "assets/img/context-mode-free.svg",
+    "license": "Elastic License 2.0 (código disponível, não é open source OSI)",
+    "name": "Context Mode",
+    "short": "CM"
+   },
+   "howto": [
+    "Instale o Node.js 22.5 ou mais novo (ou o Bun).",
+    "No Claude Code, adicione o marketplace mksglu/context-mode e instale o plugin, como mostra o README.",
+    "Em outros agentes, rode npm install -g context-mode e adicione a configuração MCP da sua plataforma.",
+    "Trabalhe normalmente: as ferramentas pesadas passam a rodar na sandbox.",
+    "Acompanhe a economia de contexto nos comandos e relatórios do plugin."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#16A34A",
+    "features": [
+     "Assistente de programação com motor de contexto",
+     "US$ 20 de uso por mês entre LLM, contexto e computação",
+     "Taxa de 40% sobre o uso de LLM",
+     "CLI, MCP e ferramentas nativas",
+     "Até 50 sessões simultâneas",
+     "Sem treino de IA com seus dados"
+    ],
+    "name": "Augment Code Standard",
+    "price": "US$ 20/mês (Standard, página oficial)",
+    "savings": "US$ 240 em 1 ano",
+    "short": "AU",
+    "url": "https://www.augmentcode.com/pricing"
+   },
+   "short": "Context Mode vs Augment Code",
+   "slug": "context-mode",
+   "stars": "~41.733",
+   "summary": "Plugin gratuito e local que impede que a saída de ferramentas lote a janela de contexto de agentes como Claude Code, Codex e Copilot, com sandbox, busca em SQLite e continuidade entre sessões.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Context Mode — reduz em até 98% o que entra na memória do seu agente de IA, grátis",
+   "warning": "A licença do Context Mode é a Elastic License 2.0: dá para usar de graça, mas ela não é open source pela definição da OSI e tem restrições para quem quer revender o plugin como serviço. Ele não é um assistente completo como o Augment Code: só reduz o que entra no contexto do agente que você já usa. Preço do Augment Code verificado na página oficial em 2026-12-16."
+  },
+  {
+   "body": [
+    "O Decepticon ganhou mais de 4,7 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele é um agente autônomo de red team: recebe um alvo autorizado e regras de engajamento e executa a cadeia de ataque, com reconhecimento, exploração, escalada de privilégio, movimentação lateral e comando e controle. Tudo roda numa sandbox Kali Linux isolada da rede de gerenciamento, com 16 agentes especialistas organizados por fase.",
+    "É gratuito e open source sob a licença Apache-2.0, instalado com Docker, e traz painel web, monitoramento defensivo (Blue Cell) e servidor MCP para Claude Code e Codex. No benchmark de validação da XBOW, o projeto relata 102 de 104 desafios resolvidos (98%). Existe também uma versão hospedada, sem preço publicado.",
+    "A XBOW, plataforma comercial de testes de invasão autônomos, não publica preço: a página oficial diz que o valor depende do ambiente e pede orçamento. O Decepticon é a opção para equipes que querem testar a própria infraestrutura com o mesmo tipo de automação, sem contrato."
+   ],
+   "category": "Segurança",
+   "category_slug": "seguranca",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/BitterSecurity/Decepticon#quick-start",
+    "features": [
+     "Cadeia de ataque completa de forma autônoma",
+     "Sandbox Kali Linux isolada",
+     "16 agentes especialistas por fase do ataque",
+     "Painel web e monitoramento defensivo",
+     "Servidor MCP para Claude Code e Codex",
+     "98% no benchmark de validação da XBOW, segundo o projeto"
+    ],
+    "github": "https://github.com/BitterSecurity/Decepticon",
+    "license": "Apache-2.0",
+    "name": "Decepticon",
+    "short": "DC"
+   },
+   "howto": [
+    "Instale o Docker e o Docker Compose v2.",
+    "Rode o instalador indicado no README (macOS, Linux, WSL2 ou PowerShell no Windows).",
+    "Execute decepticon onboard e configure o provedor de IA e o perfil de modelo.",
+    "Defina o alvo e as regras de engajamento, somente para sistemas que você tem autorização por escrito para testar.",
+    "Acompanhe o teste pelo painel web e revise o relatório de achados."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#DC2626",
+    "features": [
+     "Testes de invasão autônomos e contínuos",
+     "Achados validados com prova de conceito",
+     "Orientações de correção",
+     "Cobrança por uso, conforme a cobertura",
+     "Compra pelos marketplaces de AWS, Google, Oracle e Microsoft",
+     "Preço sob consulta"
+    ],
+    "name": "XBOW",
+    "price": "preço não divulgado (orçamento sob consulta)",
+    "savings": "não calculável — preço sob consulta",
+    "short": "XB",
+    "url": "https://xbow.com/pricing"
+   },
+   "short": "Decepticon vs XBOW",
+   "slug": "decepticon",
+   "stars": "~17.786",
+   "summary": "Agente de IA open source que executa testes de invasão completos, do reconhecimento à movimentação lateral, dentro de uma sandbox Kali Linux, com 16 agentes especialistas e painel web. Só para alvos autorizados.",
+   "tags": [
+    "seguranca"
+   ],
+   "title": "Decepticon — agente autônomo de testes de invasão para red team, grátis e open source",
+   "warning": "Use o Decepticon somente em sistemas e redes com autorização expressa e por escrito do dono, como o próprio projeto exige: testar sem autorização é crime. O resultado do benchmark é informado pelo projeto. A XBOW não publica preço (verificado na página oficial em 2026-12-16), por isso a economia não é calculável."
+  },
+  {
+   "body": [
+    "O ICM Architect ganhou mais de 4,3 mil estrelas na semana segundo o GitHub Trending semanal de 15/12/2026. Ele aplica a Interpretable Context Methodology (ICM), descrita num artigo acadêmico, que troca código de orquestração por estrutura: pastas numeradas dão a sequência, a hierarquia limita o contexto e arquivos markdown guardam o estado. O ponto de entrada é um AGENTS.md, e nada depende de um fornecedor específico.",
+    "É gratuito e open source sob a licença MIT e funciona como skill para Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor e Copilot. Tem dois modos: montar um espaço novo a partir de um processo ou reorganizar uma pasta, repositório ou cofre de notas que já existe, propondo um mapa de migração para você aprovar antes de mexer.",
+    "O Notion Business, que reúne wiki, documentos e agentes de IA, custa US$ 20 por membro por mês, segundo a página oficial. O ICM Architect segue outro caminho: em vez de uma plataforma paga, deixa seus processos em pastas e arquivos de texto que você controla e que qualquer agente lê."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/RinDig/icm-architect/archive/refs/heads/main.zip",
+    "features": [
+     "Monta espaços de trabalho ICM a partir de um processo",
+     "Reorganiza pastas, repositórios e cofres de notas",
+     "Pastas e markdown, sem dependência de fornecedor",
+     "Mapa de migração aprovado antes de qualquer mudança",
+     "Scripts de checagem de links e índices",
+     "Funciona com Codex, Claude Code, Gemini CLI e outros"
+    ],
+    "github": "https://github.com/RinDig/icm-architect",
+    "license": "MIT",
+    "name": "ICM Architect",
+    "short": "IC"
+   },
+   "howto": [
+    "Baixe o repositório e mantenha a pasta com o nome icm-architect.",
+    "Coloque a pasta onde o seu agente procura skills (por exemplo, ~/.claude/skills no Claude Code ou ~/.agents/skills no Codex).",
+    "Peça ao agente para desenhar um processo seu como espaço ICM, ou para reorganizar uma pasta existente.",
+    "Revise e aprove o mapa de migração que ele propõe antes de mexer nos arquivos.",
+    "Use o AGENTS.md gerado como ponto de entrada para qualquer agente."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Wiki, documentos e projetos num só lugar",
+     "Notion Agent para tarefas de várias etapas",
+     "Agentes personalizados para tarefas repetitivas",
+     "Anotações automáticas de reuniões",
+     "Créditos de IA por membro",
+     "Assinatura por membro"
+    ],
+    "name": "Notion Business",
+    "price": "US$ 20/membro/mês (página oficial)",
+    "savings": "US$ 240 por membro em 1 ano",
+    "short": "NB",
+    "url": "https://www.notion.com/pricing"
+   },
+   "short": "ICM Architect vs Notion Business",
+   "slug": "icm-architect",
+   "stars": "~12.999",
+   "summary": "Skill gratuita que transforma um processo, uma ideia ou uma pasta bagunçada num espaço de trabalho ICM: pastas numeradas e arquivos markdown que qualquer agente de IA consegue seguir sozinho.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "ICM Architect — organize processos em pastas que qualquer agente de IA entende, grátis",
+   "warning": "O ICM Architect depende de um agente de IA para funcionar, e o uso desse agente pode ter custo. Ele não substitui as funções de colaboração do Notion, como edição em equipe e banco de dados: a comparação é com o uso do Notion para organizar processos e agentes. Faça backup da pasta antes de usar o modo de reorganização. Preço do Notion verificado na página oficial em 2026-12-16."
   }
  ],
  "site": {
