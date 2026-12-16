@@ -1,5 +1,32 @@
 [
   {
+    "slug": "re-pixel",
+    "title": "RePixel — amplie e restaure imagens com IA no seu computador, sem assinatura",
+    "short": "RePixel vs Topaz Gigapixel",
+    "category": "Multimídia",
+    "free": "RePixel",
+    "paid": "Topaz Gigapixel",
+    "url": "/comparativo/re-pixel/"
+  },
+  {
+    "slug": "pixelperch",
+    "title": "PixelPerch — Dynamic Island e dock de vidro para o Windows 11, grátis e leve",
+    "short": "PixelPerch vs ObjectDock",
+    "category": "Utilitários",
+    "free": "PixelPerch",
+    "paid": "ObjectDock",
+    "url": "/comparativo/pixelperch/"
+  },
+  {
+    "slug": "flectar-mail",
+    "title": "Flectar Mail — cliente de e-mail nativo e leve, sem a assinatura do Superhuman",
+    "short": "Flectar Mail vs Superhuman",
+    "category": "Produtividade",
+    "free": "Flectar Mail",
+    "paid": "Superhuman Mail",
+    "url": "/comparativo/flectar-mail/"
+  },
+  {
     "slug": "rscode",
     "title": "RSCode — o VS Code reconstruído em Rust, rápido, leve e sem assinatura",
     "short": "RSCode vs Cursor",

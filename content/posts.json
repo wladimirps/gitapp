@@ -5344,6 +5344,183 @@
    ],
    "title": "Pagekin — escreva seu romance com IA sem assinatura, com os textos no seu computador",
    "warning": "O programa é gratuito (GPL-3.0), mas modelos em nuvem são pagos à parte, direto ao provedor que você configurar — só com Ollama local o custo é zero, e aí a qualidade depende do modelo que seu computador aguenta rodar. Os instaladores não são assinados/notarizados: o Windows pode avisar sobre editor desconhecido e o macOS pode bloquear a abertura — baixe somente da release oficial no GitHub e siga o guia de instalação do projeto. A versão para Linux é prévia, e a interface e a documentação nascem em chinês (há README em inglês e japonês), então alguns textos podem aparecer sem tradução. O preço citado é o do Sudowrite Hobby & Student pago anualmente; no mensal ele custa US$ 19."
+  },
+  {
+   "body": [
+    "O Flectar Mail é um cliente de e-mail feito do zero em Rust, sem navegador embutido: a interface é nativa, os dados ficam guardados no seu aparelho (offline-first) e a promessa é abrir instantaneamente usando cerca de 20 MB de memória parado — nos testes do projeto, uma fração do que clientes tradicionais consomem com a mesma caixa postal. Ele junta e-mail, calendário e contatos no mesmo aplicativo, com conversas agrupadas, abas, perfis com cores por conta e temas claro e escuro.",
+    "Ele funciona com Gmail, Outlook/Microsoft 365 e serviços padrão IMAP, POP3, SMTP, JMAP, CalDAV e CardDAV, bloqueia imagens remotas até você permitir (contra pixels de rastreamento) e renderiza o HTML dos e-mails com um motor próprio em Rust, sem executar scripts. Tem versões para Windows, macOS, Linux, Android e iOS, README em português e código aberto sob a licença AGPL-3.0, com download nas releases do GitHub.",
+    "O Superhuman Mail é a referência paga em cliente de e-mail rápido e premium: o plano Starter custa US$ 25 por pessoa/mês pago anualmente na página oficial, com produtividade de e-mail, IA, colaboração em equipe, calendário e agendamento. A diferença honesta: o Superhuman vende a IA e a colaboração — rascunhos automáticos e Ask AI ficam no plano Business, de US$ 33/mês no anual —, enquanto o Flectar aposta em leveza, privacidade e funcionamento offline, de graça. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-15",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/flectar/mail/releases/latest",
+    "features": [
+     "Cliente nativo em Rust, sem navegador embutido",
+     "Cerca de 20 MB de memória parado, segundo o projeto",
+     "E-mail, calendário e contatos no mesmo aplicativo",
+     "Offline-first: caixa postal e calendário guardados no aparelho",
+     "Gmail, Outlook/Microsoft 365, IMAP, POP3, SMTP, JMAP, CalDAV e CardDAV",
+     "Imagens remotas bloqueadas até você permitir, contra rastreamento"
+    ],
+    "github": "https://github.com/flectar/mail",
+    "license": "AGPL-3.0",
+    "name": "Flectar Mail",
+    "short": "FM"
+   },
+   "howto": [
+    "Baixe a versão do seu sistema (Windows, macOS, Linux, Android ou iOS) na página de releases do GitHub.",
+    "Instale e conecte sua conta: Gmail, Outlook/Microsoft 365 ou um serviço IMAP/JMAP, seguindo o guia de instalação do projeto.",
+    "Sincronize a caixa postal e confira o uso de memória e a velocidade de abertura na sua máquina.",
+    "Ajuste layout, tema e perfis por conta nas configurações de aparência.",
+    "Mantenha seu cliente atual instalado nas primeiras semanas, enquanto confirma que tudo funciona com suas contas."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#4F46E5",
+    "features": [
+     "Cliente de e-mail premium focado em velocidade",
+     "Superhuman AI: escrever, resumir e organizar a caixa de entrada",
+     "Caixa de entrada dividida, snippets, lembretes e agendamento de envio",
+     "Calendário e agendamento integrados",
+     "Colaboração em equipe: conversas compartilhadas e comentários",
+     "Plano Business (US$ 33/mês no anual) com Auto Drafts e Ask AI"
+    ],
+    "name": "Superhuman Mail",
+    "price": "US$ 25/mês por pessoa (Starter, pago anualmente, página oficial)",
+    "savings": "US$ 300 em 1 ano",
+    "short": "SH",
+    "url": "https://superhuman.com/plans/mail"
+   },
+   "short": "Flectar Mail vs Superhuman",
+   "slug": "flectar-mail",
+   "stars": "~4.813",
+   "summary": "Cliente de e-mail nativo em Rust, offline-first, que abre na hora e usa cerca de 20 MB de memória parado — com calendário, contatos e contas Gmail, Outlook ou IMAP, para Windows, macOS, Linux, Android e iOS.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "Flectar Mail — cliente de e-mail nativo e leve, sem a assinatura do Superhuman",
+   "warning": "O Flectar Mail ainda está em desenvolvimento e não é uma versão estável: são builds de prévia (sem assinatura no Windows, sem notarização no macOS), e a renderização de e-mails em HTML é a parte mais experimental — mensagens complexas podem não aparecer corretamente. Para o Gmail, o login integrado depende de uma verificação de segurança do Google que o projeto ainda busca financiar; por enquanto pode ser preciso usar chaves próprias ou conectar via IMAP, conforme o guia de instalação. O preço citado é o do Superhuman Starter pago anualmente; os recursos de IA mais avançados ficam no Business."
+  },
+  {
+   "body": [
+    "O RePixel é um aplicativo de desktop em Rust para ampliar, melhorar e restaurar imagens com IA sem sair do seu computador: sem conta, sem assinatura e sem nuvem. Ele traz seis modelos de ampliação — para fotos, imagens da web, arte e anime, texto e um modelo generativo de detalhe fino — além de restauração de rostos, reparo de compressão, redução de ruído e nitidez. Dá para ampliar por fator ou até uma largura/altura exata, comparar original e resultado lado a lado e processar várias imagens em lote, exportando em PNG ou JPEG sem sobrescrever os originais.",
+    "Os modelos não vêm no instalador: cada um é baixado dentro do próprio aplicativo, direto do publicador e sob a licença dele. Tem versões para macOS (Apple Silicon), Windows e Linux, abre PNG, JPEG, WebP e TIFF, e ainda traz uma linha de comando para automatizar o trabalho. O código é aberto sob licença dupla MIT ou Apache-2.0, com download nas releases do GitHub.",
+    "O Topaz Gigapixel é a referência paga em ampliação de imagem com IA: o plano pessoal custa US$ 149 por ano pago anualmente na página oficial (ou US$ 29 por mês sem compromisso), com renderização local e em nuvem ilimitada e integração com Photoshop e Lightroom. O RePixel entrega o essencial — ampliar e restaurar localmente — de graça; o que o pago oferece a mais são os modelos exclusivos da Topaz, a nuvem e os plugins. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-15",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/juansebsol/re-pixel/releases/latest",
+    "features": [
+     "Ampliação e restauração com IA 100% no seu computador",
+     "Seis modelos: fotos, web, arte, texto e detalhe generativo",
+     "Restauração de rostos, reparo de compressão, ruído e nitidez",
+     "Processamento em lote, sem sobrescrever os originais",
+     "Comparação original/resultado com zoom",
+     "Sem conta, sem assinatura e sem nuvem"
+    ],
+    "github": "https://github.com/juansebsol/re-pixel",
+    "license": "MIT ou Apache-2.0",
+    "name": "RePixel",
+    "short": "RP"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema (macOS, Windows ou Linux) na página de releases do GitHub e instale.",
+    "Abra uma imagem e baixe dentro do aplicativo o modelo ideal para ela (foto, arte, texto etc.).",
+    "Escolha o fator de ampliação ou o tamanho final exato e rode o processamento.",
+    "Compare original e resultado na vista dividida ou lado a lado antes de exportar.",
+    "Exporte em PNG ou JPEG — ou enfileire várias imagens para processar em lote."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#0B5FFF",
+    "features": [
+     "Ampliação de imagens com IA de até 16× (FAQ oficial)",
+     "Modelos especializados: Wonder, Standard, High Fidelity, Recover e outros",
+     "Renderização local e em nuvem ilimitada",
+     "Funciona sozinho ou como plugin do Photoshop e do Lightroom Classic",
+     "Recuperação de rostos e restauração de fotos antigas",
+     "Uso comercial limitado a organizações com receita abaixo de US$ 1 milhão/ano"
+    ],
+    "name": "Topaz Gigapixel",
+    "price": "US$ 149/ano (pessoal, pago anualmente, página oficial)",
+    "savings": "US$ 149 em 1 ano",
+    "short": "TG",
+    "url": "https://www.topazlabs.com/topaz-gigapixel"
+   },
+   "short": "RePixel vs Topaz Gigapixel",
+   "slug": "re-pixel",
+   "stars": "~1.221",
+   "summary": "Aplicativo de desktop gratuito para ampliar, melhorar e restaurar imagens com IA rodando no próprio computador — seis modelos, processamento em lote e comparação antes/depois, sem conta, sem assinatura e sem nuvem.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "RePixel — amplie e restaure imagens com IA no seu computador, sem assinatura",
+   "warning": "O aplicativo é gratuito (MIT ou Apache-2.0), mas os modelos de IA são baixados à parte, cada um sob a licença do seu publicador — confira antes de uso comercial. O modelo Fine detail é generativo: ele inventa detalhe que o original não tinha (cabelo, pele, renda), é lento e exige um download de 8,1 GB, placa de vídeo com 8 GB de VRAM e 16 GB de memória; os demais modelos pedem bem menos. Os instaladores ainda não são assinados, então o Windows e o macOS podem pedir confirmação na primeira abertura — baixe somente da release oficial. O preço citado é o do Topaz Gigapixel pessoal pago anualmente; no mensal ele custa US$ 29."
+  },
+  {
+   "body": [
+    "O PixelPerch coloca uma Dynamic Island no topo da tela do Windows 11: uma pílula discreta que se abre ao passar o mouse e reúne música, busca, histórico da área de transferência, notas, lembretes, calendário e uma prateleira para arrastar arquivos. Se você quiser, ele também substitui a barra de tarefas por um dock de vidro com seus aplicativos fixados e em execução. Tudo isso num arquivo pequeno em Rust, de cerca de 3 MB, sem conta e sem rastreamento.",
+    "Ele é gratuito no GitHub para sempre, com código aberto sob a licença MIT e download nas releases do projeto, incluindo instalador e versão portátil. Atenção a um detalhe: a versão da Microsoft Store passa a custar US$ 1,99 — é o mesmo aplicativo, com os mesmos recursos; o preço é só pela conveniência da loja assinar e atualizar por você.",
+    "O ObjectDock, da Stardock, é o dock pago clássico para Windows: dock animado e personalizável, docks com abas, vários docks ao mesmo tempo e licença para até 5 instalações, para Windows 10 e 11. A página oficial não exibe o preço atual, então a economia não é calculável — mas o PixelPerch entrega o dock e ainda a Dynamic Island sem pagar nada, baixando pelo GitHub. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-15",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Rover1218/PixelPerch/releases/latest",
+    "features": [
+     "Dynamic Island no topo da tela do Windows 11",
+     "Música, busca, área de transferência, notas e lembretes",
+     "Prateleira de arquivos para arrastar e soltar",
+     "Dock de vidro que pode substituir a barra de tarefas",
+     "Arquivo pequeno em Rust, cerca de 3 MB",
+     "Sem conta e sem rastreamento; grátis no GitHub para sempre"
+    ],
+    "github": "https://github.com/Rover1218/PixelPerch",
+    "license": "MIT",
+    "name": "PixelPerch",
+    "short": "PP"
+   },
+   "howto": [
+    "Baixe o instalador (ou a versão portátil) na página de releases do GitHub — é a versão gratuita.",
+    "Instale e aponte o mouse para a pílula no topo da tela para abrir a Dynamic Island.",
+    "Ative nas configurações as abas que você usa: música, busca, notas, lembretes e prateleira de arquivos.",
+    "Se quiser, ligue o dock nas configurações para substituir a barra de tarefas do Windows.",
+    "Para voltar à barra de tarefas original, basta desligar o dock nas configurações."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#1E6FB8",
+    "features": [
+     "Dock animado para acessar aplicativos, arquivos e atalhos",
+     "Docks com abas para organizar arquivos e links",
+     "Vários docks ao mesmo tempo, em diferentes bordas da tela",
+     "Tamanho, cores, fonte, transparência e fundos personalizáveis",
+     "Licença para até 5 instalações ativas",
+     "Para Windows 10 e 11 (idioma: inglês)"
+    ],
+    "name": "ObjectDock",
+    "price": "preço não divulgado",
+    "savings": "não calculável — preço não verificado na página oficial",
+    "short": "OD",
+    "url": "https://www.stardock.com/products/objectdock/"
+   },
+   "short": "PixelPerch vs ObjectDock",
+   "slug": "pixelperch",
+   "stars": "~1.185",
+   "summary": "Uma Dynamic Island e um dock de vidro para Windows 11 num arquivo pequeno em Rust (~3 MB): música, busca, histórico da área de transferência, notas, lembretes e prateleira de arquivos, podendo substituir a barra de tarefas.",
+   "tags": [
+    "sistemas-operacionais"
+   ],
+   "title": "PixelPerch — Dynamic Island e dock de vidro para o Windows 11, grátis e leve",
+   "warning": "O PixelPerch é só para Windows 11. Baixe pelo GitHub, onde ele é gratuito para sempre: a versão da Microsoft Store passa a custar US$ 1,99, mas é o mesmo aplicativo, com os mesmos recursos e atualizações — o preço é só pela conveniência da loja. E o preço do ObjectDock não aparece na página oficial da Stardock (verificado em 2026-12-15), por isso a economia em 1 ano não é calculável; confira o valor atual no site do fornecedor antes de comprar."
   }
  ],
  "site": {

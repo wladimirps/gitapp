@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flectar Mail — cliente de e-mail nativo e leve, sem a assinatura do Superhuman — GitApp</title>
+<meta name="description" content="Cliente de e-mail nativo em Rust, offline-first, que abre na hora e usa cerca de 20 MB de memória parado — com calendário, contatos e contas Gmail, Outlook ou IMAP, para Windows, macOS, Linux, Android e iOS.">
+<meta property="og:title" content="Flectar Mail — cliente de e-mail nativo e leve, sem a assinatura do Superhuman — GitApp">
+<meta property="og:description" content="Cliente de e-mail nativo em Rust, offline-first, que abre na hora e usa cerca de 20 MB de memória parado — com calendário, contatos e contas Gmail, Outlook ou IMAP, para Windows, macOS, Linux, Android e iOS.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/flectar-mail-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/flectar-mail-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Produtividade</span>
+<h1>Flectar Mail — cliente de e-mail nativo e leve, sem a assinatura do Superhuman</h1>
+<p class="lede">Cliente de e-mail nativo em Rust, offline-first, que abre na hora e usa cerca de 20 MB de memória parado — com calendário, contatos e contas Gmail, Outlook ou IMAP, para Windows, macOS, Linux, Android e iOS.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-15 · Linguagem: Rust · <a href="https://github.com/flectar/mail" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/flectar-mail-paid.svg" alt="Superhuman Mail" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Superhuman Mail</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Cliente de e-mail premium focado em velocidade</li><li>Superhuman AI: escrever, resumir e organizar a caixa de entrada</li><li>Caixa de entrada dividida, snippets, lembretes e agendamento de envio</li><li>Calendário e agendamento integrados</li><li>Colaboração em equipe: conversas compartilhadas e comentários</li><li>Plano Business (US$ 33/mês no anual) com Auto Drafts e Ask AI</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">US$ 25/mês por pessoa (Starter, pago anualmente, página oficial)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://superhuman.com/plans/mail" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/flectar-mail-free.svg" alt="Flectar Mail" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Flectar Mail</h2>
+    <div class="role">Licença: AGPL-3.0</div>
+    <ul><li>Cliente nativo em Rust, sem navegador embutido</li><li>Cerca de 20 MB de memória parado, segundo o projeto</li><li>E-mail, calendário e contatos no mesmo aplicativo</li><li>Offline-first: caixa postal e calendário guardados no aparelho</li><li>Gmail, Outlook/Microsoft 365, IMAP, POP3, SMTP, JMAP, CalDAV e CardDAV</li><li>Imagens remotas bloqueadas até você permitir, contra rastreamento</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/flectar/mail/releases/latest" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/flectar/mail" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">US$ 25/mês por pessoa (Starter, pago anualmente, página oficial)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 300 em 1 ano</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">AGPL-3.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~4.813</div></div>
+</div>
+<div class="prose">
+<p>O Flectar Mail é um cliente de e-mail feito do zero em Rust, sem navegador embutido: a interface é nativa, os dados ficam guardados no seu aparelho (offline-first) e a promessa é abrir instantaneamente usando cerca de 20 MB de memória parado — nos testes do projeto, uma fração do que clientes tradicionais consomem com a mesma caixa postal. Ele junta e-mail, calendário e contatos no mesmo aplicativo, com conversas agrupadas, abas, perfis com cores por conta e temas claro e escuro.</p><p>Ele funciona com Gmail, Outlook/Microsoft 365 e serviços padrão IMAP, POP3, SMTP, JMAP, CalDAV e CardDAV, bloqueia imagens remotas até você permitir (contra pixels de rastreamento) e renderiza o HTML dos e-mails com um motor próprio em Rust, sem executar scripts. Tem versões para Windows, macOS, Linux, Android e iOS, README em português e código aberto sob a licença AGPL-3.0, com download nas releases do GitHub.</p><p>O Superhuman Mail é a referência paga em cliente de e-mail rápido e premium: o plano Starter custa US$ 25 por pessoa/mês pago anualmente na página oficial, com produtividade de e-mail, IA, colaboração em equipe, calendário e agendamento. A diferença honesta: o Superhuman vende a IA e a colaboração — rascunhos automáticos e Ask AI ficam no plano Business, de US$ 33/mês no anual —, enquanto o Flectar aposta em leveza, privacidade e funcionamento offline, de graça. Veja o aviso abaixo.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Flectar Mail <span class="free-col">(grátis)</span></th><th>Superhuman Mail (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>US$ 25/mês por pessoa (Starter, pago anualmente, página oficial)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>US$ 25/mês por pessoa (Starter, pago anualmente, página oficial)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 300 em 1 ano</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (AGPL-3.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O Flectar Mail ainda está em desenvolvimento e não é uma versão estável: são builds de prévia (sem assinatura no Windows, sem notarização no macOS), e a renderização de e-mails em HTML é a parte mais experimental — mensagens complexas podem não aparecer corretamente. Para o Gmail, o login integrado depende de uma verificação de segurança do Google que o projeto ainda busca financiar; por enquanto pode ser preciso usar chaves próprias ou conectar via IMAP, conforme o guia de instalação. O preço citado é o do Superhuman Starter pago anualmente; os recursos de IA mais avançados ficam no Business.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe a versão do seu sistema (Windows, macOS, Linux, Android ou iOS) na página de releases do GitHub.</li><li>Instale e conecte sua conta: Gmail, Outlook/Microsoft 365 ou um serviço IMAP/JMAP, seguindo o guia de instalação do projeto.</li><li>Sincronize a caixa postal e confira o uso de memória e a velocidade de abertura na sua máquina.</li><li>Ajuste layout, tema e perfis por conta nas configurações de aparência.</li><li>Mantenha seu cliente atual instalado nas primeiras semanas, enquanto confirma que tudo funciona com suas contas.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/flectar/mail/releases/latest" target="_blank" rel="noopener">⬇ Baixar Flectar Mail grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/flectar/mail" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://superhuman.com/plans/mail" target="_blank" rel="noopener">Ver Superhuman Mail ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fflectar-mail%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fflectar-mail%2F&text=Flectar%20Mail%20%E2%80%94%20cliente%20de%20e-mail%20nativo%20e%20leve%2C%20sem%20a%20assinatura%20do%20Superhuman" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fflectar-mail%2F&text=Flectar%20Mail%20%E2%80%94%20cliente%20de%20e-mail%20nativo%20e%20leve%2C%20sem%20a%20assinatura%20do%20Superhuman" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Flectar%20Mail%20%E2%80%94%20cliente%20de%20e-mail%20nativo%20e%20leve%2C%20sem%20a%20assinatura%20do%20Superhuman%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fflectar-mail%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Pagekin — escreva seu romance com IA sem assinatura, com os textos no seu computador Pagekin vs Sudowrite Pagekin Sudowrite Produtividade">
+
+<a class="banner" href="/comparativo/pagekin/" aria-label="Pagekin vs Sudowrite">
+  <span class="banner-side banner-paid has-img" style="background:#5B4BC4">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/pagekin-paid.svg" alt="Sudowrite" loading="lazy" decoding="async"><span class="banner-mono">SW</span>
+    <span class="banner-name">Sudowrite</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/pagekin-free.svg" alt="Pagekin" loading="lazy" decoding="async"><span class="banner-mono">PK</span>
+    <span class="banner-name">Pagekin</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/pagekin/">Pagekin — escreva seu romance com IA sem assinatura, com os textos no seu computador</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 14 de dez. de 2026</div>
+  <p>Software gratuito de escrita de romances e web novels com IA: blueprint de capítulos, linha do tempo de personagens, rastreamento de ganchos e revisão por trechos, com os textos guardados no próprio computador e o modelo de IA escolhido por você.</p>
+  <a class="btn btn-leia" href="/comparativo/pagekin/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpagekin%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpagekin%2F&text=Pagekin%20%E2%80%94%20escreva%20seu%20romance%20com%20IA%20sem%20assinatura%2C%20com%20os%20textos%20no%20seu%20computador" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpagekin%2F&text=Pagekin%20%E2%80%94%20escreva%20seu%20romance%20com%20IA%20sem%20assinatura%2C%20com%20os%20textos%20no%20seu%20computador" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Pagekin%20%E2%80%94%20escreva%20seu%20romance%20com%20IA%20sem%20assinatura%2C%20com%20os%20textos%20no%20seu%20computador%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpagekin%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="LibreDesk — atendimento ao cliente no seu servidor, sem mensalidade por agente LibreDesk vs Zendesk LibreDesk Zendesk Produtividade">
+
+<a class="banner" href="/comparativo/libredesk/" aria-label="LibreDesk vs Zendesk">
+  <span class="banner-side banner-paid has-img" style="background:#03363D">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/libredesk-paid.svg" alt="Zendesk" loading="lazy" decoding="async"><span class="banner-mono">ZE</span>
+    <span class="banner-name">Zendesk</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/libredesk-free.svg" alt="LibreDesk" loading="lazy" decoding="async"><span class="banner-mono">LD</span>
+    <span class="banner-name">LibreDesk</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/libredesk/">LibreDesk — atendimento ao cliente no seu servidor, sem mensalidade por agente</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 13 de dez. de 2026</div>
+  <p>Uma central de atendimento self-hosted em um único binário — e-mail, chat e WhatsApp na mesma caixa de entrada, com central de ajuda, IA e automações, sem mensalidade por agente.</p>
+  <a class="btn btn-leia" href="/comparativo/libredesk/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flibredesk%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flibredesk%2F&text=LibreDesk%20%E2%80%94%20atendimento%20ao%20cliente%20no%20seu%20servidor%2C%20sem%20mensalidade%20por%20agente" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flibredesk%2F&text=LibreDesk%20%E2%80%94%20atendimento%20ao%20cliente%20no%20seu%20servidor%2C%20sem%20mensalidade%20por%20agente" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=LibreDesk%20%E2%80%94%20atendimento%20ao%20cliente%20no%20seu%20servidor%2C%20sem%20mensalidade%20por%20agente%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flibredesk%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="openGym — treino de academia completo no iPhone, Apple Watch e Android, sem assinatura openGym vs Hevy Pro openGym Hevy Pro Produtividade">
+
+<a class="banner" href="/comparativo/opengym/" aria-label="openGym vs Hevy Pro">
+  <span class="banner-side banner-paid has-img" style="background:#1E90FF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/opengym-paid.svg" alt="Hevy Pro" loading="lazy" decoding="async"><span class="banner-mono">HV</span>
+    <span class="banner-name">Hevy Pro</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/opengym-free.svg" alt="openGym" loading="lazy" decoding="async"><span class="banner-mono">OG</span>
+    <span class="banner-name">openGym</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/opengym/">openGym — treino de academia completo no iPhone, Apple Watch e Android, sem assinatura</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 11 de dez. de 2026</div>
+  <p>Monte rotinas, registre séries e cargas, veja o mapa dos músculos treinados e importe seu histórico do Hevy, Strong e FitNotes — grátis, sem conta obrigatória e em português.</p>
+  <a class="btn btn-leia" href="/comparativo/opengym/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopengym%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopengym%2F&text=openGym%20%E2%80%94%20treino%20de%20academia%20completo%20no%20iPhone%2C%20Apple%20Watch%20e%20Android%2C%20sem%20assinatura" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopengym%2F&text=openGym%20%E2%80%94%20treino%20de%20academia%20completo%20no%20iPhone%2C%20Apple%20Watch%20e%20Android%2C%20sem%20assinatura" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=openGym%20%E2%80%94%20treino%20de%20academia%20completo%20no%20iPhone%2C%20Apple%20Watch%20e%20Android%2C%20sem%20assinatura%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopengym%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
