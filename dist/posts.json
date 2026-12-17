@@ -1,5 +1,32 @@
 [
   {
+    "slug": "rusty-teams",
+    "title": "Rusty Teams — cliente nativo e leve do Microsoft Teams, gratuito e em Rust",
+    "short": "Rusty Teams vs Rambox",
+    "category": "Produtividade",
+    "free": "Rusty Teams",
+    "paid": "Rambox",
+    "url": "/comparativo/rusty-teams/"
+  },
+  {
+    "slug": "passenger",
+    "title": "Passenger — IDE gratuita de C# e .NET com depurador, profiler e Hot Reload",
+    "short": "Passenger vs JetBrains Rider",
+    "category": "Desenvolvimento",
+    "free": "Passenger",
+    "paid": "JetBrains Rider",
+    "url": "/comparativo/passenger/"
+  },
+  {
+    "slug": "humanoit",
+    "title": "Humanoit — crie, vista e anime personagens 3D no navegador, de graça",
+    "short": "Humanoit vs Character Creator",
+    "category": "Multimídia",
+    "free": "Humanoit",
+    "paid": "Character Creator",
+    "url": "/comparativo/humanoit/"
+  },
+  {
     "slug": "re-pixel",
     "title": "RePixel — amplie e restaure imagens com IA no seu computador, sem assinatura",
     "short": "RePixel vs Topaz Gigapixel",

@@ -5521,6 +5521,183 @@
    ],
    "title": "PixelPerch — Dynamic Island e dock de vidro para o Windows 11, grátis e leve",
    "warning": "O PixelPerch é só para Windows 11. Baixe pelo GitHub, onde ele é gratuito para sempre: a versão da Microsoft Store passa a custar US$ 1,99, mas é o mesmo aplicativo, com os mesmos recursos e atualizações — o preço é só pela conveniência da loja. E o preço do ObjectDock não aparece na página oficial da Stardock (verificado em 2026-12-15), por isso a economia em 1 ano não é calculável; confira o valor atual no site do fornecedor antes de comprar."
+  },
+  {
+   "body": [
+    "O Passenger é uma IDE gratuita para C# e .NET no Windows, macOS e Linux, com editor baseado no Roslyn e um conjunto de ferramentas que normalmente só aparece em IDE paga: depurador próprio com Hot Reload (você altera o código com o programa rodando), profiler de CPU e memória, ferramentas XAML para Avalonia, WPF, WinUI e .NET MAUI, designer de Windows Forms no Windows e um servidor MCP para agentes de código trabalharem dentro da IDE. Tudo sem conta, sem chave de licença e sem telemetria, com código aberto sob a licença MIT e interface também em português brasileiro.",
+    "O depurador grava a execução e permite voltar no tempo a partir de qualquer parada para ver as chamadas e os valores que levaram até ali, além de mostrar os valores de cada linha ao lado do código. Ele ainda traz ferramentas de banco de dados (SQLite, PostgreSQL, SQL Server, MySQL, MongoDB, Redis e outros), cobertura de testes, depuração em contêineres e no .NET Aspire, e suporte a jogos Godot 4 em C#. Os projetos podem mirar .NET 8 ou mais novo; a própria IDE roda sobre uma cópia interna do .NET 11.",
+    "O JetBrains Rider é a referência paga em IDE de C# e .NET: para uso comercial individual, a assinatura custa US$ 169 no primeiro ano na página oficial, caindo nos anos seguintes. A diferença honesta: o Rider é gratuito para uso individual não comercial (estudo, hobby e open source sem benefício comercial), então a economia do Passenger aparece no uso comercial — e no fato de ser código aberto, sem conta nem telemetria. Veja o aviso abaixo."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://passenger-ide.net/#download",
+    "features": [
+     "IDE completa para C# e .NET no Windows, macOS e Linux",
+     "Editor baseado no Roslyn, com interface em português brasileiro",
+     "Depurador próprio com Hot Reload e volta no tempo na execução",
+     "Profiler de CPU e memória integrado",
+     "Ferramentas XAML para Avalonia, WPF, WinUI e .NET MAUI",
+     "Sem conta, sem chave de licença e sem telemetria"
+    ],
+    "github": "https://github.com/Zaneris/passenger",
+    "license": "MIT",
+    "name": "Passenger",
+    "short": "PA"
+   },
+   "howto": [
+    "Baixe a versão do seu sistema (Windows, macOS ou Linux) na página oficial do Passenger e instale.",
+    "Abra uma solução .NET existente ou crie um projeto novo pela própria IDE.",
+    "Rode o projeto em modo de depuração e teste o Hot Reload alterando o código com o programa aberto.",
+    "Experimente o profiler de CPU e memória e as ferramentas de banco de dados num projeto real seu.",
+    "Mantenha sua IDE atual instalada nas primeiras semanas, enquanto confirma que o Passenger cobre o seu fluxo de trabalho."
+   ],
+   "language": "C#",
+   "paid": {
+    "color": "#7B61FF",
+    "features": [
+     "IDE multiplataforma para .NET e desenvolvimento de jogos",
+     "Análise de código e refatorações da plataforma IntelliJ/ReSharper",
+     "Depurador, testes, profiler e ferramentas de banco de dados",
+     "Suporte a Unity, Unreal Engine e Godot",
+     "Gratuito para uso individual não comercial",
+     "Uso comercial individual: US$ 169 no primeiro ano (página oficial)"
+    ],
+    "name": "JetBrains Rider",
+    "price": "US$ 169/ano (comercial individual, primeiro ano, página oficial)",
+    "savings": "US$ 169 em 1 ano (uso comercial)",
+    "short": "JR",
+    "url": "https://www.jetbrains.com/rider/buy/"
+   },
+   "short": "Passenger vs JetBrains Rider",
+   "slug": "passenger",
+   "stars": "~1.898",
+   "summary": "IDE gratuita e de código aberto para C# e .NET no Windows, macOS e Linux: editor Roslyn, depurador com Hot Reload e volta no tempo, profiler de CPU e memória e ferramentas XAML — sem conta, sem licença e sem telemetria.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Passenger — IDE gratuita de C# e .NET com depurador, profiler e Hot Reload",
+   "warning": "O preço citado é o do Rider para uso comercial individual no primeiro ano; para estudo, hobby e open source sem benefício comercial, o próprio Rider é gratuito — nesse caso não há economia, e a vantagem do Passenger é ser código aberto (MIT), sem conta nem telemetria. O Passenger é um projeto jovem e em evolução rápida: confira se ele cobre o seu tipo de projeto antes de trocar de vez. Ele atende projetos .NET 8 ou mais novos; .NET Framework e Mono não são suportados, segundo o projeto."
+  },
+  {
+   "body": [
+    "O Rusty Teams é um cliente nativo do Microsoft Teams escrito em Rust, para Windows, Linux e macOS, feito para ser rápido e leve em vez de carregar o peso do cliente tradicional. Basta entrar com a sua conta de trabalho: ele abre a partir de um cache local, sincroniza ao vivo e traz conversas e canais com pastas, busca offline de texto completo, reações, mensagens agendadas, presença, feed de atividades e calendário do Outlook (com opção de juntar contas do Google Calendar). O código é aberto sob a licença MIT, com download nas releases do GitHub.",
+    "Ele também tem chamadas e reuniões (ainda instáveis, segundo o próprio projeto), troca entre a organização principal e organizações convidadas, ícone na bandeja e um servidor MCP local opcional para agentes de código lerem as conversas que você permitir — eles propõem respostas, mas quem envia é você. A senha nunca passa pelo aplicativo: a sessão da Microsoft fica no perfil do navegador de login.",
+    "O Rambox é o comparativo pago mais próximo: um espaço de trabalho que reúne vários serviços (Teams, Slack, WhatsApp, Gmail e centenas de outros) numa janela só, com o plano Pro a US$ 7 por mês ou US$ 70 por ano na página oficial. A diferença honesta: o Rambox organiza muitos serviços e contas, enquanto o Rusty Teams é só o Teams, num cliente nativo e leve — e nenhum dos dois substitui a conta do Microsoft Teams, que você já precisa ter. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/danieldaeschle/rusty-teams/releases/latest",
+    "features": [
+     "Cliente nativo do Microsoft Teams em Rust, leve e rápido",
+     "Windows, Linux e macOS, com download nas releases do GitHub",
+     "Conversas e canais com pastas, busca offline e mensagens agendadas",
+     "Calendário do Outlook, com opção de juntar o Google Calendar",
+     "Troca entre organização principal e organizações convidadas",
+     "A senha nunca passa pelo aplicativo; a sessão fica no navegador de login"
+    ],
+    "github": "https://github.com/danieldaeschle/rusty-teams",
+    "license": "MIT",
+    "name": "Rusty Teams",
+    "short": "RT"
+   },
+   "howto": [
+    "Baixe a versão do seu sistema (Windows, Linux ou macOS) na página de releases do GitHub e instale.",
+    "Entre com a sua conta de trabalho do Microsoft Teams — você precisa já ter uma conta ativa.",
+    "Confira conversas, canais, busca e calendário com os seus dados reais.",
+    "No macOS, libere a primeira abertura em Ajustes do Sistema > Privacidade e Segurança, pois o aplicativo ainda não é notarizado.",
+    "Para chamadas importantes, mantenha o Teams web ou o aplicativo oficial por perto enquanto o recurso amadurece."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#0E9F8A",
+    "features": [
+     "Reúne Teams, Slack, WhatsApp, Gmail e 700+ serviços numa janela",
+     "Workspaces por cliente, projeto ou função (plano Pro)",
+     "Perfis com sessões separadas e várias contas do mesmo serviço (Pro)",
+     "Modo de foco e notificações por aplicativo ou workspace",
+     "Plano Basic gratuito, com limites; trial Pro de 30 dias sem cartão",
+     "Pro: US$ 7/mês ou US$ 70/ano (página oficial)"
+    ],
+    "name": "Rambox",
+    "price": "US$ 70/ano (Pro, pago anualmente, página oficial)",
+    "savings": "US$ 70 em 1 ano",
+    "short": "RB",
+    "url": "https://rambox.app/pricing/"
+   },
+   "short": "Rusty Teams vs Rambox",
+   "slug": "rusty-teams",
+   "stars": "~2.611",
+   "summary": "Cliente nativo e leve do Microsoft Teams em Rust para Windows, Linux e macOS: conversas, canais, busca offline e calendário, entrando com a conta de trabalho que você já tem — sem o peso do cliente tradicional.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "Rusty Teams — cliente nativo e leve do Microsoft Teams, gratuito e em Rust",
+   "warning": "O Rusty Teams não é oficial nem afiliado à Microsoft: ele usa as mesmas APIs web do Teams, que podem mudar a qualquer momento, e exige uma conta do Microsoft Teams já existente — ele não substitui a assinatura da sua empresa. Chamadas e reuniões ainda estão instáveis (o projeto pede para manter o Teams web ou o oficial por perto em chamadas importantes) e o aplicativo de macOS ainda não é notarizado. A economia citada compara com o Rambox Pro anual; o Rambox tem plano Basic gratuito e reúne vários serviços, então ela só vale para quem pagaria o Pro principalmente pelo Teams."
+  },
+  {
+   "body": [
+    "O Humanoit é um editor 3D de personagens que roda no navegador do seu computador, juntando três fluxos num lugar só: esculpir corpo e rosto, pentear o cabelo fio a fio e desenhar roupas por moldes 2D que são costurados e simulados no corpo — e depois animar o personagem sem trocar de aplicativo. Dá para ajustar proporções, pele, maquiagem e penteado, conferir o caimento da roupa ao mudar o corpo e exportar o resultado em GLB (com rig e roupa) ou OBJ, além de salvar o projeto editável.",
+    "Ele roda localmente, sem conta de IA: você baixa o código do GitHub, sobe o editor com Node.js e abre no Chrome ou Edge de desktop, com um programa companheiro (Companion) rodando no seu computador para preparar os arquivos do personagem e tarefas como a simulação de tecido. O código original é aberto sob a licença MIT. É um projeto recém-lançado, então espere evolução rápida e alguns tropeços.",
+    "O Character Creator, da Reallusion, é a referência paga em criação de personagens 3D: a versão 5 Standard custa US$ 299 em licença perpétua na página oficial (pagamento único, sem mensalidade), com bases HD, morphs avançados, rig completo e exportação para Unreal, Unity, Blender e Maya. O Humanoit entrega o essencial — esculpir, vestir, pentear e exportar — de graça; o que o pago oferece a mais é o ecossistema profissional, a biblioteca de assets e o acabamento. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-16",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/azakhary/humanoit",
+    "features": [
+     "Editor 3D de personagens no navegador, rodando localmente",
+     "Escultura de corpo e rosto com controles detalhados",
+     "Cabelo fio a fio: pentear, aparar e tingir mechas",
+     "Roupas por moldes 2D costurados, com simulação de tecido",
+     "Animação no mesmo editor, sem trocar de aplicativo",
+     "Exportação GLB (com rig) e OBJ; sem conta de IA"
+    ],
+    "github": "https://github.com/azakhary/humanoit",
+    "license": "MIT",
+    "name": "Humanoit",
+    "short": "HU"
+   },
+   "howto": [
+    "Baixe o código do repositório no GitHub — não há instalador; ele roda localmente com Node.js 22.12 ou mais novo.",
+    "Na pasta do projeto, instale as dependências e suba o editor seguindo o passo a passo do README.",
+    "Abra o editor no Chrome ou Edge de desktop e inicie o programa Companion quando ele pedir, deixando-o aberto.",
+    "Na primeira abertura, autorize a conexão, escolha a pasta de projetos e aguarde o download inicial dos arquivos do editor.",
+    "Crie um personagem, ajuste corpo, rosto, cabelo e roupa, salve o projeto e exporte em GLB ou OBJ."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#8DC63F",
+    "features": [
+     "Criação de personagens 3D realistas ou estilizados, tudo num aplicativo",
+     "Bases HD com morphs avançados e rig facial e corporal completo",
+     "Auto-rigging de humanoides e importação de modelos com rig",
+     "Exportação FBX, OBJ e USD para Unreal, Unity, Blender e Maya",
+     "Biblioteca com mais de 130 mil assets premium (loja própria)",
+     "CC5 Standard: US$ 299 em licença perpétua (página oficial)"
+    ],
+    "name": "Character Creator",
+    "price": "US$ 299 (CC5 Standard, licença perpétua, pagamento único, página oficial)",
+    "savings": "US$ 299 no primeiro ano (pagamento único)",
+    "short": "CC",
+    "url": "https://character-creator.reallusion.com/"
+   },
+   "short": "Humanoit vs Character Creator",
+   "slug": "humanoit",
+   "stars": "~637",
+   "summary": "Editor 3D de personagens gratuito no navegador: esculpa corpo e rosto, penteie o cabelo fio a fio, desenhe roupas por moldes com simulação de tecido e anime — exportando em GLB ou OBJ, rodando localmente sem conta.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "Humanoit — crie, vista e anime personagens 3D no navegador, de graça",
+   "warning": "Não há instalador simples: o Humanoit roda localmente via npm (Node.js 22.12 ou mais novo), pede Chrome ou Edge de desktop e o programa Companion aberto, e a primeira instalação baixa até cerca de 440 MB de arquivos do editor. É um projeto recém-lançado, então espere mudanças rápidas. O código original é MIT, mas componentes e assets de terceiros têm termos próprios — confira as licenças no editor antes de compartilhar ou usar comercialmente um projeto ou exportação. O preço do Character Creator é pagamento único (licença perpétua), não assinatura: a economia é de uma vez, não todo ano."
   }
  ],
  "site": {
