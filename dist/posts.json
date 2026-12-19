@@ -1,5 +1,50 @@
 [
   {
+    "slug": "prism-download-manager",
+    "title": "Prism — gerenciador de downloads gratuito e open source com até 32 conexões, para Windows, Mac e Linux",
+    "short": "Prism vs Internet Download Manager (IDM)",
+    "category": "Utilitários",
+    "free": "Prism",
+    "paid": "Internet Download Manager (IDM)",
+    "url": "/comparativo/prism-download-manager/"
+  },
+  {
+    "slug": "pdfcraft",
+    "title": "PdfCraft — leitor e editor de PDF gratuito e open source em Rust, sem conta nem telemetria",
+    "short": "PdfCraft vs Adobe Acrobat Pro",
+    "category": "Utilitários",
+    "free": "PdfCraft",
+    "paid": "Adobe Acrobat Pro",
+    "url": "/comparativo/pdfcraft/"
+  },
+  {
+    "slug": "opentv",
+    "title": "OpenTV — estúdio local e gratuito de vídeo com IA para dramas curtos verticais e motion comics",
+    "short": "OpenTV vs Higgsfield",
+    "category": "Multimídia",
+    "free": "OpenTV",
+    "paid": "Higgsfield",
+    "url": "/comparativo/opentv/"
+  },
+  {
+    "slug": "sweep",
+    "title": "Sweep — limpador e monitor de armazenamento gratuito e open source para Mac",
+    "short": "Sweep vs CleanMyMac",
+    "category": "Utilitários",
+    "free": "Sweep",
+    "paid": "CleanMyMac",
+    "url": "/comparativo/sweep/"
+  },
+  {
+    "slug": "popost",
+    "title": "Popost — recrie vídeos virais e posts de imagem a partir de um link, rodando localmente",
+    "short": "Popost vs Higgsfield",
+    "category": "Multimídia",
+    "free": "Popost",
+    "paid": "Higgsfield",
+    "url": "/comparativo/popost/"
+  },
+  {
     "slug": "strata",
     "title": "Strata — modelos de IA grandes em qualquer PC com instalador de um clique",
     "short": "Strata vs ChatGPT Plus",

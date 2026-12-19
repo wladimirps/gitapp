@@ -6289,6 +6289,301 @@
    ],
    "title": "ICM Architect — organize processos em pastas que qualquer agente de IA entende, grátis",
    "warning": "O ICM Architect depende de um agente de IA para funcionar, e o uso desse agente pode ter custo. Ele não substitui as funções de colaboração do Notion, como edição em equipe e banco de dados: a comparação é com o uso do Notion para organizar processos e agentes. Faça backup da pasta antes de usar o modo de reorganização. Preço do Notion verificado na página oficial em 2026-12-16."
+  },
+  {
+   "body": [
+    "O Popost recria vídeos virais e posts de imagem a partir de links de mais de 10 plataformas (TikTok, Instagram, YouTube e outras) usando agentes de IA. Em vez de entregar só o arquivo final, ele gera um projeto editável, para você ajustar texto, cenas e elementos depois da geração. São mais de 200 templates prontos e o projeto roda localmente de graça — o próprio Popost se posiciona como alternativa ao Higgsfield (e também cita Canva e CapCut).",
+    "A licença pede atenção: é Apache-2.0 com termos adicionais próprios do Popost, e o uso comercial como serviço exige uma licença comercial — ou seja, não é open source puro, apesar de o código estar no GitHub e o uso local ser gratuito. Confira os termos no repositório antes de usar o Popost num produto ou serviço pago, e lembre que o custo final pode depender do agente e do modelo de IA que você conectar.",
+    "O Higgsfield é a referência paga nesse tipo de criação com IA: na página oficial, o plano Starter custa US$ 19 por mês com 270 créditos e modelos selecionados, o Plus sai por US$ 59 por mês com 1.200 créditos e todos os modelos, e o Ultra por US$ 129 por mês com 3.000 créditos (o plano gratuito não inclui créditos). Rodando o Popost localmente, você evita a assinatura — a economia é de US$ 228 em 1 ano só no plano Starter. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-17",
+   "featured": false,
+   "free": {
+    "download": "https://popost.ai",
+    "features": [
+     "Recria vídeos virais e posts de imagem a partir de um link",
+     "Links de mais de 10 plataformas (TikTok, Instagram, YouTube etc.)",
+     "Trabalha com agentes de IA e gera projetos editáveis",
+     "Mais de 200 templates prontos de conteúdo viral",
+     "Roda localmente de graça, sem assinatura da plataforma",
+     "Código no GitHub, com licença Apache-2.0 e termos adicionais"
+    ],
+    "github": "https://github.com/PopostAI/popost",
+    "license": "Apache-2.0 com termos adicionais (não é open source puro; uso comercial como serviço exige licença comercial)",
+    "name": "Popost",
+    "short": "PO"
+   },
+   "howto": [
+    "Acesse o site oficial do Popost (popost.ai) ou o repositório no GitHub e siga as instruções de instalação de lá.",
+    "Prepare o link do vídeo ou post de imagem que você quer recriar e o seu conteúdo (texto, produto ou personagem).",
+    "Peça a recriação ao agente de IA conectado e aguarde a geração do projeto.",
+    "Abra o projeto editável e ajuste texto, cenas e elementos antes de exportar.",
+    "Antes de qualquer uso comercial como serviço, leia os termos adicionais da licença no repositório."
+   ],
+   "language": "HTML",
+   "paid": {
+    "color": "#1A1A1A",
+    "features": [
+     "Plataforma de vídeo e imagem com IA, com dezenas de modelos num só lugar",
+     "Starter: US$ 19/mês com 270 créditos e modelos selecionados",
+     "Plus: US$ 59/mês com 1.200 créditos e todos os modelos e recursos",
+     "Ultra: US$ 129/mês com 3.000 créditos (opções maiores disponíveis)",
+     "Plano gratuito sem créditos mensais e com modelos limitados",
+     "Uso comercial incluído nos planos pagos"
+    ],
+    "name": "Higgsfield",
+    "price": "US$ 19/mês (Starter, 270 créditos, página oficial)",
+    "savings": "US$ 228 em 1 ano (plano Starter)",
+    "short": "HF",
+    "url": "https://higgsfield.ai/pricing"
+   },
+   "short": "Popost vs Higgsfield",
+   "slug": "popost",
+   "stars": "~3.688",
+   "summary": "Cole o link de um vídeo ou post viral e o Popost recria o formato com agentes de IA, gerando um projeto editável: mais de 200 templates, links de mais de 10 plataformas e execução local gratuita.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "Popost — recrie vídeos virais e posts de imagem a partir de um link, rodando localmente",
+   "warning": "O Popost não é open source puro: a licença é Apache-2.0 com termos adicionais e o uso comercial como serviço exige licença comercial. O uso local é gratuito, mas o custo final pode depender do agente e do modelo de IA que você usar. Recriar o formato de um conteúdo viral não dá direito de copiar o conteúdo de terceiros — use a sua própria marca, texto e imagens."
+  },
+  {
+   "body": [
+    "O Sweep é um limpador e monitor de armazenamento gratuito e nativo para Mac (com versões para Windows e Linux): ele mostra o que está ocupando o disco, encontra caches, arquivos grandes e duplicados e ajuda a liberar espaço com segurança. Nada é apagado de vez — tudo vai para a Lixeira, a remoção pede um pressionar-e-segurar de confirmação e dá para restaurar pelo histórico de removidos recentes. O código é aberto sob a licença GPL-3.0, com download nas releases do GitHub.",
+    "Ele reconhece pastas geradas de cerca de 20 ecossistemas de desenvolvimento (node_modules, target, .next e afins) e jogos instalados por launchers como a Steam, traz um mapa visual de armazenamento, aplicativo na barra de menus, atalho global e até uma linha de comando. Só trabalha dentro da sua pasta pessoal, com pastas-chave protegidas e uma lista de \"nunca tocar\" para o que você quiser preservar.",
+    "O CleanMyMac, da MacPaw, é a referência paga: na loja oficial, o plano para 1 Mac custa US$ 39,95 por ano (equivalente a US$ 3,33 por mês), com limpeza de lixo do sistema, desinstalador, antivírus, mapa de armazenamento e aplicativo na barra de menus. O Sweep cobre a parte de limpeza e monitoramento de graça e em código aberto; o que o pago oferece a mais é o pacote completo de manutenção e proteção, com anos de estrada. É um projeto recém-lançado, então revise cada item antes de remover. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-17",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Lunarion31/Sweep/releases/latest",
+    "features": [
+     "Limpador e monitor de armazenamento nativo para Mac (macOS 14+)",
+     "Caches, arquivos grandes e duplicados, tudo indo para a Lixeira",
+     "Mapa visual de armazenamento e histórico de removidos recentes",
+     "Reconhece pastas de projeto de ~20 ecossistemas e jogos da Steam",
+     "Barra de menus, atalho global e linha de comando",
+     "Versões para Windows e Linux; código aberto sob a GPL-3.0"
+    ],
+    "github": "https://github.com/Lunarion31/Sweep",
+    "license": "GPL-3.0",
+    "name": "Sweep",
+    "short": "SW"
+   },
+   "howto": [
+    "Baixe o Sweep da página de releases no GitHub (DMG para Mac; há versões para Windows e Linux).",
+    "No Mac, arraste o aplicativo para a pasta Aplicativos e abra — requer macOS 14 ou mais novo.",
+    "Se o macOS disser que não pode verificar o aplicativo, libere em Ajustes do Sistema > Privacidade e Segurança > Abrir Mesmo Assim (só na primeira vez).",
+    "Rode a varredura, revise item a item o que foi marcado como seguro e só então confirme a remoção.",
+    "Confira o histórico de removidos recentes se precisar restaurar algo da Lixeira."
+   ],
+   "language": "Swift",
+   "paid": {
+    "color": "#5B4BC4",
+    "features": [
+     "Limpeza de lixo do sistema, caches e arquivos duplicados",
+     "Desinstalador que remove aplicativos e sobras",
+     "Proteção antimalware com o motor Moonlock",
+     "Space Lens: mapa visual do armazenamento",
+     "Aplicativo na barra de menus com saúde do Mac",
+     "1 Mac: US$ 39,95/ano (US$ 3,33/mês) na loja oficial; teste de 7 dias"
+    ],
+    "name": "CleanMyMac",
+    "price": "US$ 39,95/ano (1 Mac, loja oficial da MacPaw)",
+    "savings": "US$ 39,95 em 1 ano",
+    "short": "CM",
+    "url": "https://macpaw.com/store/cleanmymac"
+   },
+   "short": "Sweep vs CleanMyMac",
+   "slug": "sweep",
+   "stars": "~410",
+   "summary": "Veja o que ocupa o disco, limpe caches e arquivos grandes ou duplicados com segurança e mande tudo para a Lixeira: aplicativo nativo em Swift, código aberto sob a GPL-3.0, com versões para Windows e Linux.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Sweep — limpador e monitor de armazenamento gratuito e open source para Mac",
+   "warning": "O Sweep é um projeto recém-lançado (dezembro de 2026) e ainda não é notarizado pela Apple, então o macOS pode pedir a liberação manual na primeira abertura. Como em qualquer limpador, revise a lista antes de remover — principalmente arquivos grandes, duplicados e pastas de projeto — e lembre que mover para a Lixeira só libera espaço depois de esvaziá-la."
+  },
+  {
+   "body": [
+    "O PdfCraft é um leitor e editor de PDF gratuito e de código aberto, escrito do zero em Rust puro. Ele lê documentos com tipografia fiel (inclusive scripts do mundo todo e emoji colorido), busca enquanto você digita, organiza páginas como cartões numa mesa — girar, excluir, inserir, reordenar — e combina, extrai e divide arquivos mantendo links, campos de formulário, camadas e marcadores. Roda em macOS, Windows, Linux, FreeBSD e também na web, sem conta, sem telemetria e sem nuvem: funciona offline e abre na hora.",
+    "Nos detalhes, ele abre documentos protegidos por senha (do RC4 antigo ao AES-256) respeitando as permissões do autor, trabalha com comentários em tópicos, formulários interativos, camadas e anexos, e faz OCR de páginas escaneadas. As gravações são incrementais e atômicas, com salvamento automático e recuperação de falhas, e o desfazer é profundo. O código é aberto sob licença dupla MIT OR Apache-2.0, com download na página oficial e nas releases do GitHub.",
+    "O Adobe Acrobat Pro é a referência paga: na página oficial da Adobe, custa US$ 19,99 por mês no plano anual cobrado mensalmente (US$ 239,88 por ano), com edição completa, assinaturas eletrônicas ilimitadas, conversão para formatos do Microsoft Office, OCR, tarja de dados sensíveis e 100 GB de nuvem. Para quem só precisa ler, organizar e editar PDFs no dia a dia, o PdfCraft cobre o essencial de graça — a economia é de US$ 239,88 em 1 ano. Quem depende de fluxos de assinatura, integrações corporativas e suporte da Adobe ainda tem motivos para pagar. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-18",
+   "featured": false,
+   "free": {
+    "download": "https://getartcraft.com/apps/pdfcraft",
+    "features": [
+     "Leitor e editor de PDF nativo escrito em Rust puro",
+     "Organiza, combina, extrai e divide páginas e documentos",
+     "Comentários em tópicos, formulários, camadas e anexos",
+     "Abre PDFs protegidos por senha (RC4 a AES-256) e faz OCR",
+     "macOS, Windows, Linux, FreeBSD e versão web",
+     "Sem conta, sem telemetria e sem nuvem; código aberto MIT OR Apache-2.0"
+    ],
+    "github": "https://github.com/storytold/pdfcraft",
+    "license": "MIT OR Apache-2.0",
+    "name": "PdfCraft",
+    "short": "PC"
+   },
+   "howto": [
+    "Acesse a página oficial do PdfCraft (getartcraft.com/apps/pdfcraft) ou as releases no GitHub e baixe a versão do seu sistema.",
+    "Instale pelo ArtCraft Launcher (recomendado pelo projeto) ou pelo instalador avulso do PdfCraft.",
+    "Abra um PDF e teste a leitura, a busca e a seleção de texto.",
+    "Use Organizar páginas para girar, reordenar, inserir ou excluir páginas, e Combine/Split para juntar ou dividir arquivos.",
+    "Antes de editar um documento importante, guarde uma cópia do original e confira o resultado salvo."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#EB1000",
+    "features": [
+     "Editor de PDF completo no desktop, celular e web",
+     "Assinaturas eletrônicas ilimitadas e envio em massa",
+     "Conversão para Word, Excel e PowerPoint (e vice-versa)",
+     "OCR para transformar escaneamentos em texto editável",
+     "Tarja (redação) de dados sensíveis e proteção por senha",
+     "100 GB de armazenamento em nuvem e integrações corporativas"
+    ],
+    "name": "Adobe Acrobat Pro",
+    "price": "US$ 19,99/mês (plano anual, cobrado mensalmente; US$ 239,88/ano, página oficial da Adobe)",
+    "savings": "US$ 239,88 em 1 ano",
+    "short": "AP",
+    "url": "https://www.adobe.com/acrobat/acrobat-pro.html"
+   },
+   "short": "PdfCraft vs Adobe Acrobat Pro",
+   "slug": "pdfcraft",
+   "stars": "~23.909",
+   "summary": "Leia, organize, combine, divida e proteja PDFs num aplicativo nativo e rápido escrito em Rust: comentários, formulários, camadas e OCR, para macOS, Windows, Linux, FreeBSD e web — sem conta, sem nuvem e sem telemetria.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "PdfCraft — leitor e editor de PDF gratuito e open source em Rust, sem conta nem telemetria",
+   "warning": "O PdfCraft é um projeto jovem e em evolução rápida: confira o resultado em documentos críticos (formulários assinados, arquivos com permissões especiais) antes de substituir o seu editor atual, e mantenha cópia do original. O nome e os logos do ArtCraft são marcas da equipe e não fazem parte da licença open source do código."
+  },
+  {
+   "body": [
+    "O Prism é um gerenciador de downloads gratuito e de código aberto que se posiciona como alternativa ao IDM: ele divide cada arquivo em até 32 conexões paralelas, mantém todas ocupadas até o último byte e retoma exatamente de onde parou depois de travar, dormir ou perder a energia — conferindo se o arquivo no servidor não mudou. Roda em Windows, macOS e Linux, com interface em temas claro e escuro e tradução para português brasileiro.",
+    "A integração com o navegador (Chrome, Edge, Brave, Opera, Vivaldi e Firefox) captura cliques de download em cerca de um quarto de segundo e oferece baixar vídeos como MP4 na qualidade escolhida — até 8K/HDR — ou só o MP3, em mais de 1.000 sites. Ele também baixa torrents e links magnet, tem filas com agendamento, capturador de sites, envio de arquivos para o celular na mesma rede Wi-Fi e até servidor MCP e linha de comando para agentes de IA. Tudo sob a licença MIT, sem anúncios, conta ou telemetria.",
+    "O Internet Download Manager (IDM), da Tonec, é o clássico pago do Windows: na página oficial de compra, a licença de 1 ano para 1 PC custa US$ 11,95 e a vitalícia sai por US$ 24,95 (para 2 ou mais PCs, US$ 9,95 e US$ 19,95 por PC), depois de um teste gratuito de 30 dias. O Prism entrega a mesma ideia — acelerar, retomar e capturar downloads do navegador — de graça e ainda funciona no Mac e no Linux, onde o IDM não tem versão oficial: a economia é de US$ 11,95 em 1 ano, ou US$ 24,95 na licença vitalícia. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-18",
+   "featured": false,
+   "free": {
+    "download": "https://prismdl.site",
+    "features": [
+     "Até 32 conexões paralelas por arquivo, com retomada segura após falhas",
+     "Integração com Chrome, Edge, Brave, Opera, Vivaldi e Firefox",
+     "Download de vídeo em MP4 (até 8K/HDR) ou só o MP3, em mais de 1.000 sites",
+     "Torrents, links magnet, filas com agendamento e capturador de sites",
+     "Windows, macOS e Linux, com interface em português brasileiro",
+     "Gratuito e open source (MIT), sem anúncios, conta ou telemetria"
+    ],
+    "github": "https://github.com/FortoGraphy/prism-download-manager",
+    "license": "MIT",
+    "name": "Prism",
+    "short": "PR"
+   },
+   "howto": [
+    "Baixe o Prism do site oficial prismdl.site ou das releases no GitHub, na versão do seu sistema.",
+    "No Windows, se o SmartScreen avisar, clique em Mais informações e depois em Executar assim mesmo (o instalador não é assinado — veja o aviso). No Mac, libere em Ajustes do Sistema > Privacidade e Segurança > Abrir Mesmo Assim.",
+    "Abra o Prism e siga o tour de boas-vindas; ele fica na bandeja do sistema.",
+    "Instale a extensão do navegador (Chrome Web Store ou pelo próprio Prism) e confira se ela mostra Connected.",
+    "Se você usa o IDM ou outro gerenciador, desative a extensão dele para os dois não disputarem os downloads."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#1B6AC9",
+    "features": [
+     "Acelera downloads dividindo o arquivo em várias conexões",
+     "Retoma downloads interrompidos por queda de rede ou energia",
+     "Integração com Chrome, Firefox, Edge e outros navegadores",
+     "Painel para baixar vídeos de sites de streaming",
+     "Filas, agendamento e capturador de sites inteiros",
+     "Só para Windows; teste gratuito de 30 dias e depois licença paga"
+    ],
+    "name": "Internet Download Manager (IDM)",
+    "price": "US$ 11,95/ano ou US$ 24,95 vitalícia (1 PC, página oficial de compra)",
+    "savings": "US$ 11,95 em 1 ano (US$ 24,95 na vitalícia)",
+    "short": "ID",
+    "url": "https://www.internetdownloadmanager.com/purchase.html"
+   },
+   "short": "Prism vs Internet Download Manager (IDM)",
+   "slug": "prism-download-manager",
+   "stars": "~5.702",
+   "summary": "Baixe arquivos dividindo cada download em até 32 conexões paralelas, com integração ao navegador, vídeo e MP3, torrents e retomada segura após falhas — gratuito, sem anúncios, sem conta e sem telemetria.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Prism — gerenciador de downloads gratuito e open source com até 32 conexões, para Windows, Mac e Linux",
+   "warning": "Os instaladores do Prism não são assinados com certificado pago, então o Windows (SmartScreen) e o macOS podem exibir alerta na primeira abertura — baixe somente do site oficial prismdl.site ou das releases do GitHub e confira o SHA256SUMS.txt da release se quiser verificar o arquivo. Baixe apenas conteúdo que você tem direito de baixar."
+  },
+  {
+   "body": [
+    "O OpenTV é um estúdio local e gratuito de vídeo com IA, feito para criar dramas curtos verticais e motion comics: são mais de 200 templates remixáveis de drama, motion comic e anúncios, um canvas infinito para montar o fluxo (roteiro, personagens, keyframes, vídeo, dublagem e masterização com FFmpeg) e aplicativo desktop nativo para macOS, Windows e Linux. O próprio projeto se posiciona como alternativa open source ao Higgsfield e ao LibTV, com os projetos guardados em pastas locais no seu computador.",
+    "A proposta é usar os seus próprios recursos: dá para conectar agentes de código locais (BYOA, como Claude Code, Codex e DeepSeek) por ferramentas MCP e usar as suas próprias chaves de modelos de IA (BYOK), sem ficar preso à fila nem aos créditos de uma plataforma. O código é aberto sob a licença Apache-2.0, com download nas releases do GitHub. É um projeto recém-lançado (dezembro de 2026) e em evolução muito rápida, então espere mudanças frequentes entre versões.",
+    "O Higgsfield é a referência paga nesse tipo de criação: na página oficial, o plano Starter custa US$ 19 por mês com 270 créditos e modelos selecionados, o Plus sai por US$ 59 por mês com 1.200 créditos e todos os modelos, e o Ultra por US$ 129 por mês com 3.000 créditos. Rodando o OpenTV localmente, você evita a assinatura da plataforma — a economia é de US$ 228 em 1 ano só no plano Starter. Mas atenção: o aplicativo é gratuito, porém gerar vídeo pode exigir a sua própria chave de modelo de IA pago ou uma assinatura opcional de modelos. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-18",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/nexu-io/opentv/releases/latest",
+    "features": [
+     "Estúdio local de dramas curtos verticais e motion comics com IA",
+     "Mais de 200 templates remixáveis de drama, comic e anúncios",
+     "Canvas infinito: roteiro, personagens, keyframes, vídeo e dublagem",
+     "Aplicativo desktop nativo para macOS, Windows e Linux",
+     "Use os seus próprios modelos e agentes de IA (BYOK/BYOA)",
+     "Projetos em pastas locais; código aberto sob a Apache-2.0"
+    ],
+    "github": "https://github.com/nexu-io/opentv",
+    "license": "Apache-2.0",
+    "name": "OpenTV",
+    "short": "OT"
+   },
+   "howto": [
+    "Baixe o OpenTV da página de releases no GitHub, na versão do seu sistema (macOS, Windows ou Linux).",
+    "Abra o aplicativo e comece de um canvas em branco, de um arquivo local ou de um dos templates prontos.",
+    "Conecte a sua chave de modelo de IA (BYOK) ou o seu agente local, seguindo as instruções do repositório.",
+    "Troque elenco, estilo, vozes e idioma do template e gere os keyframes e os clipes.",
+    "Monte na linha do tempo, confira legendas e exporte o vídeo final no formato vertical."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#1A1A1A",
+    "features": [
+     "Plataforma de vídeo e imagem com IA, com dezenas de modelos num só lugar",
+     "Starter: US$ 19/mês com 270 créditos e modelos selecionados",
+     "Plus: US$ 59/mês com 1.200 créditos e todos os modelos e recursos",
+     "Ultra: US$ 129/mês com 3.000 créditos (opções maiores disponíveis)",
+     "Plano gratuito sem créditos mensais e com modelos limitados",
+     "Uso comercial incluído nos planos pagos"
+    ],
+    "name": "Higgsfield",
+    "price": "US$ 19/mês (Starter, 270 créditos, página oficial)",
+    "savings": "US$ 228 em 1 ano (plano Starter)",
+    "short": "HF",
+    "url": "https://higgsfield.ai/pricing"
+   },
+   "short": "OpenTV vs Higgsfield",
+   "slug": "opentv",
+   "stars": "~1.468",
+   "summary": "Crie dramas curtos verticais e motion comics num estúdio local e gratuito, com mais de 200 templates remixáveis, aplicativo desktop nativo e os seus próprios modelos e agentes de IA (BYOK/BYOA).",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "OpenTV — estúdio local e gratuito de vídeo com IA para dramas curtos verticais e motion comics",
+   "warning": "O OpenTV é gratuito e open source (Apache-2.0), mas gerar vídeo pode exigir chave de modelo de IA pago do próprio usuário (BYOK) ou assinatura opcional de modelos — a economia calculada é sobre a assinatura da plataforma, não sobre o custo dos modelos. É um projeto recém-lançado (14/12/2026), então confira a versão e as instruções atuais no repositório antes de instalar."
   }
  ],
  "site": {
