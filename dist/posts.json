@@ -1,5 +1,32 @@
 [
   {
+    "slug": "origami-studio",
+    "title": "Origami Studio — prototipagem interativa da Meta, agora open source, para macOS",
+    "short": "Origami Studio vs ProtoPie",
+    "category": "Desenvolvimento",
+    "free": "Origami Studio",
+    "paid": "ProtoPie",
+    "url": "/comparativo/origami-studio/"
+  },
+  {
+    "slug": "anarlog",
+    "title": "anarlog — bloco de notas de reuniões com IA, local e open source, sem bot na chamada",
+    "short": "anarlog vs Granola",
+    "category": "Produtividade",
+    "free": "anarlog",
+    "paid": "Granola",
+    "url": "/comparativo/anarlog/"
+  },
+  {
+    "slug": "aeri",
+    "title": "Aeri — app desktop nativo do YouTube Music para Windows, Mac e Linux, leve e open source",
+    "short": "Aeri vs YouTube Music Premium",
+    "category": "Multimídia",
+    "free": "Aeri",
+    "paid": "YouTube Music Premium",
+    "url": "/comparativo/aeri/"
+  },
+  {
     "slug": "prism-download-manager",
     "title": "Prism — gerenciador de downloads gratuito e open source com até 32 conexões, para Windows, Mac e Linux",
     "short": "Prism vs Internet Download Manager (IDM)",

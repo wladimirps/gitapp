@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Origami Studio — prototipagem interativa da Meta, agora open source, para macOS — GitApp</title>
+<meta name="description" content="Monte a interface no canvas, conecte gestos, lógica e animação no editor de patches e veja o resultado ao vivo na tela ou no iPhone/iPad pelo Origami Viewer — a ferramenta de prototipagem da Meta, com o código-fonte aberto sob Apache-2.0.">
+<meta property="og:title" content="Origami Studio — prototipagem interativa da Meta, agora open source, para macOS — GitApp">
+<meta property="og:description" content="Monte a interface no canvas, conecte gestos, lógica e animação no editor de patches e veja o resultado ao vivo na tela ou no iPhone/iPad pelo Origami Viewer — a ferramenta de prototipagem da Meta, com o código-fonte aberto sob Apache-2.0.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/origami-studio-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/origami-studio-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Desenvolvimento</span>
+<h1>Origami Studio — prototipagem interativa da Meta, agora open source, para macOS</h1>
+<p class="lede">Monte a interface no canvas, conecte gestos, lógica e animação no editor de patches e veja o resultado ao vivo na tela ou no iPhone/iPad pelo Origami Viewer — a ferramenta de prototipagem da Meta, com o código-fonte aberto sob Apache-2.0.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-19 · Linguagem: Objective-C++ · <a href="https://github.com/facebookincubator/origami-oss" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/origami-studio-paid.svg" alt="ProtoPie" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>ProtoPie</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Prototipagem interativa de alta fidelidade, com lógica, variáveis e fórmulas</li><li>Importação de Figma, Sketch e Adobe XD</li><li>Sensores nativos, voz e interações multi-dispositivo</li><li>Links compartilháveis e gravações de handoff para desenvolvedores</li><li>Plano Free limitado a 2 protótipos na nuvem, com marca d&#x27;água</li><li>Basic US$ 25/mês; Pro US$ 47/editor/mês com protótipos ilimitados</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Free limitado (2 protótipos); Basic US$ 25/mês (1 assento); Pro US$ 47/editor/mês (página oficial de planos)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.protopie.io/plans-2" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/origami-studio-free.svg" alt="Origami Studio" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Origami Studio</h2>
+    <div class="role">Licença: Apache-2.0</div>
+    <ul><li>Canvas visual + editor de patches para gestos, lógica e animação</li><li>Resultado ao vivo na tela e no iPhone/iPad pelo Origami Viewer</li><li>Importa camadas editáveis do Figma (copiar e colar)</li><li>APIs nativas nos protótipos: fotos, áudio, háptico, GPS e movimento</li><li>Gravação de vídeo do protótipo e compartilhamento com Origami Live</li><li>App gratuito para macOS; código-fonte open source (Apache-2.0)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://origami.design" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/facebookincubator/origami-oss" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Free limitado (2 protótipos); Basic US$ 25/mês (1 assento); Pro US$ 47/editor/mês (página oficial de planos)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 300 em 1 ano (vs. Basic)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">Apache-2.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~604</div></div>
+</div>
+<div class="prose">
+<p>O Origami Studio é a ferramenta de design e prototipagem interativa da Meta para macOS, usada por mais de uma década dentro da empresa e na indústria: você monta a interface no canvas, conecta gestos, lógica e animação no editor de patches e o motor avalia o grafo a cada quadro, renderizando o resultado ao vivo — dá para testar a interação na tela ou num iPhone/iPad pelo Origami Viewer, que espelha o protótipo em tempo real.</p><p>Ele importa camadas editáveis do Figma (copiar e colar), acessa APIs nativas do aparelho nos protótipos (biblioteca de fotos, microfone, feedback háptico, GPS, movimento do dispositivo), grava vídeo do protótipo e compartilha por perto com o Origami Live. O código-fonte do Studio e do Viewer foi aberto no GitHub sob a licença Apache-2.0, e o app gratuito para uso é baixado da homepage origami.design — o repositório não tem releases.</p><p>O equivalente pago é o ProtoPie, plataforma de prototipagem de alta fidelidade: na página oficial de planos, o Free é limitado a 2 protótipos na nuvem, o Basic custa US$ 25/mês (1 assento, 20 protótipos, sem marca d&#x27;água) e o Pro sai por US$ 47/editor/mês (protótipos ilimitados, bibliotecas de equipe e salvamento local). Para quem prototipa no Mac e quer interações ricas sem assinar, o Origami Studio cobre o essencial de graça: a economia é de US$ 300 em 1 ano em relação ao Basic.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Origami Studio <span class="free-col">(grátis)</span></th><th>ProtoPie (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Free limitado (2 protótipos); Basic US$ 25/mês (1 assento); Pro US$ 47/editor/mês (página oficial de planos)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Free limitado (2 protótipos); Basic US$ 25/mês (1 assento); Pro US$ 47/editor/mês (página oficial de planos)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 300 em 1 ano (vs. Basic)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (Apache-2.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O Origami Studio é um app para macOS: quem quiser compilar do código-fonte precisa de um Mac com Apple silicon e o Xcode mais recente (a primeira compilação leva cerca de 15 minutos, segundo o repositório). Para apenas usar, baixe o app gratuito da homepage origami.design — não há releases no GitHub. O código de terceiros no repositório mantém as próprias licenças.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o app gratuito do Origami Studio na homepage origami.design (o repositório no GitHub não tem releases — ele guarda o código-fonte).</li><li>Instale no Mac e abra o Studio; siga os tutoriais da homepage para o primeiro protótipo.</li><li>Monte a interface no canvas (ou cole camadas do Figma) e conecte as interações no editor de patches.</li><li>Teste ao vivo na tela ou espelhe no iPhone/iPad com o Origami Viewer.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://origami.design" target="_blank" rel="noopener">⬇ Baixar Origami Studio grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/facebookincubator/origami-oss" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.protopie.io/plans-2" target="_blank" rel="noopener">Ver ProtoPie ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F&text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F&text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Ponytail — faz seu agente de IA escrever menos código e revisar melhor, grátis Ponytail vs CodeRabbit Ponytail CodeRabbit Desenvolvimento">
+
+<a class="banner" href="/comparativo/ponytail/" aria-label="Ponytail vs CodeRabbit">
+  <span class="banner-side banner-paid has-img" style="background:#FF6B2B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/ponytail-paid.svg" alt="CodeRabbit" loading="lazy" decoding="async"><span class="banner-mono">CR</span>
+    <span class="banner-name">CodeRabbit</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/ponytail-free.svg" alt="Ponytail" loading="lazy" decoding="async"><span class="banner-mono">PT</span>
+    <span class="banner-name">Ponytail</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/ponytail/">Ponytail — faz seu agente de IA escrever menos código e revisar melhor, grátis</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 16 de dez. de 2026</div>
+  <p>Skill gratuita para agentes de programação como Claude Code e Codex que corta código desnecessário, mantém testes e segurança, e traz comandos de revisão e auditoria do repositório.</p>
+  <a class="btn btn-leia" href="/comparativo/ponytail/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F&text=Ponytail%20%E2%80%94%20faz%20seu%20agente%20de%20IA%20escrever%20menos%20c%C3%B3digo%20e%20revisar%20melhor%2C%20gr%C3%A1tis" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F&text=Ponytail%20%E2%80%94%20faz%20seu%20agente%20de%20IA%20escrever%20menos%20c%C3%B3digo%20e%20revisar%20melhor%2C%20gr%C3%A1tis" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Ponytail%20%E2%80%94%20faz%20seu%20agente%20de%20IA%20escrever%20menos%20c%C3%B3digo%20e%20revisar%20melhor%2C%20gr%C3%A1tis%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Passenger — IDE gratuita de C# e .NET com depurador, profiler e Hot Reload Passenger vs JetBrains Rider Passenger JetBrains Rider Desenvolvimento">
+
+<a class="banner" href="/comparativo/passenger/" aria-label="Passenger vs JetBrains Rider">
+  <span class="banner-side banner-paid has-img" style="background:#7B61FF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/passenger-paid.svg" alt="JetBrains Rider" loading="lazy" decoding="async"><span class="banner-mono">JR</span>
+    <span class="banner-name">JetBrains Rider</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/passenger-free.svg" alt="Passenger" loading="lazy" decoding="async"><span class="banner-mono">PA</span>
+    <span class="banner-name">Passenger</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/passenger/">Passenger — IDE gratuita de C# e .NET com depurador, profiler e Hot Reload</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 16 de dez. de 2026</div>
+  <p>IDE gratuita e de código aberto para C# e .NET no Windows, macOS e Linux: editor Roslyn, depurador com Hot Reload e volta no tempo, profiler de CPU e memória e ferramentas XAML — sem conta, sem licença e sem telemetria.</p>
+  <a class="btn btn-leia" href="/comparativo/passenger/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpassenger%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpassenger%2F&text=Passenger%20%E2%80%94%20IDE%20gratuita%20de%20C%23%20e%20.NET%20com%20depurador%2C%20profiler%20e%20Hot%20Reload" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpassenger%2F&text=Passenger%20%E2%80%94%20IDE%20gratuita%20de%20C%23%20e%20.NET%20com%20depurador%2C%20profiler%20e%20Hot%20Reload" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Passenger%20%E2%80%94%20IDE%20gratuita%20de%20C%23%20e%20.NET%20com%20depurador%2C%20profiler%20e%20Hot%20Reload%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpassenger%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Orca — vários agentes de código trabalhando em paralelo, grátis e open source Orca vs Grok Build Orca Grok Build Premium Desenvolvimento">
+
+<a class="banner" href="/comparativo/orca/" aria-label="Orca vs Grok Build">
+  <span class="banner-side banner-paid has-img" style="background:#6B7280">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/orca-paid.svg" alt="Grok Build Premium" loading="lazy" decoding="async"><span class="banner-mono">GB</span>
+    <span class="banner-name">Grok Build Premium</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/orca-free.svg" alt="Orca" loading="lazy" decoding="async"><span class="banner-mono">OR</span>
+    <span class="banner-name">Orca</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/orca/">Orca — vários agentes de código trabalhando em paralelo, grátis e open source</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 16 de dez. de 2026</div>
+  <p>Um app para Windows, macOS e Linux que coloca Claude Code, Codex e outros agentes de programação para trabalhar em paralelo, cada um na sua cópia do projeto, com revisão de diffs, Git e acompanhamento pelo celular.</p>
+  <a class="btn btn-leia" href="/comparativo/orca/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forca%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forca%2F&text=Orca%20%E2%80%94%20v%C3%A1rios%20agentes%20de%20c%C3%B3digo%20trabalhando%20em%20paralelo%2C%20gr%C3%A1tis%20e%20open%20source" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forca%2F&text=Orca%20%E2%80%94%20v%C3%A1rios%20agentes%20de%20c%C3%B3digo%20trabalhando%20em%20paralelo%2C%20gr%C3%A1tis%20e%20open%20source" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Orca%20%E2%80%94%20v%C3%A1rios%20agentes%20de%20c%C3%B3digo%20trabalhando%20em%20paralelo%2C%20gr%C3%A1tis%20e%20open%20source%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forca%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
