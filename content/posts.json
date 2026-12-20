@@ -6584,6 +6584,180 @@
    ],
    "title": "OpenTV — estúdio local e gratuito de vídeo com IA para dramas curtos verticais e motion comics",
    "warning": "O OpenTV é gratuito e open source (Apache-2.0), mas gerar vídeo pode exigir chave de modelo de IA pago do próprio usuário (BYOK) ou assinatura opcional de modelos — a economia calculada é sobre a assinatura da plataforma, não sobre o custo dos modelos. É um projeto recém-lançado (14/12/2026), então confira a versão e as instruções atuais no repositório antes de instalar."
+  },
+  {
+   "body": [
+    "O anarlog é um bloco de notas de reuniões com IA, local-first e open source, que se posiciona como alternativa ao Granola: em vez de mandar um bot para a chamada, ele captura o áudio do seu próprio dispositivo, transcreve no seu computador (modelos locais como o Whisper, ou a sua própria chave de IA) e guarda notas e transcrições num banco SQLite local, com exportação em Markdown quando você quiser. Tem apps para macOS, Windows (beta) e Linux (beta), sob a licença MIT.",
+    "O uso local não exige conta: gravações e notas ficam no seu aparelho, e os resumos podem rodar com um modelo local (como Ollama ou LM Studio) ou com a chave de um provedor de IA escolhido por você (BYOK). Existe um plano Pro opcional, pago, com transcrição e IA hospedadas, sincronização e colaboração — mas ele é opcional: o caminho gratuito é o uso local, sem conta. Veja o aviso abaixo.",
+    "O Granola faz a mesma proposta — notas de reunião com IA sem bot na chamada — mas na nuvem dele: na página oficial de preços, o plano Basic é grátis com histórico de reuniões limitado a 30 dias, o Business custa US$ 14 por usuário/mês (histórico ilimitado, integrações e API) e o Enterprise parte de US$ 35 por usuário/mês. Com o anarlog no modo local, você mantém o histórico completo no seu computador sem assinar o Business: a economia é de US$ 168 em 1 ano por usuário."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-19",
+   "featured": false,
+   "free": {
+    "download": "https://anarlog.so/download",
+    "features": [
+     "Sem bot na chamada: captura o áudio direto do seu dispositivo",
+     "Transcrição no próprio computador (Whisper/modelos locais) ou com a sua chave de IA (BYOK)",
+     "Notas e transcrições em SQLite local, com exportação em Markdown",
+     "Uso local sem conta; plano Pro opcional com nuvem/IA hospedada",
+     "macOS, Windows (beta) e Linux (beta)",
+     "Gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/fastrepl/anarlog",
+    "license": "MIT",
+    "name": "anarlog",
+    "short": "AN"
+   },
+   "howto": [
+    "Baixe o anarlog em anarlog.so/download (no macOS 15 ou posterior, também dá para instalar com brew install --cask anarlog; Windows e Linux estão em beta).",
+    "Abra o app e escolha como transcrever: modelo local no aparelho ou a sua própria chave de IA — o uso local não pede conta.",
+    "Entre na sua reunião normalmente (Zoom, Meet, Teams...) e inicie a gravação no anarlog; nenhum bot aparece na lista de participantes.",
+    "Ao terminar, revise a nota e o resumo gerados e exporte em Markdown se quiser guardar fora do app."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#2F5D3A",
+    "features": [
+     "Notas de reunião com IA, sem bot na chamada (captura o áudio do dispositivo)",
+     "Funciona com Zoom, Google Meet, Teams e outros apps de reunião",
+     "Chat com IA dentro e entre reuniões, templates personalizados",
+     "Plano Basic grátis, com histórico limitado a 30 dias",
+     "Business (US$ 14/usuário/mês): histórico ilimitado, integrações (Notion, Zapier, HubSpot e mais) e API",
+     "Apps para macOS, Windows, iOS e Android; dados na nuvem do Granola"
+    ],
+    "name": "Granola",
+    "price": "Basic grátis (histórico de 30 dias); Business US$ 14/usuário/mês; Enterprise a partir de US$ 35/usuário/mês (página oficial de preços)",
+    "savings": "US$ 168 em 1 ano por usuário (vs. Business)",
+    "short": "GR",
+    "url": "https://www.granola.ai/pricing"
+   },
+   "short": "anarlog vs Granola",
+   "slug": "anarlog",
+   "stars": "~11.097",
+   "summary": "Capture o áudio da reunião direto do seu computador, sem bot na chamada, transcreva no próprio aparelho (ou com a sua chave de IA) e guarde notas e transcrições num banco SQLite local, com exportação em Markdown — gratuito e open source (MIT).",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "anarlog — bloco de notas de reuniões com IA, local e open source, sem bot na chamada",
+   "warning": "O anarlog tem um plano Pro opcional e pago (nuvem, IA hospedada, sincronização e colaboração); o comparativo vale para o uso local gratuito, sem conta. Nesse modo, os resumos dependem de um modelo local rodando no seu computador ou de uma chave de IA do próprio usuário (BYOK), que pode ter custo no provedor escolhido. Peça permissão aos participantes antes de gravar e transcrever reuniões."
+  },
+  {
+   "body": [
+    "O Aeri (antes chamado ytm-rs, nome que o repositório ainda usa) é um aplicativo desktop nativo do YouTube Music para Windows, macOS e Linux, escrito em Rust e sem Electron: em vez de rodar o site dentro de um navegador escondido, ele desenha a própria interface e usa cerca de 130 MB de memória tocando, segundo o projeto. Dá para navegar e ouvir sem entrar na conta; ao entrar, aparecem seu feed, biblioteca, playlists e histórico.",
+    "Ele traz letras sincronizadas palavra por palavra em estilo karaokê (com romanização e tradução), 30 temas, equalizador de 10 bandas, mini player, controles de mídia do sistema, transferência de playlists do Spotify e downloads de músicas como arquivos .m4a ou .opus com capa, para ouvir offline. É gratuito e open source, sob a licença GPL-3.0, sem anúncios, conta ou planos pagos do próprio app.",
+    "O equivalente pago aqui é a assinatura YouTube Music Premium: na página oficial do YouTube, o plano Individual custa US$ 11,99/mês nos EUA (US$ 119,99 no plano anual), com músicas sem anúncios, reprodução em segundo plano, downloads oficiais e modo somente áudio. Atenção à diferença: o Aeri é o aplicativo desktop gratuito — ele não entrega os benefícios da assinatura. Sem Premium, a qualidade de áudio é menor (cerca de 130 kbps, contra 256 kbps com Premium, segundo o projeto) e músicas exclusivas do Premium não tocam. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-19",
+   "featured": false,
+   "free": {
+    "download": "https://aerimusic.app",
+    "features": [
+     "App desktop nativo em Rust, sem Electron (~130 MB de memória tocando)",
+     "Feed, biblioteca, playlists e histórico da sua conta do YouTube Music",
+     "Letras sincronizadas em karaokê, com romanização e tradução",
+     "30 temas, equalizador de 10 bandas e mini player",
+     "Downloads em .m4a/.opus com capa para ouvir offline",
+     "Windows, macOS e Linux; gratuito e open source (GPL-3.0)"
+    ],
+    "github": "https://github.com/grapedjuice/ytm-rs",
+    "license": "GPL-3.0",
+    "name": "Aeri",
+    "short": "AE"
+   },
+   "howto": [
+    "Baixe o Aeri em aerimusic.app ou nas releases do GitHub, na versão do seu sistema (Windows, macOS ou Linux).",
+    "No macOS, o app não é notarizado: na primeira abertura, clique com o botão direito e escolha Abrir (no macOS 15 ou posterior, libere em Ajustes do Sistema > Privacidade e Segurança > Abrir Mesmo Assim).",
+    "Abra o Aeri e ouça sem conta, ou entre com a sua conta Google em Configurações para ver feed, biblioteca e playlists.",
+    "Se a sua conta tiver Premium, as músicas exclusivas tocam e o áudio sobe para 256 kbps; sem Premium, funciona com qualidade menor."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#CC0000",
+    "features": [
+     "Músicas e clipes sem anúncios no YouTube Music",
+     "Reprodução em segundo plano e com a tela bloqueada",
+     "Downloads oficiais para ouvir offline no app",
+     "Modo somente áudio",
+     "Qualidade de áudio maior (256 kbps no Aeri com Premium)",
+     "Assinatura mensal ou anual; preços variam por país"
+    ],
+    "name": "YouTube Music Premium",
+    "price": "US$ 11,99/mês nos EUA no Individual (US$ 119,99 no anual; página oficial do YouTube Music Premium)",
+    "savings": "não substitui a assinatura — o app desktop é gratuito (veja o aviso)",
+    "short": "YT",
+    "url": "https://www.youtube.com/musicpremium"
+   },
+   "short": "Aeri vs YouTube Music Premium",
+   "slug": "aeri",
+   "stars": "~5.317",
+   "summary": "Ouça o YouTube Music num app desktop nativo em Rust, sem Electron: feed e biblioteca da sua conta, letras sincronizadas em karaokê, 30 temas, equalizador de 10 bandas e downloads para ouvir offline — usando cerca de 130 MB de memória tocando.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "Aeri — app desktop nativo do YouTube Music para Windows, Mac e Linux, leve e open source",
+   "warning": "O Aeri é um cliente não oficial, feito por um desenvolvedor independente, e não substitui a assinatura YouTube Music Premium: benefícios como músicas sem anúncios no serviço oficial, maior qualidade de áudio (256 kbps) e músicas exclusivas do Premium continuam dependendo da assinatura — sem ela, o áudio fica em cerca de 130 kbps. Mudanças do lado do YouTube podem afetar reprodução, login ou letras. No macOS, o app não é notarizado e o sistema pode bloqueá-lo na primeira abertura (veja o passo a passo). Baixe apenas conteúdo que você tem direito de baixar."
+  },
+  {
+   "body": [
+    "O Origami Studio é a ferramenta de design e prototipagem interativa da Meta para macOS, usada por mais de uma década dentro da empresa e na indústria: você monta a interface no canvas, conecta gestos, lógica e animação no editor de patches e o motor avalia o grafo a cada quadro, renderizando o resultado ao vivo — dá para testar a interação na tela ou num iPhone/iPad pelo Origami Viewer, que espelha o protótipo em tempo real.",
+    "Ele importa camadas editáveis do Figma (copiar e colar), acessa APIs nativas do aparelho nos protótipos (biblioteca de fotos, microfone, feedback háptico, GPS, movimento do dispositivo), grava vídeo do protótipo e compartilha por perto com o Origami Live. O código-fonte do Studio e do Viewer foi aberto no GitHub sob a licença Apache-2.0, e o app gratuito para uso é baixado da homepage origami.design — o repositório não tem releases.",
+    "O equivalente pago é o ProtoPie, plataforma de prototipagem de alta fidelidade: na página oficial de planos, o Free é limitado a 2 protótipos na nuvem, o Basic custa US$ 25/mês (1 assento, 20 protótipos, sem marca d'água) e o Pro sai por US$ 47/editor/mês (protótipos ilimitados, bibliotecas de equipe e salvamento local). Para quem prototipa no Mac e quer interações ricas sem assinar, o Origami Studio cobre o essencial de graça: a economia é de US$ 300 em 1 ano em relação ao Basic."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-19",
+   "featured": false,
+   "free": {
+    "download": "https://origami.design",
+    "features": [
+     "Canvas visual + editor de patches para gestos, lógica e animação",
+     "Resultado ao vivo na tela e no iPhone/iPad pelo Origami Viewer",
+     "Importa camadas editáveis do Figma (copiar e colar)",
+     "APIs nativas nos protótipos: fotos, áudio, háptico, GPS e movimento",
+     "Gravação de vídeo do protótipo e compartilhamento com Origami Live",
+     "App gratuito para macOS; código-fonte open source (Apache-2.0)"
+    ],
+    "github": "https://github.com/facebookincubator/origami-oss",
+    "license": "Apache-2.0",
+    "name": "Origami Studio",
+    "short": "OR"
+   },
+   "howto": [
+    "Baixe o app gratuito do Origami Studio na homepage origami.design (o repositório no GitHub não tem releases — ele guarda o código-fonte).",
+    "Instale no Mac e abra o Studio; siga os tutoriais da homepage para o primeiro protótipo.",
+    "Monte a interface no canvas (ou cole camadas do Figma) e conecte as interações no editor de patches.",
+    "Teste ao vivo na tela ou espelhe no iPhone/iPad com o Origami Viewer."
+   ],
+   "language": "Objective-C++",
+   "paid": {
+    "color": "#7B61FF",
+    "features": [
+     "Prototipagem interativa de alta fidelidade, com lógica, variáveis e fórmulas",
+     "Importação de Figma, Sketch e Adobe XD",
+     "Sensores nativos, voz e interações multi-dispositivo",
+     "Links compartilháveis e gravações de handoff para desenvolvedores",
+     "Plano Free limitado a 2 protótipos na nuvem, com marca d'água",
+     "Basic US$ 25/mês; Pro US$ 47/editor/mês com protótipos ilimitados"
+    ],
+    "name": "ProtoPie",
+    "price": "Free limitado (2 protótipos); Basic US$ 25/mês (1 assento); Pro US$ 47/editor/mês (página oficial de planos)",
+    "savings": "US$ 300 em 1 ano (vs. Basic)",
+    "short": "PP",
+    "url": "https://www.protopie.io/plans-2"
+   },
+   "short": "Origami Studio vs ProtoPie",
+   "slug": "origami-studio",
+   "stars": "~604",
+   "summary": "Monte a interface no canvas, conecte gestos, lógica e animação no editor de patches e veja o resultado ao vivo na tela ou no iPhone/iPad pelo Origami Viewer — a ferramenta de prototipagem da Meta, com o código-fonte aberto sob Apache-2.0.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Origami Studio — prototipagem interativa da Meta, agora open source, para macOS",
+   "warning": "O Origami Studio é um app para macOS: quem quiser compilar do código-fonte precisa de um Mac com Apple silicon e o Xcode mais recente (a primeira compilação leva cerca de 15 minutos, segundo o repositório). Para apenas usar, baixe o app gratuito da homepage origami.design — não há releases no GitHub. O código de terceiros no repositório mantém as próprias licenças."
   }
  ],
  "site": {
