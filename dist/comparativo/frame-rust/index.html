@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>frame-rust — papel de parede animado gratuito e leve para Windows, alternativa ao Wallpaper Engine — GitApp</title>
+<meta name="description" content="Motor de papel de parede animado em Rust para Windows 10/11: vídeos, páginas web, modelos Live2D e aplicativos atrás dos ícones da área de trabalho, usando pouca RAM e a GPU integrada, com pausa automática em tela cheia, na bateria ou com a tela bloqueada.">
+<meta property="og:title" content="frame-rust — papel de parede animado gratuito e leve para Windows, alternativa ao Wallpaper Engine — GitApp">
+<meta property="og:description" content="Motor de papel de parede animado em Rust para Windows 10/11: vídeos, páginas web, modelos Live2D e aplicativos atrás dos ícones da área de trabalho, usando pouca RAM e a GPU integrada, com pausa automática em tela cheia, na bateria ou com a tela bloqueada.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/frame-rust-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/frame-rust-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Multimídia</span>
+<h1>frame-rust — papel de parede animado gratuito e leve para Windows, alternativa ao Wallpaper Engine</h1>
+<p class="lede">Motor de papel de parede animado em Rust para Windows 10/11: vídeos, páginas web, modelos Live2D e aplicativos atrás dos ícones da área de trabalho, usando pouca RAM e a GPU integrada, com pausa automática em tela cheia, na bateria ou com a tela bloqueada.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-20 · Linguagem: Rust · <a href="https://github.com/aliumutidiz/frame-rust" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/frame-rust-paid.svg" alt="Wallpaper Engine" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Wallpaper Engine</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Papéis de parede animados 2D/3D, vídeos e páginas web no Windows</li><li>Mais de um milhão de papéis de parede gratuitos no Steam Workshop</li><li>Editor próprio para criar e compartilhar papéis de parede</li><li>Pausa automática ao jogar; suporte a vários monitores e ultrawide</li><li>App companheiro gratuito para Android</li><li>Compra única na Steam, sem assinatura; instale em quantos PCs quiser</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">US$ 4,99 compra única na Steam, sem assinatura (com -20%, US$ 3,99, na promoção de fim de ano da Steam)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://store.steampowered.com/app/431960/Wallpaper_Engine/" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/frame-rust-free.svg" alt="frame-rust" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>frame-rust</h2>
+    <div class="role">Licença: MIT OR Apache-2.0</div>
+    <ul><li>Vídeos, imagens, GIFs, páginas web, Live2D e apps atrás dos ícones</li><li>Leve: pouca RAM e preferência pela GPU integrada</li><li>Pausa automática em tela cheia, na bateria ou com a tela bloqueada</li><li>Layouts por monitor, playlists, atalhos globais e regras por app</li><li>Fontes gratuitas integradas (Wallhaven, NASA, Wikimedia)</li><li>Windows 10/11; gratuito e open source (MIT OR Apache-2.0)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/aliumutidiz/frame-rust/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/aliumutidiz/frame-rust" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">US$ 4,99 compra única na Steam, sem assinatura (com -20%, US$ 3,99, na promoção de fim de ano da Steam)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 4,99 uma única vez (compra única barata; economia pequena e não recorrente)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT OR Apache-2.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~777</div></div>
+</div>
+<div class="prose">
+<p>O frame-rust é um motor de papel de parede animado gratuito e open source para Windows 10/11, escrito em Rust: ele roda vídeos, imagens, GIFs, páginas web, modelos Live2D (Cubism 3/4/5) e até aplicativos do Windows atrás dos ícones da área de trabalho, usando uma fração da RAM de soluções parecidas e preferindo a GPU integrada, para não atrapalhar os jogos. Ele pausa automaticamente quando um app em tela cheia ou maximizado está ativo, quando o notebook está na bateria ou com a tela bloqueada, e traz layouts por monitor, playlists e atalhos globais. A licença é dupla: MIT OR Apache-2.0, à sua escolha.</p><p>Vídeo, imagem, GIF, web, Live2D e apps funcionam sozinhos, sem Steam nem conta — inclusive com fontes gratuitas como Wallhaven, NASA e Wikimedia. A ressalva importante: cenas do Wallpaper Engine (.pkg/scene.json) e itens do Steam Workshop exigem o Wallpaper Engine instalado no Steam, porque os shaders e os itens assinados são carregados da sua instalação local. Ou seja, ele substitui o pago para conteúdo próprio e fontes livres, mas não dispensa o Wallpaper Engine para quem quer o catálogo do Workshop. Veja o aviso abaixo.</p><p>E sejamos honestos sobre o preço: o Wallpaper Engine é uma compra única barata na Steam — US$ 4,99, sem assinatura, e estava com 20% de desconto (US$ 3,99) na promoção de fim de ano da Steam — com acesso gratuito a mais de um milhão de papéis de parede do Workshop e um editor próprio para criar os seus. A economia do frame-rust é pequena e única, não recorrente: US$ 4,99 uma vez. O ganho aqui é outro: um motor leve, gratuito e open source, sem depender da Steam para rodar seus vídeos, páginas web e modelos Live2D.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>frame-rust <span class="free-col">(grátis)</span></th><th>Wallpaper Engine (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>US$ 4,99 compra única na Steam, sem assinatura (com -20%, US$ 3,99, na promoção de fim de ano da Steam)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>US$ 4,99 compra única na Steam, sem assinatura (com -20%, US$ 3,99, na promoção de fim de ano da Steam)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 4,99 uma única vez (compra única barata; economia pequena e não recorrente)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT OR Apache-2.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Vídeo, imagem, GIF, web, Live2D e aplicativos funcionam sozinhos, sem Steam. Mas cenas do Wallpaper Engine (.pkg/scene.json) e itens do Steam Workshop exigem o Wallpaper Engine instalado no Steam — o frame-rust não substitui o pago para quem quer o catálogo do Workshop, e cenas complexas podem renderizar diferente do original. O Wallpaper Engine custa só US$ 4,99 uma única vez: a economia aqui é pequena; o atrativo do frame-rust é ser leve, gratuito e open source.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o frame-rust nas releases do GitHub: o instalador .msi ou o .zip portátil, para Windows 10/11.</li><li>Abra o frame-rust.exe e escolha um vídeo, imagem, GIF, página web ou modelo Live2D seu — ou uma fonte gratuita integrada.</li><li>Ajuste o layout por monitor, a qualidade e as regras de pausa (tela cheia, bateria, tela bloqueada).</li><li>Para cenas e itens do Steam Workshop, é preciso ter o Wallpaper Engine instalado no Steam (veja o aviso).</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/aliumutidiz/frame-rust/releases" target="_blank" rel="noopener">⬇ Baixar frame-rust grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/aliumutidiz/frame-rust" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://store.steampowered.com/app/431960/Wallpaper_Engine/" target="_blank" rel="noopener">Ver Wallpaper Engine ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fframe-rust%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fframe-rust%2F&text=frame-rust%20%E2%80%94%20papel%20de%20parede%20animado%20gratuito%20e%20leve%20para%20Windows%2C%20alternativa%20ao%20Wallpaper%20Engine" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fframe-rust%2F&text=frame-rust%20%E2%80%94%20papel%20de%20parede%20animado%20gratuito%20e%20leve%20para%20Windows%2C%20alternativa%20ao%20Wallpaper%20Engine" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=frame-rust%20%E2%80%94%20papel%20de%20parede%20animado%20gratuito%20e%20leve%20para%20Windows%2C%20alternativa%20ao%20Wallpaper%20Engine%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fframe-rust%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Aeri — app desktop nativo do YouTube Music para Windows, Mac e Linux, leve e open source Aeri vs YouTube Music Premium Aeri YouTube Music Premium Multimídia">
+
+<a class="banner" href="/comparativo/aeri/" aria-label="Aeri vs YouTube Music Premium">
+  <span class="banner-side banner-paid has-img" style="background:#CC0000">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/aeri-paid.svg" alt="YouTube Music Premium" loading="lazy" decoding="async"><span class="banner-mono">YT</span>
+    <span class="banner-name">YouTube Music Premium</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/aeri-free.svg" alt="Aeri" loading="lazy" decoding="async"><span class="banner-mono">AE</span>
+    <span class="banner-name">Aeri</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/aeri/">Aeri — app desktop nativo do YouTube Music para Windows, Mac e Linux, leve e open source</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 19 de dez. de 2026</div>
+  <p>Ouça o YouTube Music num app desktop nativo em Rust, sem Electron: feed e biblioteca da sua conta, letras sincronizadas em karaokê, 30 temas, equalizador de 10 bandas e downloads para ouvir offline — usando cerca de 130 MB de memória tocando.</p>
+  <a class="btn btn-leia" href="/comparativo/aeri/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Faeri%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Faeri%2F&text=Aeri%20%E2%80%94%20app%20desktop%20nativo%20do%20YouTube%20Music%20para%20Windows%2C%20Mac%20e%20Linux%2C%20leve%20e%20open%20source" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Faeri%2F&text=Aeri%20%E2%80%94%20app%20desktop%20nativo%20do%20YouTube%20Music%20para%20Windows%2C%20Mac%20e%20Linux%2C%20leve%20e%20open%20source" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Aeri%20%E2%80%94%20app%20desktop%20nativo%20do%20YouTube%20Music%20para%20Windows%2C%20Mac%20e%20Linux%2C%20leve%20e%20open%20source%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Faeri%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="OpenTV — estúdio local e gratuito de vídeo com IA para dramas curtos verticais e motion comics OpenTV vs Higgsfield OpenTV Higgsfield Multimídia">
+
+<a class="banner" href="/comparativo/opentv/" aria-label="OpenTV vs Higgsfield">
+  <span class="banner-side banner-paid has-img" style="background:#1A1A1A">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/opentv-paid.svg" alt="Higgsfield" loading="lazy" decoding="async"><span class="banner-mono">HF</span>
+    <span class="banner-name">Higgsfield</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/opentv-free.svg" alt="OpenTV" loading="lazy" decoding="async"><span class="banner-mono">OT</span>
+    <span class="banner-name">OpenTV</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/opentv/">OpenTV — estúdio local e gratuito de vídeo com IA para dramas curtos verticais e motion comics</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 18 de dez. de 2026</div>
+  <p>Crie dramas curtos verticais e motion comics num estúdio local e gratuito, com mais de 200 templates remixáveis, aplicativo desktop nativo e os seus próprios modelos e agentes de IA (BYOK/BYOA).</p>
+  <a class="btn btn-leia" href="/comparativo/opentv/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentv%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentv%2F&text=OpenTV%20%E2%80%94%20est%C3%BAdio%20local%20e%20gratuito%20de%20v%C3%ADdeo%20com%20IA%20para%20dramas%20curtos%20verticais%20e%20motion%20comics" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentv%2F&text=OpenTV%20%E2%80%94%20est%C3%BAdio%20local%20e%20gratuito%20de%20v%C3%ADdeo%20com%20IA%20para%20dramas%20curtos%20verticais%20e%20motion%20comics" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=OpenTV%20%E2%80%94%20est%C3%BAdio%20local%20e%20gratuito%20de%20v%C3%ADdeo%20com%20IA%20para%20dramas%20curtos%20verticais%20e%20motion%20comics%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentv%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Popost — recrie vídeos virais e posts de imagem a partir de um link, rodando localmente Popost vs Higgsfield Popost Higgsfield Multimídia">
+
+<a class="banner" href="/comparativo/popost/" aria-label="Popost vs Higgsfield">
+  <span class="banner-side banner-paid has-img" style="background:#1A1A1A">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/popost-paid.svg" alt="Higgsfield" loading="lazy" decoding="async"><span class="banner-mono">HF</span>
+    <span class="banner-name">Higgsfield</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/popost-free.svg" alt="Popost" loading="lazy" decoding="async"><span class="banner-mono">PO</span>
+    <span class="banner-name">Popost</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/popost/">Popost — recrie vídeos virais e posts de imagem a partir de um link, rodando localmente</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 17 de dez. de 2026</div>
+  <p>Cole o link de um vídeo ou post viral e o Popost recria o formato com agentes de IA, gerando um projeto editável: mais de 200 templates, links de mais de 10 plataformas e execução local gratuita.</p>
+  <a class="btn btn-leia" href="/comparativo/popost/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpopost%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpopost%2F&text=Popost%20%E2%80%94%20recrie%20v%C3%ADdeos%20virais%20e%20posts%20de%20imagem%20a%20partir%20de%20um%20link%2C%20rodando%20localmente" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpopost%2F&text=Popost%20%E2%80%94%20recrie%20v%C3%ADdeos%20virais%20e%20posts%20de%20imagem%20a%20partir%20de%20um%20link%2C%20rodando%20localmente" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Popost%20%E2%80%94%20recrie%20v%C3%ADdeos%20virais%20e%20posts%20de%20imagem%20a%20partir%20de%20um%20link%2C%20rodando%20localmente%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpopost%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>

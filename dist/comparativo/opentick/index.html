@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenTick — terminal de gráficos gratuito e open source, alternativa ao TradingView direto no navegador — GitApp</title>
+<meta name="description" content="Candles com volume, 8 timeframes, 8 indicadores, 11 ferramentas de desenho, alertas de preço, bar replay, book de ofertas e negociação simulada numa interface de só 130 KB, sem cadastro nem chave de API — gratuito e open source (MIT).">
+<meta property="og:title" content="OpenTick — terminal de gráficos gratuito e open source, alternativa ao TradingView direto no navegador — GitApp">
+<meta property="og:description" content="Candles com volume, 8 timeframes, 8 indicadores, 11 ferramentas de desenho, alertas de preço, bar replay, book de ofertas e negociação simulada numa interface de só 130 KB, sem cadastro nem chave de API — gratuito e open source (MIT).">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/opentick-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/opentick-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Produtividade</span>
+<h1>OpenTick — terminal de gráficos gratuito e open source, alternativa ao TradingView direto no navegador</h1>
+<p class="lede">Candles com volume, 8 timeframes, 8 indicadores, 11 ferramentas de desenho, alertas de preço, bar replay, book de ofertas e negociação simulada numa interface de só 130 KB, sem cadastro nem chave de API — gratuito e open source (MIT).</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-20 · Linguagem: HTML · <a href="https://github.com/RitOnchain/opentick" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/opentick-paid.svg" alt="TradingView" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>TradingView</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Gráficos de ações, cripto, forex, futuros e mais, do mundo inteiro</li><li>Essential: 2 gráficos por aba, 5 indicadores por gráfico, desenhos ilimitados</li><li>20 alertas de preço e 20 alertas técnicos no Essential</li><li>Bar replay, screeners e comunidade de scripts (Pine)</li><li>Plano Basic gratuito, com limites menores e anúncios</li><li>Web, desktop e mobile; dados em tempo real de bolsas vendidos à parte</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Basic grátis (com limites); Essential US$ 12,95/mês no plano anual; Plus US$ 29,95/mês; Premium US$ 59,95/mês (página oficial de preços)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.tradingview.com/pricing/" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/opentick-free.svg" alt="OpenTick" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>OpenTick</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Candles com volume em 8 timeframes (1m a 1w), zoom e crosshair com OHLC</li><li>8 indicadores: SMA, EMA, Bollinger, VWAP, RSI, MACD, Stochastic e ATR</li><li>11 ferramentas de desenho, incluindo Fibonacci e posições long/short</li><li>Alertas de preço, bar replay e book de ofertas de 14 níveis</li><li>Paper trading com conta fictícia de US$ 100 mil (negociação simulada)</li><li>Interface de 130 KB, sem cadastro nem chave de API; gratuito e open source (MIT)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://ritonchain.github.io/opentick/" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/RitOnchain/opentick" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Basic grátis (com limites); Essential US$ 12,95/mês no plano anual; Plus US$ 29,95/mês; Premium US$ 59,95/mês (página oficial de preços)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 155,40 em 1 ano (vs. Essential no plano anual)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~1.016</div></div>
+</div>
+<div class="prose">
+<p>O OpenTick é um terminal de gráficos gratuito, self-hosted e open source que se posiciona como alternativa ao TradingView: candles com volume em 8 timeframes (de 1 minuto a 1 semana), 8 indicadores (SMA, EMA, Bandas de Bollinger, VWAP, RSI, MACD, Stochastic e ATR), 11 ferramentas de desenho (incluindo retração de Fibonacci e posições long/short com risco:retorno), alertas de preço sobre linhas, bar replay, book de ofertas de 14 níveis e paper trading — tudo numa interface de apenas 130 KB, sem cadastro e sem chave de API, sob a licença MIT.</p><p>O caminho prático para usar é a demo oficial no navegador: ela roda inteira na sua aba, sem servidor, com preços reais da Binance para BTC, ETH, SOL e XRP (contra USDT), incluindo candles, negócios ao vivo e book de ofertas. A negociação é sempre simulada (paper trading, conta fictícia de US$ 100 mil) — não é uma corretora e não executa ordens de verdade. Existe também um binário nativo, mas só para Linux x86-64 e com dados gerados embutidos (offline); compilar do código-fonte exige bootstrapar o compilador Rattle, o que leva de 4 a 6 horas e 32 GiB de RAM segundo o README. Veja o aviso abaixo.</p><p>O TradingView é a referência paga desse tipo de terminal, com mercados do mundo inteiro, centenas de indicadores e comunidade de scripts: na página oficial de preços, o plano pago de entrada, Essential, custa US$ 12,95/mês no plano anual (2 gráficos por aba, 5 indicadores por gráfico, 20 alertas de preço e 20 técnicos, sem anúncios), e há um plano Basic gratuito com limites menores. Para quem só acompanha cripto e quer gráficos, indicadores, desenhos e alertas sem assinar nada, o OpenTick cobre o essencial de graça: a economia é de US$ 155,40 em 1 ano em relação ao Essential — sem prometer os mercados, dados e indicadores dos planos pagos do TradingView.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>OpenTick <span class="free-col">(grátis)</span></th><th>TradingView (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Basic grátis (com limites); Essential US$ 12,95/mês no plano anual; Plus US$ 29,95/mês; Premium US$ 59,95/mês (página oficial de preços)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Basic grátis (com limites); Essential US$ 12,95/mês no plano anual; Plus US$ 29,95/mês; Premium US$ 59,95/mês (página oficial de preços)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 155,40 em 1 ano (vs. Essential no plano anual)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O caminho prático é a demo no navegador, com preços reais da Binance para BTC, ETH, SOL e XRP; a negociação é sempre simulada (paper trading), não é corretora. O binário nativo é só para Linux x86-64, usa um gerador de dados embutido (offline) e compilar do código-fonte exige bootstrapar o compilador Rattle (4–6 horas e 32 GiB de RAM, segundo o README). O OpenTick não entrega os mercados, dados em tempo real, indicadores e scripts dos planos pagos do TradingView. Nada aqui é recomendação de investimento.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Abra a demo oficial em ritonchain.github.io/opentick — ela roda no navegador, sem instalar nada e sem cadastro.</li><li>Escolha o par (BTC, ETH, SOL ou XRP contra USDT) e o timeframe; o selo no canto mostra se os preços são reais da Binance ou simulados.</li><li>Adicione indicadores e desenhos, crie alertas sobre linhas e teste estratégias no bar replay.</li><li>Use o paper trading para simular ordens com a conta fictícia — nenhum dinheiro de verdade é movimentado.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://ritonchain.github.io/opentick/" target="_blank" rel="noopener">⬇ Baixar OpenTick grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/RitOnchain/opentick" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.tradingview.com/pricing/" target="_blank" rel="noopener">Ver TradingView ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentick%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentick%2F&text=OpenTick%20%E2%80%94%20terminal%20de%20gr%C3%A1ficos%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20TradingView%20direto%20no%20navegador" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentick%2F&text=OpenTick%20%E2%80%94%20terminal%20de%20gr%C3%A1ficos%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20TradingView%20direto%20no%20navegador" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=OpenTick%20%E2%80%94%20terminal%20de%20gr%C3%A1ficos%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20TradingView%20direto%20no%20navegador%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopentick%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="anarlog — bloco de notas de reuniões com IA, local e open source, sem bot na chamada anarlog vs Granola anarlog Granola Produtividade">
+
+<a class="banner" href="/comparativo/anarlog/" aria-label="anarlog vs Granola">
+  <span class="banner-side banner-paid has-img" style="background:#2F5D3A">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/anarlog-paid.svg" alt="Granola" loading="lazy" decoding="async"><span class="banner-mono">GR</span>
+    <span class="banner-name">Granola</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/anarlog-free.svg" alt="anarlog" loading="lazy" decoding="async"><span class="banner-mono">AN</span>
+    <span class="banner-name">anarlog</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/anarlog/">anarlog — bloco de notas de reuniões com IA, local e open source, sem bot na chamada</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 19 de dez. de 2026</div>
+  <p>Capture o áudio da reunião direto do seu computador, sem bot na chamada, transcreva no próprio aparelho (ou com a sua chave de IA) e guarde notas e transcrições num banco SQLite local, com exportação em Markdown — gratuito e open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/anarlog/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fanarlog%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fanarlog%2F&text=anarlog%20%E2%80%94%20bloco%20de%20notas%20de%20reuni%C3%B5es%20com%20IA%2C%20local%20e%20open%20source%2C%20sem%20bot%20na%20chamada" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fanarlog%2F&text=anarlog%20%E2%80%94%20bloco%20de%20notas%20de%20reuni%C3%B5es%20com%20IA%2C%20local%20e%20open%20source%2C%20sem%20bot%20na%20chamada" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=anarlog%20%E2%80%94%20bloco%20de%20notas%20de%20reuni%C3%B5es%20com%20IA%2C%20local%20e%20open%20source%2C%20sem%20bot%20na%20chamada%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fanarlog%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Rusty Teams — cliente nativo e leve do Microsoft Teams, gratuito e em Rust Rusty Teams vs Rambox Rusty Teams Rambox Produtividade">
+
+<a class="banner" href="/comparativo/rusty-teams/" aria-label="Rusty Teams vs Rambox">
+  <span class="banner-side banner-paid has-img" style="background:#0E9F8A">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rusty-teams-paid.svg" alt="Rambox" loading="lazy" decoding="async"><span class="banner-mono">RB</span>
+    <span class="banner-name">Rambox</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rusty-teams-free.svg" alt="Rusty Teams" loading="lazy" decoding="async"><span class="banner-mono">RT</span>
+    <span class="banner-name">Rusty Teams</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rusty-teams/">Rusty Teams — cliente nativo e leve do Microsoft Teams, gratuito e em Rust</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 16 de dez. de 2026</div>
+  <p>Cliente nativo e leve do Microsoft Teams em Rust para Windows, Linux e macOS: conversas, canais, busca offline e calendário, entrando com a conta de trabalho que você já tem — sem o peso do cliente tradicional.</p>
+  <a class="btn btn-leia" href="/comparativo/rusty-teams/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frusty-teams%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frusty-teams%2F&text=Rusty%20Teams%20%E2%80%94%20cliente%20nativo%20e%20leve%20do%20Microsoft%20Teams%2C%20gratuito%20e%20em%20Rust" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frusty-teams%2F&text=Rusty%20Teams%20%E2%80%94%20cliente%20nativo%20e%20leve%20do%20Microsoft%20Teams%2C%20gratuito%20e%20em%20Rust" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Rusty%20Teams%20%E2%80%94%20cliente%20nativo%20e%20leve%20do%20Microsoft%20Teams%2C%20gratuito%20e%20em%20Rust%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frusty-teams%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="LangBot — agentes de IA no WhatsApp, Telegram, Discord e Slack, grátis e open source LangBot vs Chatbase LangBot Chatbase Produtividade">
+
+<a class="banner" href="/comparativo/langbot/" aria-label="LangBot vs Chatbase">
+  <span class="banner-side banner-paid has-img" style="background:#2563EB">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/langbot-paid.svg" alt="Chatbase" loading="lazy" decoding="async"><span class="banner-mono">CB</span>
+    <span class="banner-name">Chatbase</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/langbot-free.svg" alt="LangBot" loading="lazy" decoding="async"><span class="banner-mono">LB</span>
+    <span class="banner-name">LangBot</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/langbot/">LangBot — agentes de IA no WhatsApp, Telegram, Discord e Slack, grátis e open source</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 16 de dez. de 2026</div>
+  <p>Plataforma open source para colocar agentes de IA dentro de apps de conversa como Telegram, Discord, Slack, LINE e WhatsApp (via ponte), com base de conhecimento, plugins, MCP e painel web.</p>
+  <a class="btn btn-leia" href="/comparativo/langbot/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flangbot%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flangbot%2F&text=LangBot%20%E2%80%94%20agentes%20de%20IA%20no%20WhatsApp%2C%20Telegram%2C%20Discord%20e%20Slack%2C%20gr%C3%A1tis%20e%20open%20source" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flangbot%2F&text=LangBot%20%E2%80%94%20agentes%20de%20IA%20no%20WhatsApp%2C%20Telegram%2C%20Discord%20e%20Slack%2C%20gr%C3%A1tis%20e%20open%20source" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=LangBot%20%E2%80%94%20agentes%20de%20IA%20no%20WhatsApp%2C%20Telegram%2C%20Discord%20e%20Slack%2C%20gr%C3%A1tis%20e%20open%20source%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flangbot%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
