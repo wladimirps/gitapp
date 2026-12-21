@@ -1,5 +1,32 @@
 [
   {
+    "slug": "rid-uninstaller",
+    "title": "RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou",
+    "short": "RID Uninstaller vs Revo Uninstaller Pro",
+    "category": "Utilitários",
+    "free": "RID Uninstaller",
+    "paid": "Revo Uninstaller Pro",
+    "url": "/comparativo/rid-uninstaller/"
+  },
+  {
+    "slug": "opentick",
+    "title": "OpenTick — terminal de gráficos gratuito e open source, alternativa ao TradingView direto no navegador",
+    "short": "OpenTick vs TradingView",
+    "category": "Produtividade",
+    "free": "OpenTick",
+    "paid": "TradingView",
+    "url": "/comparativo/opentick/"
+  },
+  {
+    "slug": "frame-rust",
+    "title": "frame-rust — papel de parede animado gratuito e leve para Windows, alternativa ao Wallpaper Engine",
+    "short": "frame-rust vs Wallpaper Engine",
+    "category": "Multimídia",
+    "free": "frame-rust",
+    "paid": "Wallpaper Engine",
+    "url": "/comparativo/frame-rust/"
+  },
+  {
     "slug": "origami-studio",
     "title": "Origami Studio — prototipagem interativa da Meta, agora open source, para macOS",
     "short": "Origami Studio vs ProtoPie",

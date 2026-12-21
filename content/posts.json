@@ -6758,6 +6758,182 @@
    ],
    "title": "Origami Studio — prototipagem interativa da Meta, agora open source, para macOS",
    "warning": "O Origami Studio é um app para macOS: quem quiser compilar do código-fonte precisa de um Mac com Apple silicon e o Xcode mais recente (a primeira compilação leva cerca de 15 minutos, segundo o repositório). Para apenas usar, baixe o app gratuito da homepage origami.design — não há releases no GitHub. O código de terceiros no repositório mantém as próprias licenças."
+  },
+  {
+   "body": [
+    "O OpenTick é um terminal de gráficos gratuito, self-hosted e open source que se posiciona como alternativa ao TradingView: candles com volume em 8 timeframes (de 1 minuto a 1 semana), 8 indicadores (SMA, EMA, Bandas de Bollinger, VWAP, RSI, MACD, Stochastic e ATR), 11 ferramentas de desenho (incluindo retração de Fibonacci e posições long/short com risco:retorno), alertas de preço sobre linhas, bar replay, book de ofertas de 14 níveis e paper trading — tudo numa interface de apenas 130 KB, sem cadastro e sem chave de API, sob a licença MIT.",
+    "O caminho prático para usar é a demo oficial no navegador: ela roda inteira na sua aba, sem servidor, com preços reais da Binance para BTC, ETH, SOL e XRP (contra USDT), incluindo candles, negócios ao vivo e book de ofertas. A negociação é sempre simulada (paper trading, conta fictícia de US$ 100 mil) — não é uma corretora e não executa ordens de verdade. Existe também um binário nativo, mas só para Linux x86-64 e com dados gerados embutidos (offline); compilar do código-fonte exige bootstrapar o compilador Rattle, o que leva de 4 a 6 horas e 32 GiB de RAM segundo o README. Veja o aviso abaixo.",
+    "O TradingView é a referência paga desse tipo de terminal, com mercados do mundo inteiro, centenas de indicadores e comunidade de scripts: na página oficial de preços, o plano pago de entrada, Essential, custa US$ 12,95/mês no plano anual (2 gráficos por aba, 5 indicadores por gráfico, 20 alertas de preço e 20 técnicos, sem anúncios), e há um plano Basic gratuito com limites menores. Para quem só acompanha cripto e quer gráficos, indicadores, desenhos e alertas sem assinar nada, o OpenTick cobre o essencial de graça: a economia é de US$ 155,40 em 1 ano em relação ao Essential — sem prometer os mercados, dados e indicadores dos planos pagos do TradingView."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-20",
+   "featured": false,
+   "free": {
+    "download": "https://ritonchain.github.io/opentick/",
+    "features": [
+     "Candles com volume em 8 timeframes (1m a 1w), zoom e crosshair com OHLC",
+     "8 indicadores: SMA, EMA, Bollinger, VWAP, RSI, MACD, Stochastic e ATR",
+     "11 ferramentas de desenho, incluindo Fibonacci e posições long/short",
+     "Alertas de preço, bar replay e book de ofertas de 14 níveis",
+     "Paper trading com conta fictícia de US$ 100 mil (negociação simulada)",
+     "Interface de 130 KB, sem cadastro nem chave de API; gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/RitOnchain/opentick",
+    "license": "MIT",
+    "name": "OpenTick",
+    "short": "OT"
+   },
+   "howto": [
+    "Abra a demo oficial em ritonchain.github.io/opentick — ela roda no navegador, sem instalar nada e sem cadastro.",
+    "Escolha o par (BTC, ETH, SOL ou XRP contra USDT) e o timeframe; o selo no canto mostra se os preços são reais da Binance ou simulados.",
+    "Adicione indicadores e desenhos, crie alertas sobre linhas e teste estratégias no bar replay.",
+    "Use o paper trading para simular ordens com a conta fictícia — nenhum dinheiro de verdade é movimentado."
+   ],
+   "language": "HTML",
+   "paid": {
+    "color": "#2962FF",
+    "features": [
+     "Gráficos de ações, cripto, forex, futuros e mais, do mundo inteiro",
+     "Essential: 2 gráficos por aba, 5 indicadores por gráfico, desenhos ilimitados",
+     "20 alertas de preço e 20 alertas técnicos no Essential",
+     "Bar replay, screeners e comunidade de scripts (Pine)",
+     "Plano Basic gratuito, com limites menores e anúncios",
+     "Web, desktop e mobile; dados em tempo real de bolsas vendidos à parte"
+    ],
+    "name": "TradingView",
+    "price": "Basic grátis (com limites); Essential US$ 12,95/mês no plano anual; Plus US$ 29,95/mês; Premium US$ 59,95/mês (página oficial de preços)",
+    "savings": "US$ 155,40 em 1 ano (vs. Essential no plano anual)",
+    "short": "TV",
+    "url": "https://www.tradingview.com/pricing/"
+   },
+   "short": "OpenTick vs TradingView",
+   "slug": "opentick",
+   "stars": "~1.016",
+   "summary": "Candles com volume, 8 timeframes, 8 indicadores, 11 ferramentas de desenho, alertas de preço, bar replay, book de ofertas e negociação simulada numa interface de só 130 KB, sem cadastro nem chave de API — gratuito e open source (MIT).",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "OpenTick — terminal de gráficos gratuito e open source, alternativa ao TradingView direto no navegador",
+   "warning": "O caminho prático é a demo no navegador, com preços reais da Binance para BTC, ETH, SOL e XRP; a negociação é sempre simulada (paper trading), não é corretora. O binário nativo é só para Linux x86-64, usa um gerador de dados embutido (offline) e compilar do código-fonte exige bootstrapar o compilador Rattle (4–6 horas e 32 GiB de RAM, segundo o README). O OpenTick não entrega os mercados, dados em tempo real, indicadores e scripts dos planos pagos do TradingView. Nada aqui é recomendação de investimento."
+  },
+  {
+   "body": [
+    "O frame-rust é um motor de papel de parede animado gratuito e open source para Windows 10/11, escrito em Rust: ele roda vídeos, imagens, GIFs, páginas web, modelos Live2D (Cubism 3/4/5) e até aplicativos do Windows atrás dos ícones da área de trabalho, usando uma fração da RAM de soluções parecidas e preferindo a GPU integrada, para não atrapalhar os jogos. Ele pausa automaticamente quando um app em tela cheia ou maximizado está ativo, quando o notebook está na bateria ou com a tela bloqueada, e traz layouts por monitor, playlists e atalhos globais. A licença é dupla: MIT OR Apache-2.0, à sua escolha.",
+    "Vídeo, imagem, GIF, web, Live2D e apps funcionam sozinhos, sem Steam nem conta — inclusive com fontes gratuitas como Wallhaven, NASA e Wikimedia. A ressalva importante: cenas do Wallpaper Engine (.pkg/scene.json) e itens do Steam Workshop exigem o Wallpaper Engine instalado no Steam, porque os shaders e os itens assinados são carregados da sua instalação local. Ou seja, ele substitui o pago para conteúdo próprio e fontes livres, mas não dispensa o Wallpaper Engine para quem quer o catálogo do Workshop. Veja o aviso abaixo.",
+    "E sejamos honestos sobre o preço: o Wallpaper Engine é uma compra única barata na Steam — US$ 4,99, sem assinatura, e estava com 20% de desconto (US$ 3,99) na promoção de fim de ano da Steam — com acesso gratuito a mais de um milhão de papéis de parede do Workshop e um editor próprio para criar os seus. A economia do frame-rust é pequena e única, não recorrente: US$ 4,99 uma vez. O ganho aqui é outro: um motor leve, gratuito e open source, sem depender da Steam para rodar seus vídeos, páginas web e modelos Live2D."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-20",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/aliumutidiz/frame-rust/releases",
+    "features": [
+     "Vídeos, imagens, GIFs, páginas web, Live2D e apps atrás dos ícones",
+     "Leve: pouca RAM e preferência pela GPU integrada",
+     "Pausa automática em tela cheia, na bateria ou com a tela bloqueada",
+     "Layouts por monitor, playlists, atalhos globais e regras por app",
+     "Fontes gratuitas integradas (Wallhaven, NASA, Wikimedia)",
+     "Windows 10/11; gratuito e open source (MIT OR Apache-2.0)"
+    ],
+    "github": "https://github.com/aliumutidiz/frame-rust",
+    "license": "MIT OR Apache-2.0",
+    "name": "frame-rust",
+    "short": "FR"
+   },
+   "howto": [
+    "Baixe o frame-rust nas releases do GitHub: o instalador .msi ou o .zip portátil, para Windows 10/11.",
+    "Abra o frame-rust.exe e escolha um vídeo, imagem, GIF, página web ou modelo Live2D seu — ou uma fonte gratuita integrada.",
+    "Ajuste o layout por monitor, a qualidade e as regras de pausa (tela cheia, bateria, tela bloqueada).",
+    "Para cenas e itens do Steam Workshop, é preciso ter o Wallpaper Engine instalado no Steam (veja o aviso)."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#171A21",
+    "features": [
+     "Papéis de parede animados 2D/3D, vídeos e páginas web no Windows",
+     "Mais de um milhão de papéis de parede gratuitos no Steam Workshop",
+     "Editor próprio para criar e compartilhar papéis de parede",
+     "Pausa automática ao jogar; suporte a vários monitores e ultrawide",
+     "App companheiro gratuito para Android",
+     "Compra única na Steam, sem assinatura; instale em quantos PCs quiser"
+    ],
+    "name": "Wallpaper Engine",
+    "price": "US$ 4,99 compra única na Steam, sem assinatura (com -20%, US$ 3,99, na promoção de fim de ano da Steam)",
+    "savings": "US$ 4,99 uma única vez (compra única barata; economia pequena e não recorrente)",
+    "short": "WE",
+    "url": "https://store.steampowered.com/app/431960/Wallpaper_Engine/"
+   },
+   "short": "frame-rust vs Wallpaper Engine",
+   "slug": "frame-rust",
+   "stars": "~777",
+   "summary": "Motor de papel de parede animado em Rust para Windows 10/11: vídeos, páginas web, modelos Live2D e aplicativos atrás dos ícones da área de trabalho, usando pouca RAM e a GPU integrada, com pausa automática em tela cheia, na bateria ou com a tela bloqueada.",
+   "tags": [
+    "multimidia",
+    "sistemas-operacionais"
+   ],
+   "title": "frame-rust — papel de parede animado gratuito e leve para Windows, alternativa ao Wallpaper Engine",
+   "warning": "Vídeo, imagem, GIF, web, Live2D e aplicativos funcionam sozinhos, sem Steam. Mas cenas do Wallpaper Engine (.pkg/scene.json) e itens do Steam Workshop exigem o Wallpaper Engine instalado no Steam — o frame-rust não substitui o pago para quem quer o catálogo do Workshop, e cenas complexas podem renderizar diferente do original. O Wallpaper Engine custa só US$ 4,99 uma única vez: a economia aqui é pequena; o atrativo do frame-rust é ser leve, gratuito e open source."
+  },
+  {
+   "body": [
+    "O RID Uninstaller é um desinstalador gratuito e open source para Windows 10/11 (Rust + Tauri, interface em português brasileiro): ele roda o desinstalador do programa e depois procura o que ficou para trás — pastas, chaves de registro, serviços e atalhos — mostrando o motivo de cada item encontrado (local de instalação, destino do atalho, editor e nome, registro de instalação). Só o que certamente pertence ao programa vem marcado por padrão; itens achados só por nome parecido ficam para você revisar. Sem anúncios, sem conta e sem telemetria, sob a licença MIT.",
+    "O diferencial é poder voltar atrás: tudo o que é apagado vai primeiro para uma quarentena e pode ser restaurado por inteiro, arquivos e registro. Ele também rastreia instalações (rode o instalador por ele e a desinstalação limpa exatamente o que foi criado), gerencia programas de inicialização, remove à força programas cujo desinstalador quebrou, desinstala em lote e tem linha de comando para scripts. O projeto é novo (versão 0.1.x) e o instalador ainda não é assinado — veja o aviso abaixo.",
+    "O equivalente pago é o Revo Uninstaller Pro: na página oficial de compra, ele custa US$ 24,95 (e estava por US$ 12,47, com 50% de desconto, na promoção de fim de ano), com a versão Portable a US$ 29,95 (US$ 14,97 na promoção); existe também uma versão gratuita do Revo, e este comparativo é com a Pro, que adiciona desinstalação forçada, monitoramento em tempo real de instalações e backups. Com o RID, você tem limpeza de resíduos com motivo, quarentena restaurável e rastreamento de instalações de graça: a economia é de US$ 24,95 no primeiro ano pelo preço de lista do Pro (US$ 12,47 se aproveitar a promoção atual)."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-20",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Buggo404/RID-Uninstaller/releases",
+    "features": [
+     "Limpeza de resíduos com o motivo de cada item encontrado",
+     "Quarentena: restaure arquivos e registro apagados, por inteiro",
+     "Rastreamento de instalações sem instalar driver",
+     "Gerenciador de inicialização e remoção forçada de programas quebrados",
+     "Desinstalação em lote, silenciosa e por linha de comando",
+     "Windows 10/11, interface em português brasileiro; gratuito e open source (MIT), sem anúncios"
+    ],
+    "github": "https://github.com/Buggo404/RID-Uninstaller",
+    "license": "MIT",
+    "name": "RID Uninstaller",
+    "short": "RID"
+   },
+   "howto": [
+    "Baixe o RID Uninstaller nas releases do GitHub: o instalador (com atualização automática e menu de contexto) ou a versão portátil em .zip, para Windows 10/11 x64.",
+    "Abra o programa, escolha o que quer desinstalar e confirme; ele roda o desinstalador original e depois lista os resíduos com o motivo de cada um.",
+    "Revise a lista — só os itens certos vêm marcados — e apague; tudo vai para a quarentena e pode ser restaurado se algo der errado.",
+    "Para instalações futuras, use a opção de instalar e rastrear: a desinstalação depois limpa exatamente o que o instalador criou."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#D32F2F",
+    "features": [
+     "Varredura de resíduos após a desinstalação padrão, em 3 modos",
+     "Desinstalação forçada de programas já removidos ou quebrados",
+     "Monitoramento em tempo real de instalações e banco de logs",
+     "Desinstalação rápida/em lote e remoção de apps do Windows e extensões",
+     "Backups, histórico de desinstalações e 8 ferramentas de limpeza extras",
+     "Versão gratuita disponível; Pro com teste de 30 dias e garantia de 60 dias"
+    ],
+    "name": "Revo Uninstaller Pro",
+    "price": "US$ 24,95 na página oficial de compra (promoção de fim de ano: US$ 12,47, -50%); Portable US$ 29,95 (promo US$ 14,97). Existe versão gratuita do Revo — o comparativo é com a Pro",
+    "savings": "US$ 24,95 no primeiro ano (preço de lista; US$ 12,47 na promoção atual)",
+    "short": "RV",
+    "url": "https://www.revouninstaller.com/buy-now-revo-uninstaller-pro"
+   },
+   "short": "RID Uninstaller vs Revo Uninstaller Pro",
+   "slug": "rid-uninstaller",
+   "stars": "~686",
+   "summary": "Desinstala programas no Windows 10/11 e limpa os resíduos (pastas, registro, serviços e atalhos) mostrando o motivo de cada item encontrado, com quarentena para restaurar o que foi apagado, rastreamento de instalações e gerenciador de inicialização — sem anúncios e com interface em português brasileiro.",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou",
+   "warning": "O instalador ainda não é assinado digitalmente: na primeira abertura, o SmartScreen do Windows pode exibir o alerta de editor desconhecido (\"Mais informações\" > \"Executar assim mesmo\", segundo o README); quem preferir pode conferir o SHA256SUMS.txt da página de releases ou usar a versão portátil. O projeto é novo (0.1.x), então revise a lista de resíduos antes de apagar — a quarentena permite restaurar. Existe uma versão gratuita do Revo Uninstaller; este comparativo é com a edição Pro paga."
   }
  ],
  "site": {
