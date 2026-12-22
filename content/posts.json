@@ -6934,6 +6934,182 @@
    ],
    "title": "RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou",
    "warning": "O instalador ainda não é assinado digitalmente: na primeira abertura, o SmartScreen do Windows pode exibir o alerta de editor desconhecido (\"Mais informações\" > \"Executar assim mesmo\", segundo o README); quem preferir pode conferir o SHA256SUMS.txt da página de releases ou usar a versão portátil. O projeto é novo (0.1.x), então revise a lista de resíduos antes de apagar — a quarentena permite restaurar. Existe uma versão gratuita do Revo Uninstaller; este comparativo é com a edição Pro paga."
+  },
+  {
+   "body": [
+    "O VoiceStudio é um estúdio de voz com IA gratuito, open source (AGPL-3.0) e totalmente local, que se posiciona como alternativa ao ElevenLabs: clonagem de voz a partir de um trecho curto, design de voz descrito em palavras, dublagem de vídeo com transcrição e tradução, ditado, transcrição de áudio e vídeo e narração de livros inteiros (inclusive EPUB) virando audiolivro com capítulos — em até 646 idiomas, rodando no próprio computador, sem conta e sem depender da nuvem. Tem instaladores para Windows, macOS e Linux, e segundo o site oficial cerca de 8 GB de RAM bastam para começar; uma GPU só deixa tudo mais rápido.",
+    "A ressalva importante: nem tudo no VoiceStudio é grátis. O aplicativo desktop local é o gratuito deste comparativo, mas o projeto também vende o VoiceStudio Pro (licença comercial e recursos extras, como dublagem em lote e trabalhadores GPU remotos) e prepara um VoiceStudio Cloud pago. Ou seja, para uso pessoal e local você não paga nada; para trabalho comercial em equipe, confira as condições do Pro e a licença de cada modelo de voz antes. E clonagem de voz só com autorização do dono da voz — veja o aviso abaixo.",
+    "O ElevenLabs é a referência paga desse tipo de ferramenta, rodando na nuvem: há um plano Free com limites (sem licença comercial), o Starter custa US$ 6/mês (US$ 60/ano no plano anual, com licença comercial e clonagem instantânea) e o Creator, US$ 22/mês (US$ 220/ano, com clonagem profissional de voz). Para quem prefere gerar voz no próprio PC, sem créditos mensais e sem enviar áudio para a nuvem, o VoiceStudio cobre o essencial de graça: a economia é de US$ 220 em 1 ano em relação ao Creator no plano anual (US$ 60 em relação ao Starter) — sem prometer a mesma qualidade, vozes e conveniência da nuvem do ElevenLabs."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-21",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/debpalash/VoiceStudio/releases",
+    "features": [
+     "Clonagem de voz a partir de um trecho curto de referência",
+     "Design de voz: descreva a voz em palavras e gere",
+     "Dublagem de vídeo com transcrição, tradução e nova voz sincronizada",
+     "Ditado, transcrição de áudio/vídeo e audiolivros a partir de texto ou EPUB",
+     "Até 646 idiomas, tudo local, sem conta nem nuvem",
+     "Windows, macOS e Linux; gratuito e open source (AGPL-3.0)"
+    ],
+    "github": "https://github.com/debpalash/VoiceStudio",
+    "license": "AGPL-3.0",
+    "name": "VoiceStudio",
+    "short": "VS"
+   },
+   "howto": [
+    "Baixe o VoiceStudio nas releases do GitHub ou pelo site oficial voicestudio.sh, na versão do seu sistema (Windows, macOS ou Linux).",
+    "Abra o aplicativo e baixe só os modelos de voz que for usar; cerca de 8 GB de RAM bastam para começar, e uma GPU acelera a geração.",
+    "Clone uma voz a partir de um trecho curto (só com autorização do dono), crie uma voz descrevendo-a em palavras ou escolha uma voz pronta.",
+    "Gere narrações, duble um vídeo ou transforme um texto/EPUB em audiolivro — tudo no seu computador, sem conta."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Texto para fala, clonagem e design de voz na nuvem, sem instalar nada",
+     "Starter: licença comercial e clonagem instantânea de voz",
+     "Creator: clonagem profissional de voz e mais créditos mensais",
+     "Dublagem, transcrição, efeitos sonoros e música no mesmo plano",
+     "Plano Free com limites e sem licença comercial",
+     "Créditos mensais por plano; uso além do limite custa mais"
+    ],
+    "name": "ElevenLabs",
+    "price": "Free com limites (sem licença comercial); Starter US$ 6/mês (US$ 60/ano no plano anual); Creator US$ 22/mês (US$ 220/ano no plano anual)",
+    "savings": "US$ 220 em 1 ano (vs. Creator no plano anual; US$ 60 vs. Starter anual)",
+    "short": "EL",
+    "url": "https://elevenlabs.io/pricing"
+   },
+   "short": "VoiceStudio vs ElevenLabs",
+   "slug": "voicestudio",
+   "stars": "~133.166",
+   "summary": "Estúdio de voz com IA gratuito e totalmente local: clonagem e design de voz, dublagem de vídeo, ditado, transcrição e audiolivros em até 646 idiomas, rodando no próprio computador, sem conta nem nuvem — open source (AGPL-3.0).",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "VoiceStudio — estúdio de voz com IA gratuito e local, alternativa ao ElevenLabs sem sair do seu PC",
+   "warning": "O comparativo é com a versão local gratuita do VoiceStudio: o projeto também vende o VoiceStudio Pro (licença comercial e recursos extras) e prepara um Cloud pago — nem tudo é grátis. Rodar modelos de voz localmente exige hardware compatível (cerca de 8 GB de RAM para começar, segundo o site oficial; GPU acelera), e a qualidade pode diferir da nuvem do ElevenLabs. Clone vozes apenas com autorização do dono da voz; imitação e fraude estão fora de questão. Para trabalho comercial, confira as condições do Pro e a licença de cada modelo antes de usar."
+  },
+  {
+   "body": [
+    "O PecoFence é um organizador de área de trabalho gratuito e open source (Apache-2.0) para Windows 11 e 10, escrito em Rust: ele agrupa arquivos, pastas e atalhos em painéis de vidro (as fences), com pastas ao vivo que mostram o conteúdo real de uma pasta na área de trabalho, abas para trocar de projeto num clique, regras que organizam arquivos novos automaticamente, fences inteligentes (o resultado ao vivo de uma busca salva) e o Peek, que traz as fences para a frente com um atalho e busca enquanto você digita. É leve — poucos MB de RAM em repouso —, tem interface em 11 idiomas (incluindo português brasileiro) e versão portátil.",
+    "O diferencial curioso é a CLI embutida (pecofence-cli): um agente de IA pode ler sua configuração e aplicar mudanças de layout, aparência e regras de organização por comando. Mas isso é opcional — o uso básico, arrastar ícones para os painéis e criar regras, não exige IA nenhuma. Dá para instalar pela Microsoft Store, por instalador, ZIP portátil ou winget; as versões portátil e instalador não são assinadas, então o SmartScreen pode avisar na primeira abertura (veja o aviso abaixo).",
+    "O equivalente pago é o Stardock Fences, hoje na versão 7: grupos de ícones com regras de automação, Folder Portals, Peek (Win+Espaço), abas, modo de privacidade e ocultar rápido, com preços a partir de US$ 10 na assinatura de 1 ano para um PC, segundo a Stardock. É um valor baixo, então sejamos honestos: a economia do PecoFence é de US$ 10 em 1 ano no plano de entrada. O ganho maior é outro: um organizador completo, gratuito, open source e portátil, sem assinatura para continuar funcionando."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-21",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/DayuanJiang/PecoFence/releases",
+    "features": [
+     "Painéis de vidro (fences) para agrupar arquivos, pastas e atalhos",
+     "Pastas ao vivo, abas por projeto e fences inteligentes por busca salva",
+     "Regras automáticas que organizam arquivos novos sozinhas",
+     "Peek: atalho traz as fences à frente e busca enquanto digita",
+     "CLI embutida opcional para configurar por agente de IA ou script",
+     "Windows 11/10, 11 idiomas (inclui pt-BR), portátil; gratuito e open source (Apache-2.0)"
+    ],
+    "github": "https://github.com/DayuanJiang/PecoFence",
+    "license": "Apache-2.0",
+    "name": "PecoFence",
+    "short": "PF"
+   },
+   "howto": [
+    "Baixe o PecoFence nas releases do GitHub (ZIP portátil ou instalador), pela Microsoft Store ou com winget install DayuanJiang.PecoFence.",
+    "Na primeira abertura ele cria quatro fences no seu idioma; arraste ícones e arquivos para os painéis ou crie fences novas.",
+    "Crie regras por tipo de arquivo para os itens novos caírem na fence certa automaticamente, e pastas ao vivo para o que você abre toda hora.",
+    "Use o atalho do Peek (Ctrl+Alt+Espaço) para trazer as fences à frente de qualquer janela e buscar digitando."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#1B4F9C",
+    "features": [
+     "Grupos de ícones (Fence groups) com regras de automação por tipo de arquivo",
+     "Folder Portals: conteúdo e busca de uma pasta direto na área de trabalho",
+     "Peek (Win+Espaço) traz os grupos acima das janelas abertas",
+     "Modo de privacidade, ocultar rápido e personalização de cor/transparência/abas",
+     "Windows 10/11/ARM, com interface em português",
+     "Assinatura de 1 ano (Single, Multi-Device ou pacote Object Desktop)"
+    ],
+    "name": "Stardock Fences",
+    "price": "Fences 7 a partir de US$ 10 (assinatura de 1 ano, plano Single para 1 PC; página oficial da Stardock)",
+    "savings": "US$ 10 em 1 ano (plano Single; economia pequena, o atrativo é não assinar)",
+    "short": "FE",
+    "url": "https://www.stardock.com/products/fences/#purchase"
+   },
+   "short": "PecoFence vs Stardock Fences",
+   "slug": "pecofence",
+   "stars": "~1.789",
+   "summary": "Organizador de área de trabalho gratuito para Windows 11 e 10: painéis de vidro para ícones e arquivos, pastas ao vivo, abas por projeto, regras automáticas e Peek com busca — leve, portátil, em português brasileiro e open source (Apache-2.0).",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences",
+   "warning": "O ZIP portátil e o instalador do PecoFence não são assinados: na primeira abertura, o SmartScreen do Windows pode exibir o alerta de editor desconhecido (\"Mais informações\" > \"Executar assim mesmo\"); a edição da Microsoft Store e a instalação via winget evitam o aviso. A configuração por agente de IA via CLI embutida é opcional — o uso básico não exige IA. O Fences 7 custa a partir de US$ 10/ano: a economia é pequena; o atrativo do PecoFence é ser gratuito, open source e portátil, sem assinatura."
+  },
+  {
+   "body": [
+    "O RustyFiles é um gerenciador de arquivos gratuito e open source (MIT) para Windows e macOS, escrito em Rust: abas, painéis duplos, arquivos compactados (ZIP, 7z, RAR, tar e ISO) abertos como se fossem pastas e prévia estilo Quick Look com a barra de espaço. A promessa do projeto é nunca travar: listagem, ícones, miniaturas e cópias rodam fora da thread da janela, então nem uma pasta com 100 mil arquivos nem um compartilhamento de rede lento congelam a interface. Tem ainda renomear em lote, desfazer, mapa de uso do disco, busca por nome indexada e conversão de imagens, áudio e vídeo pelo menu de contexto.",
+    "Os números de velocidade divulgados (abrir pasta de 100 mil arquivos em cerca de 0,1 segundo, copiar milhares de arquivos pequenos muito mais rápido que o Explorador) são medições do próprio projeto, na máquina do autor — trate como referência, não como garantia no seu PC. O aplicativo é jovem e evolui rápido, a versão para macOS ainda é beta e o instalador do Windows ainda não é assinado, o que pode disparar alertas de antivírus; baixe somente das releases oficiais do GitHub. Veja o aviso abaixo.",
+    "O equivalente pago é o Directory Opus, clássico gerenciador de arquivos para Windows com painéis duplos, abas, visualizador integrado, renomear em lote, sincronização e personalização profunda: na página oficial, a licença Single (1 computador, mais uma licença pessoal para notebook) custa AUD 89, perpétua, com 1 ano de atualizações incluído (depois, AUD 25/ano opcionais para continuar atualizando); Dual sai por AUD 129 e Five, por AUD 249, com teste gratuito de 30 dias (60 com registro). Para quem quer abas, painéis duplos e velocidade sem pagar licença, o RustyFiles entrega o essencial de graça: a economia é de AUD 89 no primeiro ano em relação à licença Single — sem prometer a profundidade de personalização e os anos de maturidade do Directory Opus."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-21",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/gelenmedya/rustyfiles/releases",
+    "features": [
+     "Abas e painéis duplos, com sessão restaurada ao abrir",
+     "Compactados (ZIP, 7z, RAR, tar, ISO) abertos como pastas",
+     "Prévia rápida com a barra de espaço, estilo Quick Look",
+     "Busca por nome indexada, renomear em lote e desfazer",
+     "Mapa de uso do disco e conversão de mídia pelo menu de contexto",
+     "Windows (x64/ARM64) e macOS em beta; gratuito e open source (MIT), sem conta nem anúncios"
+    ],
+    "github": "https://github.com/gelenmedya/rustyfiles",
+    "license": "MIT",
+    "name": "RustyFiles",
+    "short": "RF"
+   },
+   "howto": [
+    "Baixe o RustyFiles somente nas releases oficiais do GitHub: instalador ou ZIP portátil para Windows (x64 ou ARM64); no macOS, o .dmg da versão beta.",
+    "Abra o aplicativo e navegue com abas e painéis duplos; arraste arquivos entre os painéis para copiar ou mover.",
+    "Aperte a barra de espaço sobre um arquivo para a prévia rápida, e abra ZIP, 7z ou RAR como se fossem pastas.",
+    "Use a busca por nome, o renomear em lote e o mapa de uso do disco para achar o que está ocupando espaço."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#2F5597",
+    "features": [
+     "Painéis duplos ou simples, árvores de pastas e várias abas",
+     "Visualizador integrado, editor de metadados e painel de utilidades",
+     "Cópias em fila, renomear em lote, suporte a ZIP/7z/RAR e FTP",
+     "Sincronização de pastas, busca de duplicados e filtros por cor/rótulo",
+     "Personalização profunda: temas, barras, atalhos e scripts próprios",
+     "Licença perpétua para Windows; teste gratuito de 30 dias (60 com registro)"
+    ],
+    "name": "Directory Opus",
+    "price": "Single AUD 89 (1 PC + licença pessoal de notebook, perpétua, 1 ano de atualizações; depois AUD 25/ano opcionais); Dual AUD 129; Five AUD 249 (página oficial GPSoftware, preços em dólares australianos)",
+    "savings": "AUD 89 no primeiro ano (vs. licença Single)",
+    "short": "DO",
+    "url": "https://www.gpsoft.com.au/"
+   },
+   "short": "RustyFiles vs Directory Opus",
+   "slug": "rustyfiles",
+   "stars": "~17.892",
+   "summary": "Gerenciador de arquivos gratuito e rápido para Windows e macOS, em Rust: abas, painéis duplos, compactados abertos como pastas e prévia com a barra de espaço, prometendo nunca travar nem em pastas com 100 mil arquivos — open source (MIT).",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus",
+   "warning": "A versão para macOS é beta (macOS 26, Apple silicon e Intel) e o projeto é jovem, com atualizações frequentes — espere alguns bugs. Os números de velocidade são medições do próprio projeto, na máquina do autor. O instalador do Windows ainda não é assinado e pode disparar alerta de antivírus/SmartScreen; baixe somente das releases oficiais do GitHub e confira o hash publicado se tiver dúvida. O Directory Opus é só para Windows e tem personalização e maturidade que o RustyFiles ainda não promete."
   }
  ],
  "site": {

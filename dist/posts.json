@@ -1,5 +1,32 @@
 [
   {
+    "slug": "voicestudio",
+    "title": "VoiceStudio — estúdio de voz com IA gratuito e local, alternativa ao ElevenLabs sem sair do seu PC",
+    "short": "VoiceStudio vs ElevenLabs",
+    "category": "Multimídia",
+    "free": "VoiceStudio",
+    "paid": "ElevenLabs",
+    "url": "/comparativo/voicestudio/"
+  },
+  {
+    "slug": "rustyfiles",
+    "title": "RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus",
+    "short": "RustyFiles vs Directory Opus",
+    "category": "Utilitários",
+    "free": "RustyFiles",
+    "paid": "Directory Opus",
+    "url": "/comparativo/rustyfiles/"
+  },
+  {
+    "slug": "pecofence",
+    "title": "PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences",
+    "short": "PecoFence vs Stardock Fences",
+    "category": "Utilitários",
+    "free": "PecoFence",
+    "paid": "Stardock Fences",
+    "url": "/comparativo/pecofence/"
+  },
+  {
     "slug": "rid-uninstaller",
     "title": "RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou",
     "short": "RID Uninstaller vs Revo Uninstaller Pro",
