@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences — GitApp</title>
+<meta name="description" content="Organizador de área de trabalho gratuito para Windows 11 e 10: painéis de vidro para ícones e arquivos, pastas ao vivo, abas por projeto, regras automáticas e Peek com busca — leve, portátil, em português brasileiro e open source (Apache-2.0).">
+<meta property="og:title" content="PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences — GitApp">
+<meta property="og:description" content="Organizador de área de trabalho gratuito para Windows 11 e 10: painéis de vidro para ícones e arquivos, pastas ao vivo, abas por projeto, regras automáticas e Peek com busca — leve, portátil, em português brasileiro e open source (Apache-2.0).">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/pecofence-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/pecofence-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Utilitários</span>
+<h1>PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences</h1>
+<p class="lede">Organizador de área de trabalho gratuito para Windows 11 e 10: painéis de vidro para ícones e arquivos, pastas ao vivo, abas por projeto, regras automáticas e Peek com busca — leve, portátil, em português brasileiro e open source (Apache-2.0).</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-21 · Linguagem: Rust · <a href="https://github.com/DayuanJiang/PecoFence" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/pecofence-paid.svg" alt="Stardock Fences" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Stardock Fences</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Grupos de ícones (Fence groups) com regras de automação por tipo de arquivo</li><li>Folder Portals: conteúdo e busca de uma pasta direto na área de trabalho</li><li>Peek (Win+Espaço) traz os grupos acima das janelas abertas</li><li>Modo de privacidade, ocultar rápido e personalização de cor/transparência/abas</li><li>Windows 10/11/ARM, com interface em português</li><li>Assinatura de 1 ano (Single, Multi-Device ou pacote Object Desktop)</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Fences 7 a partir de US$ 10 (assinatura de 1 ano, plano Single para 1 PC; página oficial da Stardock)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.stardock.com/products/fences/#purchase" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/pecofence-free.svg" alt="PecoFence" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>PecoFence</h2>
+    <div class="role">Licença: Apache-2.0</div>
+    <ul><li>Painéis de vidro (fences) para agrupar arquivos, pastas e atalhos</li><li>Pastas ao vivo, abas por projeto e fences inteligentes por busca salva</li><li>Regras automáticas que organizam arquivos novos sozinhas</li><li>Peek: atalho traz as fences à frente e busca enquanto digita</li><li>CLI embutida opcional para configurar por agente de IA ou script</li><li>Windows 11/10, 11 idiomas (inclui pt-BR), portátil; gratuito e open source (Apache-2.0)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/DayuanJiang/PecoFence/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/DayuanJiang/PecoFence" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Fences 7 a partir de US$ 10 (assinatura de 1 ano, plano Single para 1 PC; página oficial da Stardock)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 10 em 1 ano (plano Single; economia pequena, o atrativo é não assinar)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">Apache-2.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~1.789</div></div>
+</div>
+<div class="prose">
+<p>O PecoFence é um organizador de área de trabalho gratuito e open source (Apache-2.0) para Windows 11 e 10, escrito em Rust: ele agrupa arquivos, pastas e atalhos em painéis de vidro (as fences), com pastas ao vivo que mostram o conteúdo real de uma pasta na área de trabalho, abas para trocar de projeto num clique, regras que organizam arquivos novos automaticamente, fences inteligentes (o resultado ao vivo de uma busca salva) e o Peek, que traz as fences para a frente com um atalho e busca enquanto você digita. É leve — poucos MB de RAM em repouso —, tem interface em 11 idiomas (incluindo português brasileiro) e versão portátil.</p><p>O diferencial curioso é a CLI embutida (pecofence-cli): um agente de IA pode ler sua configuração e aplicar mudanças de layout, aparência e regras de organização por comando. Mas isso é opcional — o uso básico, arrastar ícones para os painéis e criar regras, não exige IA nenhuma. Dá para instalar pela Microsoft Store, por instalador, ZIP portátil ou winget; as versões portátil e instalador não são assinadas, então o SmartScreen pode avisar na primeira abertura (veja o aviso abaixo).</p><p>O equivalente pago é o Stardock Fences, hoje na versão 7: grupos de ícones com regras de automação, Folder Portals, Peek (Win+Espaço), abas, modo de privacidade e ocultar rápido, com preços a partir de US$ 10 na assinatura de 1 ano para um PC, segundo a Stardock. É um valor baixo, então sejamos honestos: a economia do PecoFence é de US$ 10 em 1 ano no plano de entrada. O ganho maior é outro: um organizador completo, gratuito, open source e portátil, sem assinatura para continuar funcionando.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>PecoFence <span class="free-col">(grátis)</span></th><th>Stardock Fences (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Fences 7 a partir de US$ 10 (assinatura de 1 ano, plano Single para 1 PC; página oficial da Stardock)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Fences 7 a partir de US$ 10 (assinatura de 1 ano, plano Single para 1 PC; página oficial da Stardock)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 10 em 1 ano (plano Single; economia pequena, o atrativo é não assinar)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (Apache-2.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O ZIP portátil e o instalador do PecoFence não são assinados: na primeira abertura, o SmartScreen do Windows pode exibir o alerta de editor desconhecido (&quot;Mais informações&quot; &gt; &quot;Executar assim mesmo&quot;); a edição da Microsoft Store e a instalação via winget evitam o aviso. A configuração por agente de IA via CLI embutida é opcional — o uso básico não exige IA. O Fences 7 custa a partir de US$ 10/ano: a economia é pequena; o atrativo do PecoFence é ser gratuito, open source e portátil, sem assinatura.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o PecoFence nas releases do GitHub (ZIP portátil ou instalador), pela Microsoft Store ou com winget install DayuanJiang.PecoFence.</li><li>Na primeira abertura ele cria quatro fences no seu idioma; arraste ícones e arquivos para os painéis ou crie fences novas.</li><li>Crie regras por tipo de arquivo para os itens novos caírem na fence certa automaticamente, e pastas ao vivo para o que você abre toda hora.</li><li>Use o atalho do Peek (Ctrl+Alt+Espaço) para trazer as fences à frente de qualquer janela e buscar digitando.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/DayuanJiang/PecoFence/releases" target="_blank" rel="noopener">⬇ Baixar PecoFence grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/DayuanJiang/PecoFence" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.stardock.com/products/fences/#purchase" target="_blank" rel="noopener">Ver Stardock Fences ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F&text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F&text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus RustyFiles vs Directory Opus RustyFiles Directory Opus Utilitários">
+
+<a class="banner" href="/comparativo/rustyfiles/" aria-label="RustyFiles vs Directory Opus">
+  <span class="banner-side banner-paid has-img" style="background:#2F5597">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-paid.svg" alt="Directory Opus" loading="lazy" decoding="async"><span class="banner-mono">DO</span>
+    <span class="banner-name">Directory Opus</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-free.svg" alt="RustyFiles" loading="lazy" decoding="async"><span class="banner-mono">RF</span>
+    <span class="banner-name">RustyFiles</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rustyfiles/">RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 21 de dez. de 2026</div>
+  <p>Gerenciador de arquivos gratuito e rápido para Windows e macOS, em Rust: abas, painéis duplos, compactados abertos como pastas e prévia com a barra de espaço, prometendo nunca travar nem em pastas com 100 mil arquivos — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/rustyfiles/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou RID Uninstaller vs Revo Uninstaller Pro RID Uninstaller Revo Uninstaller Pro Utilitários">
+
+<a class="banner" href="/comparativo/rid-uninstaller/" aria-label="RID Uninstaller vs Revo Uninstaller Pro">
+  <span class="banner-side banner-paid has-img" style="background:#D32F2F">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rid-uninstaller-paid.svg" alt="Revo Uninstaller Pro" loading="lazy" decoding="async"><span class="banner-mono">RV</span>
+    <span class="banner-name">Revo Uninstaller Pro</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rid-uninstaller-free.svg" alt="RID Uninstaller" loading="lazy" decoding="async"><span class="banner-mono">RID</span>
+    <span class="banner-name">RID Uninstaller</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rid-uninstaller/">RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 20 de dez. de 2026</div>
+  <p>Desinstala programas no Windows 10/11 e limpa os resíduos (pastas, registro, serviços e atalhos) mostrando o motivo de cada item encontrado, com quarentena para restaurar o que foi apagado, rastreamento de instalações e gerenciador de inicialização — sem anúncios e com interface em português brasileiro.</p>
+  <a class="btn btn-leia" href="/comparativo/rid-uninstaller/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F&text=RID%20Uninstaller%20%E2%80%94%20desinstalador%20gratuito%20para%20Windows%20que%20limpa%20os%20res%C3%ADduos%20e%20permite%20restaurar%20o%20que%20apagou" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F&text=RID%20Uninstaller%20%E2%80%94%20desinstalador%20gratuito%20para%20Windows%20que%20limpa%20os%20res%C3%ADduos%20e%20permite%20restaurar%20o%20que%20apagou" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RID%20Uninstaller%20%E2%80%94%20desinstalador%20gratuito%20para%20Windows%20que%20limpa%20os%20res%C3%ADduos%20e%20permite%20restaurar%20o%20que%20apagou%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Prism — gerenciador de downloads gratuito e open source com até 32 conexões, para Windows, Mac e Linux Prism vs Internet Download Manager (IDM) Prism Internet Download Manager (IDM) Utilitários">
+
+<a class="banner" href="/comparativo/prism-download-manager/" aria-label="Prism vs Internet Download Manager (IDM)">
+  <span class="banner-side banner-paid has-img" style="background:#1B6AC9">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/prism-download-manager-paid.svg" alt="Internet Download Manager (IDM)" loading="lazy" decoding="async"><span class="banner-mono">ID</span>
+    <span class="banner-name">Internet Download Manager (IDM)</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/prism-download-manager-free.svg" alt="Prism" loading="lazy" decoding="async"><span class="banner-mono">PR</span>
+    <span class="banner-name">Prism</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/prism-download-manager/">Prism — gerenciador de downloads gratuito e open source com até 32 conexões, para Windows, Mac e Linux</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 18 de dez. de 2026</div>
+  <p>Baixe arquivos dividindo cada download em até 32 conexões paralelas, com integração ao navegador, vídeo e MP3, torrents e retomada segura após falhas — gratuito, sem anúncios, sem conta e sem telemetria.</p>
+  <a class="btn btn-leia" href="/comparativo/prism-download-manager/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fprism-download-manager%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fprism-download-manager%2F&text=Prism%20%E2%80%94%20gerenciador%20de%20downloads%20gratuito%20e%20open%20source%20com%20at%C3%A9%2032%20conex%C3%B5es%2C%20para%20Windows%2C%20Mac%20e%20Linux" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fprism-download-manager%2F&text=Prism%20%E2%80%94%20gerenciador%20de%20downloads%20gratuito%20e%20open%20source%20com%20at%C3%A9%2032%20conex%C3%B5es%2C%20para%20Windows%2C%20Mac%20e%20Linux" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Prism%20%E2%80%94%20gerenciador%20de%20downloads%20gratuito%20e%20open%20source%20com%20at%C3%A9%2032%20conex%C3%B5es%2C%20para%20Windows%2C%20Mac%20e%20Linux%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fprism-download-manager%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
