@@ -7110,6 +7110,181 @@
    ],
    "title": "RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus",
    "warning": "A versão para macOS é beta (macOS 26, Apple silicon e Intel) e o projeto é jovem, com atualizações frequentes — espere alguns bugs. Os números de velocidade são medições do próprio projeto, na máquina do autor. O instalador do Windows ainda não é assinado e pode disparar alerta de antivírus/SmartScreen; baixe somente das releases oficiais do GitHub e confira o hash publicado se tiver dúvida. O Directory Opus é só para Windows e tem personalização e maturidade que o RustyFiles ainda não promete."
+  },
+  {
+   "body": [
+    "O OpenIDEA é uma IDE gratuita e open source (Apache-2.0) que reconstrói a experiência do IntelliJ IDEA com núcleo nativo em Rust: mesmo keymap padrão, tool windows e busca em tudo (Search Everywhere), com editor e análise de código para mais de 60 linguagens, refatorações, debugger, testes, Git, terminal e clientes de banco de dados e HTTP — para macOS, Windows e Linux. Tem ainda desenvolvimento remoto por SSH ou dev container, agentes de IA em tool window com servidor MCP embutido e plugins em WebAssembly em sandbox. A proposta é familiaridade sem peso: abrir o projeto em cerca de 1 segundo e usar uma fração da memória.",
+    "Os números de velocidade e memória divulgados (projeto Python de ~770 arquivos aberto em 0,9s contra 3,1s do IDEA, 169 MB contra 2.011 MB) são medições do próprio projeto, numa máquina forte (Windows 11, 32 núcleos, 62 GB de RAM), e o próprio site admite que o IDEA analisa Python mais profundamente — ou seja, o \"pronto\" não é exatamente o mesmo trabalho dos dois lados. É um projeto jovem, de outubro de 2026, então espere arestas e recursos ainda chegando; não prometa a si mesmo equivalência total com décadas de IntelliJ. Veja o aviso abaixo.",
+    "O equivalente pago é a assinatura Ultimate do IntelliJ IDEA, que desbloqueia os recursos avançados (frameworks como Spring e Jakarta EE em profundidade, ferramentas de banco de dados e cliente HTTP integrados): na página oficial da JetBrains, custa US$ 199 no primeiro ano para indivíduos (US$ 159 no segundo e US$ 119 do terceiro em diante) e US$ 719 por usuário/ano para organizações, com licença perpétua de fallback nas assinaturas anuais — e vale lembrar que o núcleo do próprio IDEA é gratuito, com 30 dias de Ultimate incluídos. Para quem quer a experiência estilo IntelliJ completa, leve e sem assinatura, o OpenIDEA economiza US$ 199 no primeiro ano em relação ao Ultimate individual — sem prometer a mesma profundidade de análise do original."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-22",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/l0ng-ai/openidea/releases",
+    "features": [
+     "Keymap, tool windows e Search Everywhere no estilo IntelliJ IDEA",
+     "Editor e análise de código para mais de 60 linguagens, com language servers em 1 clique",
+     "Refatorações, inspeções com correções rápidas, debugger, testes e profiler",
+     "Git, terminal, cliente de banco de dados e cliente HTTP embutidos",
+     "Desenvolvimento remoto por SSH/dev container e agentes de IA com MCP embutido",
+     "macOS, Windows e Linux; gratuito e open source (Apache-2.0)"
+    ],
+    "github": "https://github.com/l0ng-ai/openidea",
+    "license": "Apache-2.0",
+    "name": "OpenIDEA",
+    "short": "OI"
+   },
+   "howto": [
+    "Baixe o OpenIDEA nas releases oficiais do GitHub (ou pelo Homebrew no macOS, conforme o README) para macOS, Windows ou Linux.",
+    "Abra seu projeto: o keymap padrão é o do IntelliJ IDEA (há também keymaps de VS Code e Eclipse) e dá para importar configurações.",
+    "Use o Search Everywhere (Shift duas vezes) e as tool windows de Git, terminal, banco de dados e HTTP como você já conhece.",
+    "Instale os language servers das suas linguagens em 1 clique e, se quiser, plugins do marketplace em sandbox WebAssembly."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#000000",
+    "features": [
+     "IDE completa para Java e Kotlin, com Spring, Jakarta EE, Micronaut e Quarkus",
+     "Análise profunda de código, refatorações e inspeções em todo o projeto",
+     "Debugger, testes, profiler, ferramentas de banco de dados e cliente HTTP integrados",
+     "Agentes de IA integrados e desenvolvimento remoto",
+     "Núcleo gratuito com 30 dias de Ultimate incluídos",
+     "Assinatura anual com licença perpétua de fallback"
+    ],
+    "name": "IntelliJ IDEA Ultimate",
+    "price": "Indivíduos US$ 199 no 1º ano (US$ 159 no 2º, US$ 119 do 3º em diante); organizações US$ 719/usuário/ano (página oficial JetBrains; núcleo do IDEA é gratuito, com 30 dias de Ultimate incluídos)",
+    "savings": "US$ 199 no primeiro ano (vs. Ultimate individual)",
+    "short": "IJ",
+    "url": "https://www.jetbrains.com/idea/buy/"
+   },
+   "short": "OpenIDEA vs IntelliJ IDEA Ultimate",
+   "slug": "openidea",
+   "stars": "~16.403",
+   "summary": "IDE gratuita e nativa com núcleo em Rust no estilo do IntelliJ IDEA: mesmo keymap, tool windows e Search Everywhere, editor, debugger, Git, terminal e clientes de banco de dados e HTTP para mais de 60 linguagens — open source (Apache-2.0).",
+   "tags": [
+    "desenvolvimento",
+    "sistemas-operacionais"
+   ],
+   "title": "OpenIDEA — IDE gratuita em Rust no estilo do IntelliJ IDEA, alternativa ao IntelliJ IDEA Ultimate",
+   "warning": "Projeto jovem (criado em outubro de 2026) e em evolução rápida — espere arestas e recursos ainda chegando. Os benchmarks de velocidade e memória são medições do próprio projeto, numa máquina forte, e o próprio site admite que o IntelliJ IDEA analisa Python mais profundamente: não é equivalência total de recursos. O OpenIDEA não é afiliado à JetBrains, e o núcleo do próprio IntelliJ IDEA é gratuito (com 30 dias de Ultimate incluídos) — o comparativo é com a assinatura Ultimate paga."
+  },
+  {
+   "body": [
+    "O agentes.chat é uma alternativa gratuita, open source (AGPL-3.0) e self-hosted ao Slack em que a equipe e agentes de IA trabalham juntos nos mesmos canais e DMs: cada agente tem papel, dono, orçamento e nível de acesso por ferramenta (só ler, ler e escrever ou pedir aprovação), com ferramentas MCP, computador e navegador próprios rodando 24/7, rotinas, memória compartilhada (wiki), Drive e quadro de tarefas — com apps web, desktop e celular. A ideia é o agente ser um colega de canal: você chama com @, ele investiga, executa e pede aprovação antes de qualquer ação sensível.",
+    "O gratuito aqui é o self-hosting: você instala no seu servidor Linux (Docker Compose + Postgres, conforme o README) e cuida de atualizações e backups; a versão Cloud do próprio projeto é paga. E os agentes de IA não são de graça por mágica: eles usam a sua chave ou assinatura de modelo (Claude, OpenAI, Gemini, Grok, OpenRouter e outros), com o custo cobrado pelo provedor. Em troca, os dados e a memória da equipe ficam na sua infraestrutura. Veja o aviso abaixo.",
+    "O equivalente pago é o Slack: na página oficial, o plano Pro custa US$ 7,25 por usuário/mês no pagamento anual (US$ 8,75 no mensal), com histórico ilimitado e integrações ilimitadas, e o Business+ sai por US$ 15 por usuário/mês no anual (US$ 18 no mensal), com IA avançada, SSO SAML e SCIM — existe ainda um plano Free com histórico de 90 dias. Para uma equipe de 10 pessoas, só o Pro já são US$ 870 por ano; com o agentes.chat self-hosted, a economia é de US$ 87 por usuário/ano em relação ao Pro, descontados o seu servidor e o custo dos modelos de IA que você já paga."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-22",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/agentes-chat/agentes-chat",
+    "features": [
+     "Canais e DMs com pessoas e agentes de IA trabalhando juntos",
+     "Agentes com papel, dono, orçamento e aprovação antes de ações sensíveis",
+     "Ferramentas MCP e mais de 50 apps conectados, com acesso por agente",
+     "Computador e navegador próprios para cada agente, rotinas e memória (wiki)",
+     "Drive, quadro de tarefas e organograma da equipe no mesmo workspace",
+     "Self-hosted gratuito (Docker Compose + Postgres) ou Cloud paga; open source (AGPL-3.0)"
+    ],
+    "github": "https://github.com/agentes-chat/agentes-chat",
+    "license": "AGPL-3.0",
+    "name": "agentes.chat",
+    "short": "AC"
+   },
+   "howto": [
+    "Suba o agentes.chat no seu servidor Linux seguindo o README (Docker Compose + Postgres) — é a versão gratuita e self-hosted.",
+    "Crie o workspace, convide a equipe e organize os canais como faria no Slack.",
+    "Conecte sua chave ou assinatura de modelo de IA (Claude, OpenAI, Gemini, Grok ou OpenRouter) e crie os agentes com papel, dono e orçamento.",
+    "Defina por ferramenta o que cada agente pode fazer: só ler, ler e escrever ou pedir aprovação — e chame os agentes com @ nos canais."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#4A154B",
+    "features": [
+     "Canais, DMs, huddles de áudio/vídeo e Slack Connect com outras empresas",
+     "Histórico de mensagens e arquivos ilimitado e pesquisável (planos pagos)",
+     "Mais de 2.600 integrações e Workflow Builder sem código",
+     "IA com resumos de conversas e reuniões, busca e recaps diários",
+     "Business+ adiciona SSO SAML, SCIM e exportação completa de dados",
+     "Plano Free com histórico de 90 dias; cobrança por usuário ativo"
+    ],
+    "name": "Slack",
+    "price": "Pro US$ 7,25/usuário/mês no anual (US$ 8,75 no mensal); Business+ US$ 15/usuário/mês no anual (US$ 18 no mensal); Enterprise+ sob consulta (página oficial do Slack; existe plano Free com histórico de 90 dias)",
+    "savings": "US$ 87 por usuário/ano (vs. Slack Pro anual)",
+    "short": "SL",
+    "url": "https://slack.com/pricing"
+   },
+   "short": "agentes.chat vs Slack",
+   "slug": "agentes-chat",
+   "stars": "~2.441",
+   "summary": "Chat de equipe gratuito e self-hosted no estilo do Slack, com agentes de IA trabalhando nos mesmos canais e DMs: papel, dono, orçamento, ferramentas MCP, computador próprio, rotinas, memória e aprovações — open source (AGPL-3.0).",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "agentes.chat — chat de equipe gratuito e self-hosted com agentes de IA, alternativa ao Slack",
+   "warning": "O gratuito é o self-hosting: exige servidor Linux próprio (Docker Compose + Postgres) e você cuida de atualizações e backups; a versão Cloud do projeto é paga. Os agentes de IA usam a sua chave ou assinatura de modelo (Claude, OpenAI, Gemini, Grok, OpenRouter), com custo do provedor — a economia é sobre a assinatura do Slack, não sobre a IA. Projeto jovem (novembro de 2026): teste com a equipe antes de migrar tudo."
+  },
+  {
+   "body": [
+    "O OpenPost é um agendador de redes sociais gratuito e open source (AGPL-3.0), hospedado ou self-hosted, que junta num só lugar o trabalho que normalmente se faz no Buffer (e em editores de imagem e vídeo e encurtadores de link): criar, adaptar para cada rede, agendar e acompanhar posts e threads em várias redes (o site fala em 18), com calendário e filas, biblioteca de mídia, editores de imagem e vídeo no navegador sem marca d'água, caixa de entrada de comentários e mensagens, analytics e links rastreados. Tem ainda CLI, API e nó de n8n, e dá para mandar o Claude ou o ChatGPT preparar e agendar posts com a sua aprovação.",
+    "O mesmo código roda de graça no seu servidor (self-hosted, inclusive em NAS) ou na versão hospedada do projeto, que é paga depois de 14 dias grátis com cartão. No self-hosting, conectar as contas pode exigir as credenciais/apps de desenvolvedor de cada plataforma — confira o README e a documentação antes de prometer facilidade para a equipe. Em troca, não há cobrança por rede nem créditos de IA para comprar. Veja o aviso abaixo.",
+    "O equivalente pago é o Buffer, que cobra por canal conectado: na página oficial, o Essentials custa US$ 5 por canal/mês no pagamento anual (US$ 60/ano por canal; US$ 6 no mensal), com posts agendados ilimitados e analytics avançado para 1 usuário, e o Team sai por US$ 10 por canal/mês no anual (US$ 120/ano; US$ 12 no mensal), com usuários ilimitados e fluxos de aprovação — existe um plano Free até 3 canais, com 10 posts agendados por canal. Quem agenda em 5 canais pagaria US$ 300/ano no Essentials; com o OpenPost self-hosted, a economia é de US$ 60 por canal/ano em relação ao Essentials anual."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-22",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/getopenpost/openpost/releases",
+    "features": [
+     "Criar, adaptar, agendar e acompanhar posts e threads em várias redes",
+     "Calendário, filas de publicação e biblioteca de mídia",
+     "Editores de imagem e vídeo no navegador, sem marca d'água",
+     "Caixa de entrada de comentários/mensagens, analytics e links rastreados",
+     "CLI, API e nó de n8n; assistentes de IA podem preparar posts com aprovação",
+     "Self-hosted gratuito ou versão hospedada paga; open source (AGPL-3.0)"
+    ],
+    "github": "https://github.com/getopenpost/openpost",
+    "license": "AGPL-3.0",
+    "name": "OpenPost",
+    "short": "OP"
+   },
+   "howto": [
+    "Instale o OpenPost no seu servidor a partir das releases oficiais do GitHub (ou teste a versão hospedada, paga após 14 dias grátis).",
+    "Conecte as contas das redes sociais que você usa — no self-hosting, prepare as credenciais/apps de cada plataforma, se pedidos.",
+    "Escreva uma vez, adapte o texto para cada rede e agende no calendário ou nas filas da semana.",
+    "Acompanhe comentários e mensagens na caixa de entrada e os resultados no analytics, com links rastreados."
+   ],
+   "language": "Go",
+   "paid": {
+    "color": "#2C4BFF",
+    "features": [
+     "Agendamento e filas para as principais redes sociais, com calendário visual",
+     "Posts agendados ilimitados por canal nos planos pagos",
+     "Analytics avançado com histórico de 2 anos e caixa de entrada da comunidade",
+     "Assistente de IA, gerenciador de hashtags e primeiro comentário agendado",
+     "Team adiciona usuários ilimitados, níveis de acesso e aprovação de conteúdo",
+     "Plano Free até 3 canais (10 posts agendados por canal); cobrança por canal"
+    ],
+    "name": "Buffer",
+    "price": "Essentials US$ 5/canal/mês no anual (US$ 60/ano por canal; US$ 6 no mensal); Team US$ 10/canal/mês no anual (US$ 120/ano por canal; US$ 12 no mensal) (página oficial do Buffer; existe plano Free até 3 canais)",
+    "savings": "US$ 60 por canal/ano (vs. Buffer Essentials anual)",
+    "short": "BU",
+    "url": "https://buffer.com/pricing"
+   },
+   "short": "OpenPost vs Buffer",
+   "slug": "openpost",
+   "stars": "~1.244",
+   "summary": "Agendador de redes sociais gratuito e open source, hospedado ou self-hosted: criar, adaptar, agendar e acompanhar posts em várias redes, com calendário, editores de imagem e vídeo no navegador, caixa de entrada e analytics — open source (AGPL-3.0).",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer",
+   "warning": "O gratuito é o self-hosting: a versão hospedada do projeto é paga (14 dias grátis com cartão). Conectar contas de redes sociais no self-hosting pode exigir as credenciais/apps de desenvolvedor de cada plataforma — confira o README/docs antes de começar. As regras e limites de publicação de cada rede continuam valendo, como em qualquer agendador."
   }
  ],
  "site": {

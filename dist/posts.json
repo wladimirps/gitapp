@@ -1,5 +1,32 @@
 [
   {
+    "slug": "openpost",
+    "title": "OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer",
+    "short": "OpenPost vs Buffer",
+    "category": "Produtividade",
+    "free": "OpenPost",
+    "paid": "Buffer",
+    "url": "/comparativo/openpost/"
+  },
+  {
+    "slug": "openidea",
+    "title": "OpenIDEA — IDE gratuita em Rust no estilo do IntelliJ IDEA, alternativa ao IntelliJ IDEA Ultimate",
+    "short": "OpenIDEA vs IntelliJ IDEA Ultimate",
+    "category": "Desenvolvimento",
+    "free": "OpenIDEA",
+    "paid": "IntelliJ IDEA Ultimate",
+    "url": "/comparativo/openidea/"
+  },
+  {
+    "slug": "agentes-chat",
+    "title": "agentes.chat — chat de equipe gratuito e self-hosted com agentes de IA, alternativa ao Slack",
+    "short": "agentes.chat vs Slack",
+    "category": "Produtividade",
+    "free": "agentes.chat",
+    "paid": "Slack",
+    "url": "/comparativo/agentes-chat/"
+  },
+  {
     "slug": "voicestudio",
     "title": "VoiceStudio — estúdio de voz com IA gratuito e local, alternativa ao ElevenLabs sem sair do seu PC",
     "short": "VoiceStudio vs ElevenLabs",
