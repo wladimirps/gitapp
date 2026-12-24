@@ -1,5 +1,32 @@
 [
   {
+    "slug": "quiet-md",
+    "title": "Quiet — notas locais gratuitas e open source, alternativa ao Notion",
+    "short": "Quiet vs Notion",
+    "category": "Produtividade",
+    "free": "Quiet",
+    "paid": "Notion",
+    "url": "/comparativo/quiet-md/"
+  },
+  {
+    "slug": "hyperbox",
+    "title": "hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman",
+    "short": "hyperbox vs Superhuman",
+    "category": "Produtividade",
+    "free": "hyperbox",
+    "paid": "Superhuman Mail",
+    "url": "/comparativo/hyperbox/"
+  },
+  {
+    "slug": "homelab-diagram",
+    "title": "homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart",
+    "short": "homelab-diagram vs Lucidchart",
+    "category": "Utilitários",
+    "free": "homelab-diagram",
+    "paid": "Lucidchart",
+    "url": "/comparativo/homelab-diagram/"
+  },
+  {
     "slug": "openpost",
     "title": "OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer",
     "short": "OpenPost vs Buffer",

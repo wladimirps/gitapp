@@ -7285,6 +7285,182 @@
    ],
    "title": "OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer",
    "warning": "O gratuito é o self-hosting: a versão hospedada do projeto é paga (14 dias grátis com cartão). Conectar contas de redes sociais no self-hosting pode exigir as credenciais/apps de desenvolvedor de cada plataforma — confira o README/docs antes de começar. As regras e limites de publicação de cada rede continuam valendo, como em qualquer agendador."
+  },
+  {
+   "body": [
+    "O Quiet é um app de notas gratuito e open source (MIT), nativo em Rust + GPUI para macOS, Windows e Linux, em que as suas notas são arquivos simples no seu próprio computador — Markdown para notas comuns, pastas de verdade no disco, sem conta obrigatória. Dentro da nota dá para escrever com atalhos de Markdown que se formatam enquanto você digita, montar tabelas, listas de tarefas, LaTeX e código, mencionar outra nota e ver os backlinks, criar bancos de dados com campos de seleção, data, número, fórmula e relação, e até colocar um quadro branco (estilo Excalidraw) dentro da nota. Tem busca em todas as notas, histórico de versões, importação de bibliotecas do Obsidian, Logseq, iA Writer, Typora e SiYuan, exportação em Markdown ou PDF e uma CLI (quiet) para agentes de IA lerem e editarem a mesma biblioteca com a sua permissão.",
+    "É um projeto jovem e o próprio README avisa: está em beta e mudando rápido, então espere arestas e faça backup das suas pastas como faria com qualquer arquivo importante — a vantagem é que, se você parar de usar, os arquivos continuam onde estão, sincronizáveis por iCloud, Git ou o que você quiser. Sem sync, nada vai para a rede por padrão, mas não é zero telemetria: há contagem anônima de uso diário e relatório de crash opcional, ambos desligáveis em Configurações › Rede e privacidade. A sincronização entre aparelhos é opcional e pode rodar no seu próprio servidor ou na sua conta Cloudflare. Veja o aviso abaixo.",
+    "O equivalente pago é o Notion, o workspace na nuvem de notas, documentos, wikis e bancos de dados com colaboração em tempo real e IA integrada: na página oficial, o plano Plus custa US$ 10 por membro/mês no pagamento anual (US$ 12 no mensal), com uploads de até 5 GB e histórico de 30 dias, e o Business sai por US$ 20 por membro/mês no anual (US$ 24 no mensal), com Notion AI incluído e histórico de 90 dias — existe um plano Free com histórico de 7 dias e uploads de até 5 MB. Para quem quer notas e bancos de dados nos próprios arquivos, sem assinatura e sem depender da nuvem de ninguém, o Quiet economiza US$ 120 por membro em 1 ano em relação ao Plus anual — abrindo mão da colaboração em tempo real e da IA embutida do Notion."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-23",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/s1dashu/quiet-md/releases",
+    "features": [
+     "Notas como arquivos simples no seu computador (Markdown), em pastas de verdade",
+     "Quadros brancos dentro da nota, bancos de dados, backlinks e busca em tudo",
+     "Importa de Obsidian, Logseq, iA Writer, Typora e SiYuan; exporta Markdown e PDF",
+     "Histórico de versões por nota e CLI quiet para agentes de IA com a sua permissão",
+     "Sync opcional self-hosted ou pela sua própria conta Cloudflare, sem conta obrigatória",
+     "macOS, Windows e Linux, nativo em Rust; gratuito e open source (MIT), em beta"
+    ],
+    "github": "https://github.com/s1dashu/quiet-md",
+    "license": "MIT",
+    "name": "Quiet",
+    "short": "QU"
+   },
+   "howto": [
+    "Baixe o Quiet nas releases oficiais do GitHub (ou pelo site quiet.md) para macOS, Windows ou Linux e instale como um app comum.",
+    "Adicione uma pasta do seu computador como biblioteca — ou importe a sua biblioteca do Obsidian, Logseq, iA Writer, Typora ou SiYuan pelo menu de importação, sem mexer nos originais.",
+    "Escreva com atalhos de Markdown, mencione notas para criar backlinks e use o menu / para tabelas, quadros brancos e bancos de dados.",
+    "Se quiser sincronizar entre aparelhos, ative o sync no seu próprio servidor ou na sua conta Cloudflare; e, se preferir, desligue a contagem anônima e os crash reports em Configurações › Rede e privacidade."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#000000",
+    "features": [
+     "Notas, documentos, wikis e bancos de dados num workspace só, na nuvem",
+     "Colaboração em tempo real, comentários e convidados externos",
+     "Plus: uploads de até 5 GB por arquivo e histórico de páginas de 30 dias",
+     "Business: Notion AI incluído (agente, notas de reunião) e histórico de 90 dias",
+     "Automação de bancos de dados, formulários, gráficos e publicação de sites",
+     "Plano Free com histórico de 7 dias e uploads de até 5 MB; cobrança por membro"
+    ],
+    "name": "Notion",
+    "price": "Plus US$ 10/membro/mês no anual (US$ 12 no mensal); Business US$ 20/membro/mês no anual (US$ 24 no mensal); Enterprise sob consulta (página oficial do Notion; existe plano Free com histórico de 7 dias e uploads de até 5 MB)",
+    "savings": "US$ 120 por membro/ano (vs. Notion Plus anual)",
+    "short": "NO",
+    "url": "https://www.notion.com/pricing"
+   },
+   "short": "Quiet vs Notion",
+   "slug": "quiet-md",
+   "stars": "~4.567",
+   "summary": "App de notas local gratuito e open source, nativo em Rust para macOS, Windows e Linux: notas como arquivos simples no seu computador (Markdown), quadros brancos dentro da nota, bancos de dados, backlinks, busca e sincronização opcional self-hosted ou pela sua própria conta Cloudflare — open source (MIT).",
+   "tags": [
+    "produtividade",
+    "sistemas-operacionais"
+   ],
+   "title": "Quiet — notas locais gratuitas e open source, alternativa ao Notion",
+   "warning": "O Quiet está em beta e mudando rápido (aviso do próprio README): faça backup das pastas das suas notas e espere arestas. Sem sync, nada vai para a rede por padrão, mas há contagem anônima de uso diário e relatório de crash opcional — não é zero telemetria; os dois podem ser desligados em Configurações › Rede e privacidade. Não há colaboração em tempo real nem IA embutida como no Notion: a IA aqui é o seu agente (Claude Code, Codex etc.) acessando os arquivos pela CLI quiet, com a sua permissão."
+  },
+  {
+   "body": [
+    "O homelab-diagram é um editor gratuito e open source (MIT) de diagramas de rede feito para homelab, que roda direto no navegador: você arrasta switches, roteadores, servidores, VMs e containers da paleta, conecta as portas de verdade (switch tem fileira de portas com a rede de cada uma, trunk aparece diferente de access, a largura da linha mostra a velocidade do link), define redes e VLANs, e documenta o laboratório inteiro — clientes Wi-Fi, túneis WireGuard e Tailscale, nobreak, backups e port forwards, cada um com o seu tipo de linha. Dá para montar à mão, importar uma lista de dispositivos em CSV/JSON ou um inventory.yaml, ou deixar um assistente de IA montar via MCP com a sua aprovação. Tem ainda a visão de Inventário (cada dispositivo e app com IP, rede e local, exportável em CSV ou Markdown) e exportação PNG/SVG com opção de esconder domínios e nomes de Wi-Fi reais antes de compartilhar.",
+    "Ele é especializado em rede e homelab — não é um diagramador genérico de fluxogramas, organogramas e UML como o Lucidchart, e não tem colaboração em tempo real nem a biblioteca de templates do pago. Os dados ficam só no seu navegador (autosave local e arquivos .homelab.json que você salva), então faça backup dos arquivos do projeto; dá para hospedar no seu servidor, NAS ou Raspberry Pi com Docker, ou baixar o zip para Windows, macOS e Linux. Exige navegador recente (Chrome/Edge 137+, Firefox 131+ ou Safari 18.4+, segundo o README) e o projeto se declara early preview. Veja o aviso abaixo.",
+    "O equivalente pago é o Lucidchart, o diagramador na nuvem da Lucid com colaboração em tempo real, bibliotecas de formas premium e importação/exportação de Visio: na página oficial, o plano Individual custa US$ 9/mês no pagamento anual, com documentos e objetos ilimitados e 1 GB de armazenamento, e o Team sai por US$ 10 por usuário/mês no anual, com histórico de revisões e integrações com Microsoft 365, Confluence e Jira — existe um plano Free limitado a 3 documentos editáveis com 75 formas cada. Para documentar a rede do seu homelab com portas, VLANs e inventário, sem assinatura e com os dados no seu navegador, o homelab-diagram economiza US$ 108 em 1 ano em relação ao Individual anual (US$ 120 por usuário/ano em relação ao Team)."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-23",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Goblinmine/homelab-diagram/releases",
+    "features": [
+     "Editor de diagramas de rede no navegador, feito para homelab",
+     "Switches com portas de verdade, redes, VLANs, trunks e velocidade dos links",
+     "Servidores com VMs, containers, apps, storage e zonas (ex.: DMZ)",
+     "Inventário de dispositivos e apps com IP, rede e local; exporta CSV e Markdown",
+     "Exportação PNG/SVG com opção de esconder domínios e nomes de Wi-Fi reais",
+     "Dados só no seu navegador; self-hosted com Docker ou zip; open source (MIT)"
+    ],
+    "github": "https://github.com/Goblinmine/homelab-diagram",
+    "license": "MIT",
+    "name": "homelab-diagram",
+    "short": "HD"
+   },
+   "howto": [
+    "Abra o editor online oficial (goblinmine.github.io/homelab-diagram) num navegador recente — nada para instalar — ou baixe o zip/Docker das releases do GitHub para rodar no seu servidor.",
+    "Clique em Load example lab para ver um diagrama pronto, comece de uma lista de dispositivos (CSV/JSON) ou de um diagrama vazio.",
+    "Arraste switches, roteadores, servidores e VMs da paleta, conecte as portas e defina as redes e VLANs de cada porta.",
+    "Salve o arquivo do projeto (.homelab.json) como backup e exporte PNG ou SVG — com a opção de esconder dados reais — para a sua documentação."
+   ],
+   "language": "C#",
+   "paid": {
+    "color": "#F26522",
+    "features": [
+     "Diagramador genérico na nuvem: fluxogramas, UML, organogramas, rede e muito mais",
+     "Colaboração em tempo real, comentários e publicação protegida por senha (Team)",
+     "Individual: documentos e objetos ilimitados, 1 GB de armazenamento",
+     "Importação e exportação de Visio, bibliotecas de formas e templates premium",
+     "Team: histórico de revisões e integrações com Microsoft 365, Confluence e Jira",
+     "Plano Free com 3 documentos editáveis e 75 formas por documento"
+    ],
+    "name": "Lucidchart",
+    "price": "Individual US$ 9/mês no anual; Team US$ 10/usuário/mês no anual; Enterprise sob consulta (página oficial do Lucidchart; existe plano Free com 3 documentos editáveis e 75 formas por documento)",
+    "savings": "US$ 108/ano (vs. Lucidchart Individual anual)",
+    "short": "LU",
+    "url": "https://lucid.app/pricing/lucidchart"
+   },
+   "short": "homelab-diagram vs Lucidchart",
+   "slug": "homelab-diagram",
+   "stars": "~3.725",
+   "summary": "Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart",
+   "warning": "O homelab-diagram é especializado em rede/homelab: não substitui um diagramador genérico (fluxogramas, UML, organogramas) nem tem colaboração em tempo real como o Lucidchart. Os diagramas ficam salvos só no seu navegador (autosave local) — salve e faça backup dos arquivos .homelab.json, principalmente ao trocar de endereço/servidor. Exige navegador recente (Chrome/Edge 137+, Firefox 131+ ou Safari 18.4+) e o projeto se declara early preview; o app baixado não é assinado, então Windows e macOS pedem uma confirmação na primeira abertura."
+  },
+  {
+   "body": [
+    "O hyperbox é um cliente de e-mail gratuito e open source (GPL-3.0), nativo em Rust + Qt para Linux, macOS e Windows, sem navegador embutido e sem Electron: a janela e o HTML dos e-mails são desenhados na GPU pelo próprio app, com busca local instantânea e funcionamento offline. Ele junta todas as contas numa caixa unificada — Gmail e Google Workspace, Outlook.com e Microsoft 365, Fastmail, iCloud, Yahoo/AOL/Zoho/GMX e outros por senha de app, Proton Mail através do Proton Mail Bridge, e qualquer servidor IMAP/SMTP ou JMAP, com os servidores detectados pelo endereço. Ao lado do e-mail tem calendário (Google, Microsoft 365 e CalDAV) com links de agendamento, paleta de comandos, atalhos para tudo (inclusive presets Superhuman, Gmail e Thunderbird), imagens remotas bloqueadas até você permitir e nenhum script de e-mail executando.",
+    "O seu e-mail não passa por servidor do hyperbox: vai do provedor direto para o seu computador por TLS, com senhas e tokens no cofre do sistema — em troca, não há a IA embutida do Superhuman escrevendo e resumindo por você; aqui, agentes de IA (Claude Code, Codex, Cursor) podem acessar o e-mail por um servidor MCP embutido, desligado até você ligar, com permissão por conta e aprovação antes de enviar qualquer coisa, usando a sua chave/assinatura do modelo. Há ainda envio de dados anônimos de uso, desligável nas configurações (ou com DO_NOT_TRACK=1). É um projeto jovem, de novembro de 2026, então confira se o seu provedor está na lista suportada e espere arestas. Veja o aviso abaixo.",
+    "O equivalente pago é o Superhuman Mail, o cliente premium focado em velocidade para contas Gmail e Outlook, com caixa dividida, snippets, lembretes, conversas compartilhadas e Superhuman AI: na página oficial de preços, o plano Starter custa US$ 30/mês ou US$ 300/ano, e o Business sai por US$ 40/mês ou US$ 396/ano, adicionando Auto Drafts, Ask AI, rótulos automáticos personalizados e integrações com HubSpot e Salesforce — não há plano gratuito do Mail. Para quem quer um cliente rápido, com todas as contas (não só Gmail/Outlook) e os dados no próprio computador, o hyperbox economiza US$ 300 em 1 ano em relação ao Starter anual — sem a IA embutida e a colaboração em equipe do pago."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-23",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/daedlock/hyperbox/releases",
+    "features": [
+     "Caixa unificada: Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e IMAP/JMAP",
+     "Nativo em Rust + Qt, sem Electron: janela e HTML desenhados na GPU, offline",
+     "Calendário ao lado do e-mail (Google, Microsoft 365, CalDAV) e links de agendamento",
+     "E-mail direto do provedor para o seu computador; tokens no cofre do sistema",
+     "Imagens remotas bloqueadas até você permitir; nenhum script de e-mail executa",
+     "Linux, macOS e Windows; gratuito e open source (GPL-3.0)"
+    ],
+    "github": "https://github.com/daedlock/hyperbox",
+    "license": "GPL-3.0",
+    "name": "hyperbox",
+    "short": "HB"
+   },
+   "howto": [
+    "Baixe o hyperbox nas releases oficiais do GitHub (AppImage no Linux, DMG/Homebrew no macOS, instalador ou Scoop no Windows) e instale.",
+    "Digite o seu endereço de e-mail: o app detecta o provedor e os servidores; faça login com a conta Google/Microsoft ou com senha de app, conforme o provedor (Proton exige o Proton Mail Bridge).",
+    "Adicione as outras contas para usar a caixa unificada e conecte o calendário (Google, Microsoft 365 ou CalDAV) se quiser agendamento ao lado do e-mail.",
+    "Use Ctrl+K para a paleta de comandos e ? para os atalhos; se quiser, ligue o acesso de agentes de IA (MCP) nas configurações, com permissão por conta."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#4F46E5",
+    "features": [
+     "Cliente premium de e-mail para contas Gmail e Outlook, focado em velocidade",
+     "Caixa de entrada dividida, snippets, lembretes e agendamento de envio",
+     "Superhuman AI: escrever, resumir e organizar a caixa de entrada",
+     "Conversas compartilhadas, comentários em equipe e calendário integrado",
+     "Business: Auto Drafts, Ask AI, rótulos automáticos e CRM (HubSpot/Salesforce)",
+     "Sem plano gratuito do Mail; cobrança por pessoa"
+    ],
+    "name": "Superhuman Mail",
+    "price": "Starter US$ 30/mês ou US$ 300/ano (US$ 25/mês no anual); Business US$ 40/mês ou US$ 396/ano (US$ 33/mês no anual); Enterprise sob consulta (página oficial do Superhuman; sem plano gratuito do Mail)",
+    "savings": "US$ 300/ano (vs. Superhuman Mail Starter anual)",
+    "short": "SH",
+    "url": "https://help.superhuman.com/hc/en-us/articles/46005733349517-Pricing-Plans"
+   },
+   "short": "hyperbox vs Superhuman",
+   "slug": "hyperbox",
+   "stars": "~1.547",
+   "summary": "Cliente de e-mail gratuito e open source, rápido e nativo em Rust para Linux, macOS e Windows, com caixa unificada para Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e qualquer servidor IMAP/JMAP, calendário ao lado do e-mail e dados guardados no seu computador — open source (GPL-3.0).",
+   "tags": [
+    "produtividade",
+    "sistemas-operacionais"
+   ],
+   "title": "hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman",
+   "warning": "Confira o seu provedor antes: o hyperbox suporta Gmail/Google Workspace, Outlook.com/Microsoft 365, Fastmail, iCloud, Yahoo/AOL/Zoho/GMX/Yandex (senha de app), Proton Mail só através do Proton Mail Bridge e servidores IMAP/SMTP ou JMAP genéricos — não é compatibilidade universal garantida. Não há a IA embutida do Superhuman (Auto Drafts, Ask AI): a IA aqui é o seu agente via MCP, desligado até você ligar, com a sua chave/assinatura. Há envio de dados anônimos de uso, desligável em Configurações › Geral (ou DO_NOT_TRACK=1). Projeto jovem (novembro de 2026); no macOS o app é assinado mas não notarizado e no Windows não tem certificado conhecido, então o sistema pede uma confirmação na primeira abertura."
   }
  ],
  "site": {
