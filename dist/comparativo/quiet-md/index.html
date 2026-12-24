@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiet — notas locais gratuitas e open source, alternativa ao Notion — GitApp</title>
+<meta name="description" content="App de notas local gratuito e open source, nativo em Rust para macOS, Windows e Linux: notas como arquivos simples no seu computador (Markdown), quadros brancos dentro da nota, bancos de dados, backlinks, busca e sincronização opcional self-hosted ou pela sua própria conta Cloudflare — open source (MIT).">
+<meta property="og:title" content="Quiet — notas locais gratuitas e open source, alternativa ao Notion — GitApp">
+<meta property="og:description" content="App de notas local gratuito e open source, nativo em Rust para macOS, Windows e Linux: notas como arquivos simples no seu computador (Markdown), quadros brancos dentro da nota, bancos de dados, backlinks, busca e sincronização opcional self-hosted ou pela sua própria conta Cloudflare — open source (MIT).">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/quiet-md-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/quiet-md-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Produtividade</span>
+<h1>Quiet — notas locais gratuitas e open source, alternativa ao Notion</h1>
+<p class="lede">App de notas local gratuito e open source, nativo em Rust para macOS, Windows e Linux: notas como arquivos simples no seu computador (Markdown), quadros brancos dentro da nota, bancos de dados, backlinks, busca e sincronização opcional self-hosted ou pela sua própria conta Cloudflare — open source (MIT).</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-23 · Linguagem: Rust · <a href="https://github.com/s1dashu/quiet-md" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/quiet-md-paid.svg" alt="Notion" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Notion</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Notas, documentos, wikis e bancos de dados num workspace só, na nuvem</li><li>Colaboração em tempo real, comentários e convidados externos</li><li>Plus: uploads de até 5 GB por arquivo e histórico de páginas de 30 dias</li><li>Business: Notion AI incluído (agente, notas de reunião) e histórico de 90 dias</li><li>Automação de bancos de dados, formulários, gráficos e publicação de sites</li><li>Plano Free com histórico de 7 dias e uploads de até 5 MB; cobrança por membro</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Plus US$ 10/membro/mês no anual (US$ 12 no mensal); Business US$ 20/membro/mês no anual (US$ 24 no mensal); Enterprise sob consulta (página oficial do Notion; existe plano Free com histórico de 7 dias e uploads de até 5 MB)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.notion.com/pricing" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/quiet-md-free.svg" alt="Quiet" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Quiet</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Notas como arquivos simples no seu computador (Markdown), em pastas de verdade</li><li>Quadros brancos dentro da nota, bancos de dados, backlinks e busca em tudo</li><li>Importa de Obsidian, Logseq, iA Writer, Typora e SiYuan; exporta Markdown e PDF</li><li>Histórico de versões por nota e CLI quiet para agentes de IA com a sua permissão</li><li>Sync opcional self-hosted ou pela sua própria conta Cloudflare, sem conta obrigatória</li><li>macOS, Windows e Linux, nativo em Rust; gratuito e open source (MIT), em beta</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/s1dashu/quiet-md/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/s1dashu/quiet-md" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Plus US$ 10/membro/mês no anual (US$ 12 no mensal); Business US$ 20/membro/mês no anual (US$ 24 no mensal); Enterprise sob consulta (página oficial do Notion; existe plano Free com histórico de 7 dias e uploads de até 5 MB)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 120 por membro/ano (vs. Notion Plus anual)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~4.567</div></div>
+</div>
+<div class="prose">
+<p>O Quiet é um app de notas gratuito e open source (MIT), nativo em Rust + GPUI para macOS, Windows e Linux, em que as suas notas são arquivos simples no seu próprio computador — Markdown para notas comuns, pastas de verdade no disco, sem conta obrigatória. Dentro da nota dá para escrever com atalhos de Markdown que se formatam enquanto você digita, montar tabelas, listas de tarefas, LaTeX e código, mencionar outra nota e ver os backlinks, criar bancos de dados com campos de seleção, data, número, fórmula e relação, e até colocar um quadro branco (estilo Excalidraw) dentro da nota. Tem busca em todas as notas, histórico de versões, importação de bibliotecas do Obsidian, Logseq, iA Writer, Typora e SiYuan, exportação em Markdown ou PDF e uma CLI (quiet) para agentes de IA lerem e editarem a mesma biblioteca com a sua permissão.</p><p>É um projeto jovem e o próprio README avisa: está em beta e mudando rápido, então espere arestas e faça backup das suas pastas como faria com qualquer arquivo importante — a vantagem é que, se você parar de usar, os arquivos continuam onde estão, sincronizáveis por iCloud, Git ou o que você quiser. Sem sync, nada vai para a rede por padrão, mas não é zero telemetria: há contagem anônima de uso diário e relatório de crash opcional, ambos desligáveis em Configurações › Rede e privacidade. A sincronização entre aparelhos é opcional e pode rodar no seu próprio servidor ou na sua conta Cloudflare. Veja o aviso abaixo.</p><p>O equivalente pago é o Notion, o workspace na nuvem de notas, documentos, wikis e bancos de dados com colaboração em tempo real e IA integrada: na página oficial, o plano Plus custa US$ 10 por membro/mês no pagamento anual (US$ 12 no mensal), com uploads de até 5 GB e histórico de 30 dias, e o Business sai por US$ 20 por membro/mês no anual (US$ 24 no mensal), com Notion AI incluído e histórico de 90 dias — existe um plano Free com histórico de 7 dias e uploads de até 5 MB. Para quem quer notas e bancos de dados nos próprios arquivos, sem assinatura e sem depender da nuvem de ninguém, o Quiet economiza US$ 120 por membro em 1 ano em relação ao Plus anual — abrindo mão da colaboração em tempo real e da IA embutida do Notion.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Quiet <span class="free-col">(grátis)</span></th><th>Notion (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Plus US$ 10/membro/mês no anual (US$ 12 no mensal); Business US$ 20/membro/mês no anual (US$ 24 no mensal); Enterprise sob consulta (página oficial do Notion; existe plano Free com histórico de 7 dias e uploads de até 5 MB)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Plus US$ 10/membro/mês no anual (US$ 12 no mensal); Business US$ 20/membro/mês no anual (US$ 24 no mensal); Enterprise sob consulta (página oficial do Notion; existe plano Free com histórico de 7 dias e uploads de até 5 MB)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 120 por membro/ano (vs. Notion Plus anual)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O Quiet está em beta e mudando rápido (aviso do próprio README): faça backup das pastas das suas notas e espere arestas. Sem sync, nada vai para a rede por padrão, mas há contagem anônima de uso diário e relatório de crash opcional — não é zero telemetria; os dois podem ser desligados em Configurações › Rede e privacidade. Não há colaboração em tempo real nem IA embutida como no Notion: a IA aqui é o seu agente (Claude Code, Codex etc.) acessando os arquivos pela CLI quiet, com a sua permissão.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o Quiet nas releases oficiais do GitHub (ou pelo site quiet.md) para macOS, Windows ou Linux e instale como um app comum.</li><li>Adicione uma pasta do seu computador como biblioteca — ou importe a sua biblioteca do Obsidian, Logseq, iA Writer, Typora ou SiYuan pelo menu de importação, sem mexer nos originais.</li><li>Escreva com atalhos de Markdown, mencione notas para criar backlinks e use o menu / para tabelas, quadros brancos e bancos de dados.</li><li>Se quiser sincronizar entre aparelhos, ative o sync no seu próprio servidor ou na sua conta Cloudflare; e, se preferir, desligue a contagem anônima e os crash reports em Configurações › Rede e privacidade.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/s1dashu/quiet-md/releases" target="_blank" rel="noopener">⬇ Baixar Quiet grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/s1dashu/quiet-md" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.notion.com/pricing" target="_blank" rel="noopener">Ver Notion ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F&text=Quiet%20%E2%80%94%20notas%20locais%20gratuitas%20e%20open%20source%2C%20alternativa%20ao%20Notion" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F&text=Quiet%20%E2%80%94%20notas%20locais%20gratuitas%20e%20open%20source%2C%20alternativa%20ao%20Notion" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Quiet%20%E2%80%94%20notas%20locais%20gratuitas%20e%20open%20source%2C%20alternativa%20ao%20Notion%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman hyperbox vs Superhuman hyperbox Superhuman Mail Produtividade">
+
+<a class="banner" href="/comparativo/hyperbox/" aria-label="hyperbox vs Superhuman">
+  <span class="banner-side banner-paid has-img" style="background:#4F46E5">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/hyperbox-paid.svg" alt="Superhuman Mail" loading="lazy" decoding="async"><span class="banner-mono">SH</span>
+    <span class="banner-name">Superhuman Mail</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/hyperbox-free.svg" alt="hyperbox" loading="lazy" decoding="async"><span class="banner-mono">HB</span>
+    <span class="banner-name">hyperbox</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/hyperbox/">hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 23 de dez. de 2026</div>
+  <p>Cliente de e-mail gratuito e open source, rápido e nativo em Rust para Linux, macOS e Windows, com caixa unificada para Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e qualquer servidor IMAP/JMAP, calendário ao lado do e-mail e dados guardados no seu computador — open source (GPL-3.0).</p>
+  <a class="btn btn-leia" href="/comparativo/hyperbox/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F&text=hyperbox%20%E2%80%94%20cliente%20de%20e-mail%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Superhuman" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F&text=hyperbox%20%E2%80%94%20cliente%20de%20e-mail%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Superhuman" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=hyperbox%20%E2%80%94%20cliente%20de%20e-mail%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Superhuman%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer OpenPost vs Buffer OpenPost Buffer Produtividade">
+
+<a class="banner" href="/comparativo/openpost/" aria-label="OpenPost vs Buffer">
+  <span class="banner-side banner-paid has-img" style="background:#2C4BFF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openpost-paid.svg" alt="Buffer" loading="lazy" decoding="async"><span class="banner-mono">BU</span>
+    <span class="banner-name">Buffer</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openpost-free.svg" alt="OpenPost" loading="lazy" decoding="async"><span class="banner-mono">OP</span>
+    <span class="banner-name">OpenPost</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/openpost/">OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 22 de dez. de 2026</div>
+  <p>Agendador de redes sociais gratuito e open source, hospedado ou self-hosted: criar, adaptar, agendar e acompanhar posts em várias redes, com calendário, editores de imagem e vídeo no navegador, caixa de entrada e analytics — open source (AGPL-3.0).</p>
+  <a class="btn btn-leia" href="/comparativo/openpost/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F&text=OpenPost%20%E2%80%94%20agendador%20de%20redes%20sociais%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Buffer" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F&text=OpenPost%20%E2%80%94%20agendador%20de%20redes%20sociais%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Buffer" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=OpenPost%20%E2%80%94%20agendador%20de%20redes%20sociais%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Buffer%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="agentes.chat — chat de equipe gratuito e self-hosted com agentes de IA, alternativa ao Slack agentes.chat vs Slack agentes.chat Slack Produtividade">
+
+<a class="banner" href="/comparativo/agentes-chat/" aria-label="agentes.chat vs Slack">
+  <span class="banner-side banner-paid has-img" style="background:#4A154B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/agentes-chat-paid.svg" alt="Slack" loading="lazy" decoding="async"><span class="banner-mono">SL</span>
+    <span class="banner-name">Slack</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/agentes-chat-free.svg" alt="agentes.chat" loading="lazy" decoding="async"><span class="banner-mono">AC</span>
+    <span class="banner-name">agentes.chat</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/agentes-chat/">agentes.chat — chat de equipe gratuito e self-hosted com agentes de IA, alternativa ao Slack</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 22 de dez. de 2026</div>
+  <p>Chat de equipe gratuito e self-hosted no estilo do Slack, com agentes de IA trabalhando nos mesmos canais e DMs: papel, dono, orçamento, ferramentas MCP, computador próprio, rotinas, memória e aprovações — open source (AGPL-3.0).</p>
+  <a class="btn btn-leia" href="/comparativo/agentes-chat/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F&text=agentes.chat%20%E2%80%94%20chat%20de%20equipe%20gratuito%20e%20self-hosted%20com%20agentes%20de%20IA%2C%20alternativa%20ao%20Slack" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F&text=agentes.chat%20%E2%80%94%20chat%20de%20equipe%20gratuito%20e%20self-hosted%20com%20agentes%20de%20IA%2C%20alternativa%20ao%20Slack" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=agentes.chat%20%E2%80%94%20chat%20de%20equipe%20gratuito%20e%20self-hosted%20com%20agentes%20de%20IA%2C%20alternativa%20ao%20Slack%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>

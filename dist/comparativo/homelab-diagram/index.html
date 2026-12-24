@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart — GitApp</title>
+<meta name="description" content="Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).">
+<meta property="og:title" content="homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart — GitApp">
+<meta property="og:description" content="Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/homelab-diagram-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/homelab-diagram-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Utilitários</span>
+<h1>homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart</h1>
+<p class="lede">Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-23 · Linguagem: C# · <a href="https://github.com/Goblinmine/homelab-diagram" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-paid.svg" alt="Lucidchart" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Lucidchart</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Diagramador genérico na nuvem: fluxogramas, UML, organogramas, rede e muito mais</li><li>Colaboração em tempo real, comentários e publicação protegida por senha (Team)</li><li>Individual: documentos e objetos ilimitados, 1 GB de armazenamento</li><li>Importação e exportação de Visio, bibliotecas de formas e templates premium</li><li>Team: histórico de revisões e integrações com Microsoft 365, Confluence e Jira</li><li>Plano Free com 3 documentos editáveis e 75 formas por documento</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Individual US$ 9/mês no anual; Team US$ 10/usuário/mês no anual; Enterprise sob consulta (página oficial do Lucidchart; existe plano Free com 3 documentos editáveis e 75 formas por documento)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://lucid.app/pricing/lucidchart" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-free.svg" alt="homelab-diagram" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>homelab-diagram</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Editor de diagramas de rede no navegador, feito para homelab</li><li>Switches com portas de verdade, redes, VLANs, trunks e velocidade dos links</li><li>Servidores com VMs, containers, apps, storage e zonas (ex.: DMZ)</li><li>Inventário de dispositivos e apps com IP, rede e local; exporta CSV e Markdown</li><li>Exportação PNG/SVG com opção de esconder domínios e nomes de Wi-Fi reais</li><li>Dados só no seu navegador; self-hosted com Docker ou zip; open source (MIT)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/Goblinmine/homelab-diagram/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/Goblinmine/homelab-diagram" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Individual US$ 9/mês no anual; Team US$ 10/usuário/mês no anual; Enterprise sob consulta (página oficial do Lucidchart; existe plano Free com 3 documentos editáveis e 75 formas por documento)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 108/ano (vs. Lucidchart Individual anual)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~3.725</div></div>
+</div>
+<div class="prose">
+<p>O homelab-diagram é um editor gratuito e open source (MIT) de diagramas de rede feito para homelab, que roda direto no navegador: você arrasta switches, roteadores, servidores, VMs e containers da paleta, conecta as portas de verdade (switch tem fileira de portas com a rede de cada uma, trunk aparece diferente de access, a largura da linha mostra a velocidade do link), define redes e VLANs, e documenta o laboratório inteiro — clientes Wi-Fi, túneis WireGuard e Tailscale, nobreak, backups e port forwards, cada um com o seu tipo de linha. Dá para montar à mão, importar uma lista de dispositivos em CSV/JSON ou um inventory.yaml, ou deixar um assistente de IA montar via MCP com a sua aprovação. Tem ainda a visão de Inventário (cada dispositivo e app com IP, rede e local, exportável em CSV ou Markdown) e exportação PNG/SVG com opção de esconder domínios e nomes de Wi-Fi reais antes de compartilhar.</p><p>Ele é especializado em rede e homelab — não é um diagramador genérico de fluxogramas, organogramas e UML como o Lucidchart, e não tem colaboração em tempo real nem a biblioteca de templates do pago. Os dados ficam só no seu navegador (autosave local e arquivos .homelab.json que você salva), então faça backup dos arquivos do projeto; dá para hospedar no seu servidor, NAS ou Raspberry Pi com Docker, ou baixar o zip para Windows, macOS e Linux. Exige navegador recente (Chrome/Edge 137+, Firefox 131+ ou Safari 18.4+, segundo o README) e o projeto se declara early preview. Veja o aviso abaixo.</p><p>O equivalente pago é o Lucidchart, o diagramador na nuvem da Lucid com colaboração em tempo real, bibliotecas de formas premium e importação/exportação de Visio: na página oficial, o plano Individual custa US$ 9/mês no pagamento anual, com documentos e objetos ilimitados e 1 GB de armazenamento, e o Team sai por US$ 10 por usuário/mês no anual, com histórico de revisões e integrações com Microsoft 365, Confluence e Jira — existe um plano Free limitado a 3 documentos editáveis com 75 formas cada. Para documentar a rede do seu homelab com portas, VLANs e inventário, sem assinatura e com os dados no seu navegador, o homelab-diagram economiza US$ 108 em 1 ano em relação ao Individual anual (US$ 120 por usuário/ano em relação ao Team).</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>homelab-diagram <span class="free-col">(grátis)</span></th><th>Lucidchart (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Individual US$ 9/mês no anual; Team US$ 10/usuário/mês no anual; Enterprise sob consulta (página oficial do Lucidchart; existe plano Free com 3 documentos editáveis e 75 formas por documento)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Individual US$ 9/mês no anual; Team US$ 10/usuário/mês no anual; Enterprise sob consulta (página oficial do Lucidchart; existe plano Free com 3 documentos editáveis e 75 formas por documento)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 108/ano (vs. Lucidchart Individual anual)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O homelab-diagram é especializado em rede/homelab: não substitui um diagramador genérico (fluxogramas, UML, organogramas) nem tem colaboração em tempo real como o Lucidchart. Os diagramas ficam salvos só no seu navegador (autosave local) — salve e faça backup dos arquivos .homelab.json, principalmente ao trocar de endereço/servidor. Exige navegador recente (Chrome/Edge 137+, Firefox 131+ ou Safari 18.4+) e o projeto se declara early preview; o app baixado não é assinado, então Windows e macOS pedem uma confirmação na primeira abertura.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Abra o editor online oficial (goblinmine.github.io/homelab-diagram) num navegador recente — nada para instalar — ou baixe o zip/Docker das releases do GitHub para rodar no seu servidor.</li><li>Clique em Load example lab para ver um diagrama pronto, comece de uma lista de dispositivos (CSV/JSON) ou de um diagrama vazio.</li><li>Arraste switches, roteadores, servidores e VMs da paleta, conecte as portas e defina as redes e VLANs de cada porta.</li><li>Salve o arquivo do projeto (.homelab.json) como backup e exporte PNG ou SVG — com a opção de esconder dados reais — para a sua documentação.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/Goblinmine/homelab-diagram/releases" target="_blank" rel="noopener">⬇ Baixar homelab-diagram grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/Goblinmine/homelab-diagram" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://lucid.app/pricing/lucidchart" target="_blank" rel="noopener">Ver Lucidchart ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus RustyFiles vs Directory Opus RustyFiles Directory Opus Utilitários">
+
+<a class="banner" href="/comparativo/rustyfiles/" aria-label="RustyFiles vs Directory Opus">
+  <span class="banner-side banner-paid has-img" style="background:#2F5597">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-paid.svg" alt="Directory Opus" loading="lazy" decoding="async"><span class="banner-mono">DO</span>
+    <span class="banner-name">Directory Opus</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-free.svg" alt="RustyFiles" loading="lazy" decoding="async"><span class="banner-mono">RF</span>
+    <span class="banner-name">RustyFiles</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rustyfiles/">RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 21 de dez. de 2026</div>
+  <p>Gerenciador de arquivos gratuito e rápido para Windows e macOS, em Rust: abas, painéis duplos, compactados abertos como pastas e prévia com a barra de espaço, prometendo nunca travar nem em pastas com 100 mil arquivos — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/rustyfiles/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences PecoFence vs Stardock Fences PecoFence Stardock Fences Utilitários">
+
+<a class="banner" href="/comparativo/pecofence/" aria-label="PecoFence vs Stardock Fences">
+  <span class="banner-side banner-paid has-img" style="background:#1B4F9C">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/pecofence-paid.svg" alt="Stardock Fences" loading="lazy" decoding="async"><span class="banner-mono">FE</span>
+    <span class="banner-name">Stardock Fences</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/pecofence-free.svg" alt="PecoFence" loading="lazy" decoding="async"><span class="banner-mono">PF</span>
+    <span class="banner-name">PecoFence</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/pecofence/">PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 21 de dez. de 2026</div>
+  <p>Organizador de área de trabalho gratuito para Windows 11 e 10: painéis de vidro para ícones e arquivos, pastas ao vivo, abas por projeto, regras automáticas e Peek com busca — leve, portátil, em português brasileiro e open source (Apache-2.0).</p>
+  <a class="btn btn-leia" href="/comparativo/pecofence/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F&text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F&text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou RID Uninstaller vs Revo Uninstaller Pro RID Uninstaller Revo Uninstaller Pro Utilitários">
+
+<a class="banner" href="/comparativo/rid-uninstaller/" aria-label="RID Uninstaller vs Revo Uninstaller Pro">
+  <span class="banner-side banner-paid has-img" style="background:#D32F2F">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rid-uninstaller-paid.svg" alt="Revo Uninstaller Pro" loading="lazy" decoding="async"><span class="banner-mono">RV</span>
+    <span class="banner-name">Revo Uninstaller Pro</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rid-uninstaller-free.svg" alt="RID Uninstaller" loading="lazy" decoding="async"><span class="banner-mono">RID</span>
+    <span class="banner-name">RID Uninstaller</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rid-uninstaller/">RID Uninstaller — desinstalador gratuito para Windows que limpa os resíduos e permite restaurar o que apagou</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 20 de dez. de 2026</div>
+  <p>Desinstala programas no Windows 10/11 e limpa os resíduos (pastas, registro, serviços e atalhos) mostrando o motivo de cada item encontrado, com quarentena para restaurar o que foi apagado, rastreamento de instalações e gerenciador de inicialização — sem anúncios e com interface em português brasileiro.</p>
+  <a class="btn btn-leia" href="/comparativo/rid-uninstaller/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F&text=RID%20Uninstaller%20%E2%80%94%20desinstalador%20gratuito%20para%20Windows%20que%20limpa%20os%20res%C3%ADduos%20e%20permite%20restaurar%20o%20que%20apagou" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F&text=RID%20Uninstaller%20%E2%80%94%20desinstalador%20gratuito%20para%20Windows%20que%20limpa%20os%20res%C3%ADduos%20e%20permite%20restaurar%20o%20que%20apagou" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RID%20Uninstaller%20%E2%80%94%20desinstalador%20gratuito%20para%20Windows%20que%20limpa%20os%20res%C3%ADduos%20e%20permite%20restaurar%20o%20que%20apagou%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frid-uninstaller%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman — GitApp</title>
+<meta name="description" content="Cliente de e-mail gratuito e open source, rápido e nativo em Rust para Linux, macOS e Windows, com caixa unificada para Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e qualquer servidor IMAP/JMAP, calendário ao lado do e-mail e dados guardados no seu computador — open source (GPL-3.0).">
+<meta property="og:title" content="hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman — GitApp">
+<meta property="og:description" content="Cliente de e-mail gratuito e open source, rápido e nativo em Rust para Linux, macOS e Windows, com caixa unificada para Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e qualquer servidor IMAP/JMAP, calendário ao lado do e-mail e dados guardados no seu computador — open source (GPL-3.0).">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/hyperbox-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/hyperbox-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Produtividade</span>
+<h1>hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman</h1>
+<p class="lede">Cliente de e-mail gratuito e open source, rápido e nativo em Rust para Linux, macOS e Windows, com caixa unificada para Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e qualquer servidor IMAP/JMAP, calendário ao lado do e-mail e dados guardados no seu computador — open source (GPL-3.0).</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-23 · Linguagem: Rust · <a href="https://github.com/daedlock/hyperbox" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/hyperbox-paid.svg" alt="Superhuman Mail" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Superhuman Mail</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Cliente premium de e-mail para contas Gmail e Outlook, focado em velocidade</li><li>Caixa de entrada dividida, snippets, lembretes e agendamento de envio</li><li>Superhuman AI: escrever, resumir e organizar a caixa de entrada</li><li>Conversas compartilhadas, comentários em equipe e calendário integrado</li><li>Business: Auto Drafts, Ask AI, rótulos automáticos e CRM (HubSpot/Salesforce)</li><li>Sem plano gratuito do Mail; cobrança por pessoa</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Starter US$ 30/mês ou US$ 300/ano (US$ 25/mês no anual); Business US$ 40/mês ou US$ 396/ano (US$ 33/mês no anual); Enterprise sob consulta (página oficial do Superhuman; sem plano gratuito do Mail)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://help.superhuman.com/hc/en-us/articles/46005733349517-Pricing-Plans" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/hyperbox-free.svg" alt="hyperbox" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>hyperbox</h2>
+    <div class="role">Licença: GPL-3.0</div>
+    <ul><li>Caixa unificada: Gmail, Outlook, Fastmail, iCloud, Proton via Bridge e IMAP/JMAP</li><li>Nativo em Rust + Qt, sem Electron: janela e HTML desenhados na GPU, offline</li><li>Calendário ao lado do e-mail (Google, Microsoft 365, CalDAV) e links de agendamento</li><li>E-mail direto do provedor para o seu computador; tokens no cofre do sistema</li><li>Imagens remotas bloqueadas até você permitir; nenhum script de e-mail executa</li><li>Linux, macOS e Windows; gratuito e open source (GPL-3.0)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/daedlock/hyperbox/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/daedlock/hyperbox" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Starter US$ 30/mês ou US$ 300/ano (US$ 25/mês no anual); Business US$ 40/mês ou US$ 396/ano (US$ 33/mês no anual); Enterprise sob consulta (página oficial do Superhuman; sem plano gratuito do Mail)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 300/ano (vs. Superhuman Mail Starter anual)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">GPL-3.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~1.547</div></div>
+</div>
+<div class="prose">
+<p>O hyperbox é um cliente de e-mail gratuito e open source (GPL-3.0), nativo em Rust + Qt para Linux, macOS e Windows, sem navegador embutido e sem Electron: a janela e o HTML dos e-mails são desenhados na GPU pelo próprio app, com busca local instantânea e funcionamento offline. Ele junta todas as contas numa caixa unificada — Gmail e Google Workspace, Outlook.com e Microsoft 365, Fastmail, iCloud, Yahoo/AOL/Zoho/GMX e outros por senha de app, Proton Mail através do Proton Mail Bridge, e qualquer servidor IMAP/SMTP ou JMAP, com os servidores detectados pelo endereço. Ao lado do e-mail tem calendário (Google, Microsoft 365 e CalDAV) com links de agendamento, paleta de comandos, atalhos para tudo (inclusive presets Superhuman, Gmail e Thunderbird), imagens remotas bloqueadas até você permitir e nenhum script de e-mail executando.</p><p>O seu e-mail não passa por servidor do hyperbox: vai do provedor direto para o seu computador por TLS, com senhas e tokens no cofre do sistema — em troca, não há a IA embutida do Superhuman escrevendo e resumindo por você; aqui, agentes de IA (Claude Code, Codex, Cursor) podem acessar o e-mail por um servidor MCP embutido, desligado até você ligar, com permissão por conta e aprovação antes de enviar qualquer coisa, usando a sua chave/assinatura do modelo. Há ainda envio de dados anônimos de uso, desligável nas configurações (ou com DO_NOT_TRACK=1). É um projeto jovem, de novembro de 2026, então confira se o seu provedor está na lista suportada e espere arestas. Veja o aviso abaixo.</p><p>O equivalente pago é o Superhuman Mail, o cliente premium focado em velocidade para contas Gmail e Outlook, com caixa dividida, snippets, lembretes, conversas compartilhadas e Superhuman AI: na página oficial de preços, o plano Starter custa US$ 30/mês ou US$ 300/ano, e o Business sai por US$ 40/mês ou US$ 396/ano, adicionando Auto Drafts, Ask AI, rótulos automáticos personalizados e integrações com HubSpot e Salesforce — não há plano gratuito do Mail. Para quem quer um cliente rápido, com todas as contas (não só Gmail/Outlook) e os dados no próprio computador, o hyperbox economiza US$ 300 em 1 ano em relação ao Starter anual — sem a IA embutida e a colaboração em equipe do pago.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>hyperbox <span class="free-col">(grátis)</span></th><th>Superhuman Mail (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Starter US$ 30/mês ou US$ 300/ano (US$ 25/mês no anual); Business US$ 40/mês ou US$ 396/ano (US$ 33/mês no anual); Enterprise sob consulta (página oficial do Superhuman; sem plano gratuito do Mail)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Starter US$ 30/mês ou US$ 300/ano (US$ 25/mês no anual); Business US$ 40/mês ou US$ 396/ano (US$ 33/mês no anual); Enterprise sob consulta (página oficial do Superhuman; sem plano gratuito do Mail)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 300/ano (vs. Superhuman Mail Starter anual)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (GPL-3.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Confira o seu provedor antes: o hyperbox suporta Gmail/Google Workspace, Outlook.com/Microsoft 365, Fastmail, iCloud, Yahoo/AOL/Zoho/GMX/Yandex (senha de app), Proton Mail só através do Proton Mail Bridge e servidores IMAP/SMTP ou JMAP genéricos — não é compatibilidade universal garantida. Não há a IA embutida do Superhuman (Auto Drafts, Ask AI): a IA aqui é o seu agente via MCP, desligado até você ligar, com a sua chave/assinatura. Há envio de dados anônimos de uso, desligável em Configurações › Geral (ou DO_NOT_TRACK=1). Projeto jovem (novembro de 2026); no macOS o app é assinado mas não notarizado e no Windows não tem certificado conhecido, então o sistema pede uma confirmação na primeira abertura.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o hyperbox nas releases oficiais do GitHub (AppImage no Linux, DMG/Homebrew no macOS, instalador ou Scoop no Windows) e instale.</li><li>Digite o seu endereço de e-mail: o app detecta o provedor e os servidores; faça login com a conta Google/Microsoft ou com senha de app, conforme o provedor (Proton exige o Proton Mail Bridge).</li><li>Adicione as outras contas para usar a caixa unificada e conecte o calendário (Google, Microsoft 365 ou CalDAV) se quiser agendamento ao lado do e-mail.</li><li>Use Ctrl+K para a paleta de comandos e ? para os atalhos; se quiser, ligue o acesso de agentes de IA (MCP) nas configurações, com permissão por conta.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/daedlock/hyperbox/releases" target="_blank" rel="noopener">⬇ Baixar hyperbox grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/daedlock/hyperbox" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://help.superhuman.com/hc/en-us/articles/46005733349517-Pricing-Plans" target="_blank" rel="noopener">Ver Superhuman Mail ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F&text=hyperbox%20%E2%80%94%20cliente%20de%20e-mail%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Superhuman" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F&text=hyperbox%20%E2%80%94%20cliente%20de%20e-mail%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Superhuman" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=hyperbox%20%E2%80%94%20cliente%20de%20e-mail%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Superhuman%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhyperbox%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Quiet — notas locais gratuitas e open source, alternativa ao Notion Quiet vs Notion Quiet Notion Produtividade">
+
+<a class="banner" href="/comparativo/quiet-md/" aria-label="Quiet vs Notion">
+  <span class="banner-side banner-paid has-img" style="background:#000000">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/quiet-md-paid.svg" alt="Notion" loading="lazy" decoding="async"><span class="banner-mono">NO</span>
+    <span class="banner-name">Notion</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/quiet-md-free.svg" alt="Quiet" loading="lazy" decoding="async"><span class="banner-mono">QU</span>
+    <span class="banner-name">Quiet</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/quiet-md/">Quiet — notas locais gratuitas e open source, alternativa ao Notion</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 23 de dez. de 2026</div>
+  <p>App de notas local gratuito e open source, nativo em Rust para macOS, Windows e Linux: notas como arquivos simples no seu computador (Markdown), quadros brancos dentro da nota, bancos de dados, backlinks, busca e sincronização opcional self-hosted ou pela sua própria conta Cloudflare — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/quiet-md/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F&text=Quiet%20%E2%80%94%20notas%20locais%20gratuitas%20e%20open%20source%2C%20alternativa%20ao%20Notion" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F&text=Quiet%20%E2%80%94%20notas%20locais%20gratuitas%20e%20open%20source%2C%20alternativa%20ao%20Notion" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Quiet%20%E2%80%94%20notas%20locais%20gratuitas%20e%20open%20source%2C%20alternativa%20ao%20Notion%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fquiet-md%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer OpenPost vs Buffer OpenPost Buffer Produtividade">
+
+<a class="banner" href="/comparativo/openpost/" aria-label="OpenPost vs Buffer">
+  <span class="banner-side banner-paid has-img" style="background:#2C4BFF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openpost-paid.svg" alt="Buffer" loading="lazy" decoding="async"><span class="banner-mono">BU</span>
+    <span class="banner-name">Buffer</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openpost-free.svg" alt="OpenPost" loading="lazy" decoding="async"><span class="banner-mono">OP</span>
+    <span class="banner-name">OpenPost</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/openpost/">OpenPost — agendador de redes sociais gratuito e open source, alternativa ao Buffer</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 22 de dez. de 2026</div>
+  <p>Agendador de redes sociais gratuito e open source, hospedado ou self-hosted: criar, adaptar, agendar e acompanhar posts em várias redes, com calendário, editores de imagem e vídeo no navegador, caixa de entrada e analytics — open source (AGPL-3.0).</p>
+  <a class="btn btn-leia" href="/comparativo/openpost/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F&text=OpenPost%20%E2%80%94%20agendador%20de%20redes%20sociais%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Buffer" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F&text=OpenPost%20%E2%80%94%20agendador%20de%20redes%20sociais%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Buffer" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=OpenPost%20%E2%80%94%20agendador%20de%20redes%20sociais%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Buffer%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenpost%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="agentes.chat — chat de equipe gratuito e self-hosted com agentes de IA, alternativa ao Slack agentes.chat vs Slack agentes.chat Slack Produtividade">
+
+<a class="banner" href="/comparativo/agentes-chat/" aria-label="agentes.chat vs Slack">
+  <span class="banner-side banner-paid has-img" style="background:#4A154B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/agentes-chat-paid.svg" alt="Slack" loading="lazy" decoding="async"><span class="banner-mono">SL</span>
+    <span class="banner-name">Slack</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/agentes-chat-free.svg" alt="agentes.chat" loading="lazy" decoding="async"><span class="banner-mono">AC</span>
+    <span class="banner-name">agentes.chat</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/agentes-chat/">agentes.chat — chat de equipe gratuito e self-hosted com agentes de IA, alternativa ao Slack</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 22 de dez. de 2026</div>
+  <p>Chat de equipe gratuito e self-hosted no estilo do Slack, com agentes de IA trabalhando nos mesmos canais e DMs: papel, dono, orçamento, ferramentas MCP, computador próprio, rotinas, memória e aprovações — open source (AGPL-3.0).</p>
+  <a class="btn btn-leia" href="/comparativo/agentes-chat/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F&text=agentes.chat%20%E2%80%94%20chat%20de%20equipe%20gratuito%20e%20self-hosted%20com%20agentes%20de%20IA%2C%20alternativa%20ao%20Slack" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F&text=agentes.chat%20%E2%80%94%20chat%20de%20equipe%20gratuito%20e%20self-hosted%20com%20agentes%20de%20IA%2C%20alternativa%20ao%20Slack" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=agentes.chat%20%E2%80%94%20chat%20de%20equipe%20gratuito%20e%20self-hosted%20com%20agentes%20de%20IA%2C%20alternativa%20ao%20Slack%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fagentes-chat%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
