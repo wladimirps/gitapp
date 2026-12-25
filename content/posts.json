@@ -7461,6 +7461,182 @@
    ],
    "title": "hyperbox — cliente de e-mail gratuito e open source, alternativa ao Superhuman",
    "warning": "Confira o seu provedor antes: o hyperbox suporta Gmail/Google Workspace, Outlook.com/Microsoft 365, Fastmail, iCloud, Yahoo/AOL/Zoho/GMX/Yandex (senha de app), Proton Mail só através do Proton Mail Bridge e servidores IMAP/SMTP ou JMAP genéricos — não é compatibilidade universal garantida. Não há a IA embutida do Superhuman (Auto Drafts, Ask AI): a IA aqui é o seu agente via MCP, desligado até você ligar, com a sua chave/assinatura. Há envio de dados anônimos de uso, desligável em Configurações › Geral (ou DO_NOT_TRACK=1). Projeto jovem (novembro de 2026); no macOS o app é assinado mas não notarizado e no Windows não tem certificado conhecido, então o sistema pede uma confirmação na primeira abertura."
+  },
+  {
+   "body": [
+    "O Freefall é um agente de voz e tela gratuito e open source (MIT): você fala ou digita o que quer e ele vê a sua tela e age nos seus aplicativos — clica, digita e rola — mostrando onde vai agir. No Mac (macOS 14 ou posterior, Apple silicon) é um app nativo de barra de menus com push-to-talk; Windows e Linux estão em preview, com instalador e AppImage nas releases. O diferencial é o modelo: dá para usar OpenAI, Anthropic, Google Gemini, OpenRouter, o seu plano ChatGPT ou um modelo local com Ollama ou LM Studio — você paga só o uso da sua própria API, ou nada com modelo local.",
+    "Ele tem modo em segundo plano (age dentro de um app sem mover o seu ponteiro), modo guia (explica e desenha na tela sem agir), voz ao vivo que dá para interromper falando por cima e um servidor MCP para outros agentes (Claude Code, Codex, Cursor) comandarem ele. As travas de segurança ficam no código, no seu computador: confirmação antes de enviar mensagem, apagar, comprar ou pagar, e logins, senhas, códigos e pagamentos sempre pedem confirmação. É um projeto jovem (v0.3.1 em 23/12/2026), os instaladores ainda não são assinados/notarizados e, com modelo hospedado, tela, texto ou áudio vão para o provedor escolhido — com modelo local, ficam na sua máquina. Veja o aviso abaixo.",
+    "O equivalente pago é o OpenAI Skydive, a interface de voz que opera o computador dentro do app desktop do ChatGPT (Mac e, desde 18/12/2026, Windows): ele não é vendido avulso — vem incluído nos planos ChatGPT Pro e no assento Business Premium, consumindo a cota semanal do plano (a OpenAI estima cerca de 5 horas/semana de Skydive no Pro 100, 10 no Pro 200 e 25 no Pro 500 em velocidade Default, se toda a cota fosse só para isso). Na página oficial de preços dos planos Pro, o Pro 100 custa US$ 100/mês, o Pro 200 US$ 200/mês e o Pro 500 US$ 500/mês, sem cobrança anual. Para quem quer o agente sem assinar o Pro — e podendo trocar de modelo ou rodar local — o Freefall economiza US$ 1.200 em 1 ano em relação ao Pro 100, fora o custo eventual da sua própria API."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-24",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/walidboulanouar/freefall/releases",
+    "features": [
+     "Você fala ou digita e ele vê a tela, clica, digita e rola nos seus apps",
+     "Qualquer modelo: OpenAI, Anthropic, Gemini, OpenRouter, plano ChatGPT ou local (Ollama/LM Studio)",
+     "Mac nativo (macOS 14+, Apple silicon); Windows e Linux em preview",
+     "Modo em segundo plano sem mover o ponteiro, modo guia e voz interrompível",
+     "Confirmação no código antes de enviar, apagar, comprar, pagar ou digitar senha",
+     "Gratuito e open source (MIT); sem telemetria, você paga só a sua API (ou nada, local)"
+    ],
+    "github": "https://github.com/walidboulanouar/freefall",
+    "license": "MIT",
+    "name": "Freefall",
+    "short": "FF"
+   },
+   "howto": [
+    "Baixe o Freefall nas releases oficiais do GitHub: DMG para Mac (macOS 14 ou posterior, Apple silicon), instalador MSI para Windows (preview) ou AppImage para Linux x86_64 (preview) — e confira o arquivo contra o SHA256SUMS da release.",
+    "Na primeira abertura, conceda as permissões de tela e acessibilidade que o sistema pedir; no Mac, como o app ainda não é notarizado, pode ser preciso autorizar em Ajustes do Sistema > Privacidade e Segurança.",
+    "Escolha o modelo: entre com o seu plano ChatGPT, informe a chave da sua API (OpenAI, Anthropic, Gemini ou OpenRouter) ou aponte para um modelo local no Ollama/LM Studio.",
+    "Segure o atalho de falar (ou digite o pedido), diga a tarefa e acompanhe as ações na tela; Esc duas vezes para tudo na hora. Comece por tarefas simples e confira as confirmações antes de enviar, apagar ou pagar."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#10A37F",
+    "features": [
+     "Agente de voz e texto dentro do app desktop do ChatGPT (Mac e Windows)",
+     "Vê a tela ao vivo, clica, digita e navega nos seus aplicativos",
+     "Desenha anotações sobre a tela para explicar o que está fazendo",
+     "Cota estimada: ~5 h/semana no Pro 100, ~10 h no Pro 200, ~25 h no Pro 500 (Default)",
+     "Velocidade Fastest só no Pro 500; créditos extras quando a cota acaba",
+     "Só com modelo da OpenAI; Pro fora do Espaço Econômico Europeu, Reino Unido e Suíça"
+    ],
+    "name": "OpenAI Skydive",
+    "price": "Sem preço avulso: incluído no ChatGPT Pro 100 (US$ 100/mês), Pro 200 (US$ 200/mês) e Pro 500 (US$ 500/mês) e no assento Business Premium, consumindo a cota semanal do plano (páginas oficiais da OpenAI; Pro é só mensal, sem plano anual)",
+    "savings": "US$ 1.200/ano (vs. ChatGPT Pro 100, o plano mais barato com Skydive)",
+    "short": "SK",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   "short": "Freefall vs Skydive",
+   "slug": "freefall",
+   "stars": "~42.726",
+   "summary": "Agente gratuito e open source (MIT) para Mac, Windows e Linux (preview): você fala ou digita e ele vê a tela, clica, digita e rola nos seus apps, com o modelo que você escolher — OpenAI, Anthropic, Gemini, OpenRouter, seu plano ChatGPT ou um modelo local — sem assinatura do agente.",
+   "tags": [
+    "produtividade",
+    "sistemas-operacionais"
+   ],
+   "title": "Freefall — agente de voz e tela gratuito e open source, alternativa ao OpenAI Skydive",
+   "warning": "Projeto jovem e em evolução rápida (v0.3.1 em 23/12/2026): Windows e Linux são preview e os instaladores ainda não têm assinatura/notarização, então Mac e Windows pedem uma confirmação na primeira abertura — baixe só das releases oficiais e confira o SHA256SUMS. No Mac exige macOS 14 ou posterior em Apple silicon (Intel não é suportado). Com modelo hospedado, quadros da tela, texto e áudio são enviados ao provedor que você escolher (o Freefall diz quais serviços recebem o quê e permite limitar a captura a um app); para nada sair da máquina, use modelo local. Um agente que clica por você merece supervisão: mantenha as confirmações ligadas, principalmente em e-mail, banco e compras."
+  },
+  {
+   "body": [
+    "O f*ck_data_brokers é uma ferramenta gratuita e open source (MIT) que faz os data brokers apagarem você: ela pega a lista de brokers registrados (1.019 na lista atual, segundo o site oficial), escreve para cada um uma carta legal de exclusão e opt-out no seu nome citando a lei de onde você mora — o Brasil está entre os lugares com lei local citada — e envia da sua própria caixa de e-mail, ou entrega as cartas prontas para você enviar. Depois ela ajuda a ler as respostas (\"apagado\", \"sem registros\", \"mande seu documento\", \"use nosso formulário\"), cobra quem fica em silêncio e repete o ciclo meses depois, porque broker recolhe tudo de novo.",
+    "É um arquivo Python sem dependências que roda no seu computador e guarda os seus dados só nele: precisa de Python 3.8 ou posterior e de um e-mail (um gratuito serve; o README sugere um endereço separado só para isso). Também funciona como servidor MCP, para um assistente de IA fazer a parte chata por você. A contrapartida é o trabalho ser seu: você revisa e envia as cartas, lida com formulários e CAPTCHAs que exigem você, e a ferramenta não prova que o broker apagou de verdade — ela registra o que foi enviado e respondido. Veja o aviso abaixo.",
+    "O equivalente pago é o Incogni, o serviço que faz as remoções no piloto automático: na página oficial de preços, o plano Standard custa US$ 7,99/mês no anual (US$ 95,88 cobrados por ano; US$ 15,98/mês no mensal), cobrindo 420+ data brokers com remoções recorrentes e acompanhamento no app, e o Unlimited sai por US$ 179,88/ano com remoções personalizadas ilimitadas — há promoção de primeiro ano na página oficial (Standard US$ 86,29) e garantia de 30 dias. Atenção: a página oficial lista os países atendidos (EUA, Reino Unido, União Europeia, Canadá e outros) e o Brasil não está entre eles. Para quem topa rodar a ferramenta e enviar as próprias cartas, o f*ck_data_brokers economiza US$ 95,88 em 1 ano em relação ao Standard anual."
+   ],
+   "category": "Segurança",
+   "category_slug": "seguranca",
+   "date": "2026-12-24",
+   "featured": false,
+   "free": {
+    "download": "https://pypi.org/project/fuck-data-brokers/",
+    "features": [
+     "Cartas legais de exclusão e opt-out para 1.019 data brokers da lista atual",
+     "Cita a lei de onde você mora — o Brasil está entre os lugares cobertos",
+     "Um arquivo Python sem dependências; roda no seu computador, dados só nele",
+     "Envia da sua própria caixa de e-mail ou entrega as cartas prontas",
+     "Lê as respostas com você, cobra quem silencia e repete o ciclo depois",
+     "Nunca envia seu endereço, data de nascimento ou documento; gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/gary23w/f-ck_data_brokers",
+    "license": "MIT",
+    "name": "f*ck_data_brokers",
+    "short": "DB"
+   },
+   "howto": [
+    "Instale com Python 3.8 ou posterior: pelo PyPI (pip install fuck-data-brokers) ou baixando o ZIP do GitHub (botão Code > Download ZIP), descompactando e rodando o arquivo Python no terminal.",
+    "No menu, cadastre seus dados básicos (nome, e-mail e onde você mora — é isso que define a lei citada nas cartas) e baixe a lista de data brokers.",
+    "Gere as cartas de exclusão, revise e envie da sua própria caixa de e-mail (vale usar um endereço separado só para os brokers) ou use a página de envio que a ferramenta monta.",
+    "Quando um broker responder, cole a resposta na ferramenta para ela indicar o próximo passo; rode o modo automático de tempos em tempos para cobrar silêncios e repetir o ciclo."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#6C3CE9",
+    "features": [
+     "Remoção automática de 420+ data brokers, sem você escrever carta nenhuma",
+     "Até 3 e-mails, 3 endereços e 3 telefones por pessoa no Standard",
+     "Remoções recorrentes: reescaneia e repete os pedidos ao longo do ano",
+     "Acompanhamento e relatórios de progresso no app (iOS e Android)",
+     "Unlimited: remoções personalizadas ilimitadas, scanner de exposição e suporte ao vivo",
+     "Garantia de reembolso de 30 dias; países atendidos listados não incluem o Brasil"
+    ],
+    "name": "Incogni",
+    "price": "Standard US$ 7,99/mês no anual (US$ 95,88/ano) ou US$ 15,98/mês no mensal; Unlimited US$ 179,88/ano; Family US$ 191,88/ano (até 5 pessoas) — página oficial do Incogni, com promoção de primeiro ano (Standard US$ 86,29) e garantia de 30 dias; países atendidos listados não incluem o Brasil",
+    "savings": "US$ 95,88/ano (vs. Incogni Standard anual)",
+    "short": "IN",
+    "url": "https://incogni.com/pricing?coupon=HDAY26"
+   },
+   "short": "f*ck_data_brokers vs Incogni",
+   "slug": "f-ck-data-brokers",
+   "stars": "~11.716",
+   "summary": "Ferramenta gratuita e open source (MIT) em Python, um arquivo sem dependências, que monta cartas legais de opt-out e exclusão para centenas de data brokers, envia da sua própria caixa de e-mail e acompanha as respostas — inclusive citando a lei do Brasil.",
+   "tags": [
+    "seguranca"
+   ],
+   "title": "f*ck_data_brokers — pedidos de exclusão a data brokers gratuitos e open source, alternativa ao Incogni",
+   "warning": "Aqui quem envia é você: a ferramenta prepara e acompanha, mas as cartas saem no seu nome e sob sua responsabilidade — revise antes de enviar. Ela não escaneia os sites dos brokers para achar seu cadastro, não resolve formulários nem CAPTCHAs por você e não prova que a exclusão aconteceu; registra envios e respostas. Ao escrever para um broker, você revela nome e e-mail a uma empresa que talvez ainda não tivesse você — a ferramenta avisa disso e nunca manda endereço, nascimento ou documento, mas pese o custo-benefício broker a broker. E confira o país: o Incogni, o pago comparado, não lista o Brasil entre os países atendidos na página oficial."
+  },
+  {
+   "body": [
+    "O RustyRAR é um gerenciador de arquivos compactados gratuito e open source (MIT), escrito em Rust, para Windows e Linux: ele navega, extrai, testa e cria ZIP, 7Z, TAR, TAR.GZ, TAR.ZST, GZ e ZST, e extrai RAR (inclusive com senha). Criar ZIP e 7Z com senha usa criptografia AES-256, e a extração tem proteção contra Zip-Slip, sanitizando caminhos maliciosos. No Windows ele entra no menu de botão direito do Explorer — abrir, extrair aqui, extrair para pasta e compactar — com uma caixinha de progresso compacta com tempo decorrido, ETA, velocidade, pausar/retomar e cancelar, sem abrir a janela inteira.",
+    "A janela principal tem prévia rápida do conteúdo (texto, código, imagens) sem extrair, arrastar e soltar nos dois sentidos, temas claro e escuro, uma CLI com o mesmo motor para scripts e atualização embutida pelas releases do GitHub. Roda offline, sem conta, anúncios ou telemetria — só acessa a rede para checar atualização. A limitação clássica continua: criar arquivo .rar é formato proprietário, então o RustyRAR só cria RAR chamando o Rar.exe de um WinRAR que você já tenha; para criar com senha, use ZIP ou 7Z. É um projeto bem jovem (repositório criado em 20/12/2026, releases quase diárias), então espere arestas. Veja o aviso abaixo.",
+    "O equivalente pago é o WinRAR, o compactador clássico do Windows e dono do formato RAR: a licença de um usuário custa US$ 29 em pagamento único (sem impostos), é perpétua e sem assinatura, com teste gratuito de 40 dias — depois disso, a licença exige a compra para continuar usando. Em volume o preço por licença cai (US$ 21 para 2 a 9 usuários, e menos em quantidades maiores). Para abrir, extrair e criar ZIP/7Z/TAR com menu no Explorer e sem tela de cobrança, o RustyRAR economiza os US$ 29 da licença no primeiro ano — e nos seguintes também, já que não há assinatura de nenhum dos lados; o que ele não substitui é criar .rar do zero sem o WinRAR."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-24",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Sujalx77/Rustyrar/releases",
+    "features": [
+     "Navega, extrai, testa e cria ZIP, 7Z, TAR, GZ e ZST; extrai RAR com ou sem senha",
+     "Senha AES-256 ao criar ZIP e 7Z; proteção Zip-Slip na extração",
+     "Menu de botão direito no Explorer com caixinha de progresso, pausar e cancelar",
+     "Prévia rápida de texto, código e imagens dentro do arquivo, sem extrair",
+     "Janela desktop e CLI com o mesmo motor em Rust; temas claro e escuro",
+     "Offline, sem conta, anúncios ou telemetria; gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/Sujalx77/Rustyrar",
+    "license": "MIT",
+    "name": "RustyRAR",
+    "short": "RR"
+   },
+   "howto": [
+    "Baixe o RustyRAR só das releases oficiais do GitHub: no Windows x64, o instalador recomendado (instala por usuário, sem pedir administrador) ou o pacote portátil; confira o SHA-256 publicado na release.",
+    "Instale marcando a integração com o Explorer se quiser os comandos de botão direito (abrir, extrair aqui, extrair para pasta, compactar).",
+    "Abra um arquivo compactado para navegar e pré-visualizar o conteúdo, ou clique com o botão direito num .zip/.rar/.7z e escolha Extrair aqui; para compactar, selecione arquivos ou pastas e use Compactar com RustyRAR.",
+    "Para criar com senha, escolha ZIP ou 7Z e defina a senha AES-256; guarde a senha em local seguro, porque sem ela o arquivo não abre."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#7B2D8B",
+    "features": [
+     "Cria e extrai RAR (formato próprio) e ZIP; extrai 7Z, TAR, GZ e outros formatos",
+     "Registro de recuperação para reparar arquivos RAR danificados e arquivos divididos em volumes",
+     "Senha e criptografia AES-256, integração completa com o Explorer do Windows",
+     "Licença perpétua em pagamento único, sem assinatura; manutenção de upgrades à parte",
+     "Teste gratuito de 40 dias; depois, a licença exige a compra para continuar usando",
+     "Preço por licença cai em volume para empresas (US$ 21 de 2 a 9 usuários)"
+    ],
+    "name": "WinRAR",
+    "price": "Licença de 1 usuário US$ 29 em pagamento único (sem impostos), perpétua e sem assinatura; 2 a 9 usuários US$ 21 por licença, caindo em volume; teste gratuito de 40 dias (loja oficial do WinRAR/RARLAB — a loja bloqueou a leitura direta nesta verificação, valor conferido em leituras de dezembro/2026 da loja oficial)",
+    "savings": "US$ 29 no primeiro ano (licença única do WinRAR; sem assinatura nos anos seguintes)",
+    "short": "WR",
+    "url": "https://www.win-rar.com/faq0.html?&L=0"
+   },
+   "short": "RustyRAR vs WinRAR",
+   "slug": "rustyrar",
+   "stars": "~819",
+   "summary": "Gerenciador de arquivos compactados gratuito e open source (MIT) em Rust para Windows e Linux: ZIP, RAR, 7Z, TAR e ZST, senha AES-256, menu de botão direito no Explorer, prévia do conteúdo e zero anúncios ou telemetria.",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR",
+   "warning": "Projeto muito jovem (repositório criado em 20/12/2026, com releases quase diárias e correções rápidas — uma versão recente chegou a não abrir em alguns PCs por uma DLL faltando, corrigido na release seguinte): baixe só das releases oficiais do GitHub, confira o SHA-256 e mantenha outro compactador instalado enquanto testa. Criar .rar continua sendo do WinRAR: o RustyRAR extrai RAR, mas só cria RAR chamando o Rar.exe de um WinRAR que você já tenha — para criar, prefira ZIP ou 7Z. E senha esquecida é arquivo perdido: o AES-256 não tem porta dos fundos."
   }
  ],
  "site": {

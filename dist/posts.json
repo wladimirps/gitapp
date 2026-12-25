@@ -1,5 +1,32 @@
 [
   {
+    "slug": "rustyrar",
+    "title": "RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR",
+    "short": "RustyRAR vs WinRAR",
+    "category": "Utilitários",
+    "free": "RustyRAR",
+    "paid": "WinRAR",
+    "url": "/comparativo/rustyrar/"
+  },
+  {
+    "slug": "freefall",
+    "title": "Freefall — agente de voz e tela gratuito e open source, alternativa ao OpenAI Skydive",
+    "short": "Freefall vs Skydive",
+    "category": "Produtividade",
+    "free": "Freefall",
+    "paid": "OpenAI Skydive",
+    "url": "/comparativo/freefall/"
+  },
+  {
+    "slug": "f-ck-data-brokers",
+    "title": "f*ck_data_brokers — pedidos de exclusão a data brokers gratuitos e open source, alternativa ao Incogni",
+    "short": "f*ck_data_brokers vs Incogni",
+    "category": "Segurança",
+    "free": "f*ck_data_brokers",
+    "paid": "Incogni",
+    "url": "/comparativo/f-ck-data-brokers/"
+  },
+  {
     "slug": "quiet-md",
     "title": "Quiet — notas locais gratuitas e open source, alternativa ao Notion",
     "short": "Quiet vs Notion",
