@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR — GitApp</title>
+<meta name="description" content="Gerenciador de arquivos compactados gratuito e open source (MIT) em Rust para Windows e Linux: ZIP, RAR, 7Z, TAR e ZST, senha AES-256, menu de botão direito no Explorer, prévia do conteúdo e zero anúncios ou telemetria.">
+<meta property="og:title" content="RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR — GitApp">
+<meta property="og:description" content="Gerenciador de arquivos compactados gratuito e open source (MIT) em Rust para Windows e Linux: ZIP, RAR, 7Z, TAR e ZST, senha AES-256, menu de botão direito no Explorer, prévia do conteúdo e zero anúncios ou telemetria.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/rustyrar-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/rustyrar-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Utilitários</span>
+<h1>RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR</h1>
+<p class="lede">Gerenciador de arquivos compactados gratuito e open source (MIT) em Rust para Windows e Linux: ZIP, RAR, 7Z, TAR e ZST, senha AES-256, menu de botão direito no Explorer, prévia do conteúdo e zero anúncios ou telemetria.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-24 · Linguagem: Rust · <a href="https://github.com/Sujalx77/Rustyrar" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyrar-paid.svg" alt="WinRAR" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>WinRAR</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Cria e extrai RAR (formato próprio) e ZIP; extrai 7Z, TAR, GZ e outros formatos</li><li>Registro de recuperação para reparar arquivos RAR danificados e arquivos divididos em volumes</li><li>Senha e criptografia AES-256, integração completa com o Explorer do Windows</li><li>Licença perpétua em pagamento único, sem assinatura; manutenção de upgrades à parte</li><li>Teste gratuito de 40 dias; depois, a licença exige a compra para continuar usando</li><li>Preço por licença cai em volume para empresas (US$ 21 de 2 a 9 usuários)</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Licença de 1 usuário US$ 29 em pagamento único (sem impostos), perpétua e sem assinatura; 2 a 9 usuários US$ 21 por licença, caindo em volume; teste gratuito de 40 dias (loja oficial do WinRAR/RARLAB — a loja bloqueou a leitura direta nesta verificação, valor conferido em leituras de dezembro/2026 da loja oficial)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.win-rar.com/faq0.html?&amp;L=0" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyrar-free.svg" alt="RustyRAR" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>RustyRAR</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Navega, extrai, testa e cria ZIP, 7Z, TAR, GZ e ZST; extrai RAR com ou sem senha</li><li>Senha AES-256 ao criar ZIP e 7Z; proteção Zip-Slip na extração</li><li>Menu de botão direito no Explorer com caixinha de progresso, pausar e cancelar</li><li>Prévia rápida de texto, código e imagens dentro do arquivo, sem extrair</li><li>Janela desktop e CLI com o mesmo motor em Rust; temas claro e escuro</li><li>Offline, sem conta, anúncios ou telemetria; gratuito e open source (MIT)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/Sujalx77/Rustyrar/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/Sujalx77/Rustyrar" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Licença de 1 usuário US$ 29 em pagamento único (sem impostos), perpétua e sem assinatura; 2 a 9 usuários US$ 21 por licença, caindo em volume; teste gratuito de 40 dias (loja oficial do WinRAR/RARLAB — a loja bloqueou a leitura direta nesta verificação, valor conferido em leituras de dezembro/2026 da loja oficial)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 29 no primeiro ano (licença única do WinRAR; sem assinatura nos anos seguintes)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~819</div></div>
+</div>
+<div class="prose">
+<p>O RustyRAR é um gerenciador de arquivos compactados gratuito e open source (MIT), escrito em Rust, para Windows e Linux: ele navega, extrai, testa e cria ZIP, 7Z, TAR, TAR.GZ, TAR.ZST, GZ e ZST, e extrai RAR (inclusive com senha). Criar ZIP e 7Z com senha usa criptografia AES-256, e a extração tem proteção contra Zip-Slip, sanitizando caminhos maliciosos. No Windows ele entra no menu de botão direito do Explorer — abrir, extrair aqui, extrair para pasta e compactar — com uma caixinha de progresso compacta com tempo decorrido, ETA, velocidade, pausar/retomar e cancelar, sem abrir a janela inteira.</p><p>A janela principal tem prévia rápida do conteúdo (texto, código, imagens) sem extrair, arrastar e soltar nos dois sentidos, temas claro e escuro, uma CLI com o mesmo motor para scripts e atualização embutida pelas releases do GitHub. Roda offline, sem conta, anúncios ou telemetria — só acessa a rede para checar atualização. A limitação clássica continua: criar arquivo .rar é formato proprietário, então o RustyRAR só cria RAR chamando o Rar.exe de um WinRAR que você já tenha; para criar com senha, use ZIP ou 7Z. É um projeto bem jovem (repositório criado em 20/12/2026, releases quase diárias), então espere arestas. Veja o aviso abaixo.</p><p>O equivalente pago é o WinRAR, o compactador clássico do Windows e dono do formato RAR: a licença de um usuário custa US$ 29 em pagamento único (sem impostos), é perpétua e sem assinatura, com teste gratuito de 40 dias — depois disso, a licença exige a compra para continuar usando. Em volume o preço por licença cai (US$ 21 para 2 a 9 usuários, e menos em quantidades maiores). Para abrir, extrair e criar ZIP/7Z/TAR com menu no Explorer e sem tela de cobrança, o RustyRAR economiza os US$ 29 da licença no primeiro ano — e nos seguintes também, já que não há assinatura de nenhum dos lados; o que ele não substitui é criar .rar do zero sem o WinRAR.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>RustyRAR <span class="free-col">(grátis)</span></th><th>WinRAR (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Licença de 1 usuário US$ 29 em pagamento único (sem impostos), perpétua e sem assinatura; 2 a 9 usuários US$ 21 por licença, caindo em volume; teste gratuito de 40 dias (loja oficial do WinRAR/RARLAB — a loja bloqueou a leitura direta nesta verificação, valor conferido em leituras de dezembro/2026 da loja oficial)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Licença de 1 usuário US$ 29 em pagamento único (sem impostos), perpétua e sem assinatura; 2 a 9 usuários US$ 21 por licença, caindo em volume; teste gratuito de 40 dias (loja oficial do WinRAR/RARLAB — a loja bloqueou a leitura direta nesta verificação, valor conferido em leituras de dezembro/2026 da loja oficial)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 29 no primeiro ano (licença única do WinRAR; sem assinatura nos anos seguintes)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Projeto muito jovem (repositório criado em 20/12/2026, com releases quase diárias e correções rápidas — uma versão recente chegou a não abrir em alguns PCs por uma DLL faltando, corrigido na release seguinte): baixe só das releases oficiais do GitHub, confira o SHA-256 e mantenha outro compactador instalado enquanto testa. Criar .rar continua sendo do WinRAR: o RustyRAR extrai RAR, mas só cria RAR chamando o Rar.exe de um WinRAR que você já tenha — para criar, prefira ZIP ou 7Z. E senha esquecida é arquivo perdido: o AES-256 não tem porta dos fundos.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o RustyRAR só das releases oficiais do GitHub: no Windows x64, o instalador recomendado (instala por usuário, sem pedir administrador) ou o pacote portátil; confira o SHA-256 publicado na release.</li><li>Instale marcando a integração com o Explorer se quiser os comandos de botão direito (abrir, extrair aqui, extrair para pasta, compactar).</li><li>Abra um arquivo compactado para navegar e pré-visualizar o conteúdo, ou clique com o botão direito num .zip/.rar/.7z e escolha Extrair aqui; para compactar, selecione arquivos ou pastas e use Compactar com RustyRAR.</li><li>Para criar com senha, escolha ZIP ou 7Z e defina a senha AES-256; guarde a senha em local seguro, porque sem ela o arquivo não abre.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/Sujalx77/Rustyrar/releases" target="_blank" rel="noopener">⬇ Baixar RustyRAR grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/Sujalx77/Rustyrar" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.win-rar.com/faq0.html?&amp;L=0" target="_blank" rel="noopener">Ver WinRAR ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F&text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F&text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart homelab-diagram vs Lucidchart homelab-diagram Lucidchart Utilitários">
+
+<a class="banner" href="/comparativo/homelab-diagram/" aria-label="homelab-diagram vs Lucidchart">
+  <span class="banner-side banner-paid has-img" style="background:#F26522">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-paid.svg" alt="Lucidchart" loading="lazy" decoding="async"><span class="banner-mono">LU</span>
+    <span class="banner-name">Lucidchart</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-free.svg" alt="homelab-diagram" loading="lazy" decoding="async"><span class="banner-mono">HD</span>
+    <span class="banner-name">homelab-diagram</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/homelab-diagram/">homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 23 de dez. de 2026</div>
+  <p>Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/homelab-diagram/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus RustyFiles vs Directory Opus RustyFiles Directory Opus Utilitários">
+
+<a class="banner" href="/comparativo/rustyfiles/" aria-label="RustyFiles vs Directory Opus">
+  <span class="banner-side banner-paid has-img" style="background:#2F5597">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-paid.svg" alt="Directory Opus" loading="lazy" decoding="async"><span class="banner-mono">DO</span>
+    <span class="banner-name">Directory Opus</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-free.svg" alt="RustyFiles" loading="lazy" decoding="async"><span class="banner-mono">RF</span>
+    <span class="banner-name">RustyFiles</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rustyfiles/">RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 21 de dez. de 2026</div>
+  <p>Gerenciador de arquivos gratuito e rápido para Windows e macOS, em Rust: abas, painéis duplos, compactados abertos como pastas e prévia com a barra de espaço, prometendo nunca travar nem em pastas com 100 mil arquivos — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/rustyfiles/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences PecoFence vs Stardock Fences PecoFence Stardock Fences Utilitários">
+
+<a class="banner" href="/comparativo/pecofence/" aria-label="PecoFence vs Stardock Fences">
+  <span class="banner-side banner-paid has-img" style="background:#1B4F9C">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/pecofence-paid.svg" alt="Stardock Fences" loading="lazy" decoding="async"><span class="banner-mono">FE</span>
+    <span class="banner-name">Stardock Fences</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/pecofence-free.svg" alt="PecoFence" loading="lazy" decoding="async"><span class="banner-mono">PF</span>
+    <span class="banner-name">PecoFence</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/pecofence/">PecoFence — organizador de área de trabalho gratuito para Windows, alternativa ao Stardock Fences</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 21 de dez. de 2026</div>
+  <p>Organizador de área de trabalho gratuito para Windows 11 e 10: painéis de vidro para ícones e arquivos, pastas ao vivo, abas por projeto, regras automáticas e Peek com busca — leve, portátil, em português brasileiro e open source (Apache-2.0).</p>
+  <a class="btn btn-leia" href="/comparativo/pecofence/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F&text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F&text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=PecoFence%20%E2%80%94%20organizador%20de%20%C3%A1rea%20de%20trabalho%20gratuito%20para%20Windows%2C%20alternativa%20ao%20Stardock%20Fences%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpecofence%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
