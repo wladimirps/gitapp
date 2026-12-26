@@ -7637,6 +7637,181 @@
    ],
    "title": "RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR",
    "warning": "Projeto muito jovem (repositório criado em 20/12/2026, com releases quase diárias e correções rápidas — uma versão recente chegou a não abrir em alguns PCs por uma DLL faltando, corrigido na release seguinte): baixe só das releases oficiais do GitHub, confira o SHA-256 e mantenha outro compactador instalado enquanto testa. Criar .rar continua sendo do WinRAR: o RustyRAR extrai RAR, mas só cria RAR chamando o Rar.exe de um WinRAR que você já tenha — para criar, prefira ZIP ou 7Z. E senha esquecida é arquivo perdido: o AES-256 não tem porta dos fundos."
+  },
+  {
+   "body": [
+    "O Alma é um harness de agentes de IA gratuito e open source (MIT) e, ao mesmo tempo, o cliente gráfico do herdr, o runtime onde agentes de código vivem no terminal. Ele roda em macOS, Windows e Linux, com apps de iPhone (TestFlight) e Android (APK) em beta público: cada agente Claude Code, Codex ou pi aparece como uma conversa limpa, os que estão esperando uma pergunta ou permissão sobem para o topo (com push no celular) e você responde com um toque — escolher uma opção, aprovar um comando, enfileirar a próxima mensagem ou enviar arquivos e fotos. O terminal de verdade continua a um clique, e dá para iniciar novos agentes e workspaces pelo próprio Alma.",
+    "Sem o herdr, o Alma também funciona sozinho: agente próprio com OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou qualquer API compatível (troca de modelo no meio da conversa), skills, servidores MCP, navegador embutido que ele dirige e você assiste, artefatos vivos dentro da conversa e memória local que você pode ler, editar ou apagar. As conversas ficam num banco de dados na sua máquina e as suas chaves falam direto com os provedores. Pelo celular pareado, além dos agentes, você vê e controla a tela inteira do computador (Remote Screen), com conexão criptografada de ponta a ponta pelo relay do Alma ou direto no mesmo Wi-Fi. O ponto de atenção: o app é grátis, mas os modelos não são — você usa as suas próprias chaves e assinaturas (Claude Code, Codex, APIs), e paga esse uso aos provedores.",
+    "O equivalente pago é o Cursor — que desde 30/11/2026 virou o Grok Build, vendido dentro da The X Subscription: Plus a US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium a US$ 30/mês (US$ 300/ano), o plano comparável ao antigo Pro de US$ 20, com agentes na nuvem e modelos de terceiros cobrados à parte pelo preço de API. O Cursor é um editor de código completo, com IDE, autocomplete e agentes integrados; o Alma não é um editor — é a camada para comandar vários agentes (inclusive os que você já paga) de qualquer tela. Para quem já tem Claude Code ou Codex e quer acompanhar e responder os agentes do celular sem assinar outro editor, o Alma economiza os US$ 300/ano do Premium, sem contar o que você já gasta com os seus modelos. Veja o aviso abaixo."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-25",
+   "featured": false,
+   "free": {
+    "download": "https://alma.now",
+    "features": [
+     "Agentes Claude Code, Codex e pi como chats, com quem precisa de você no topo",
+     "Responder, aprovar comandos e enviar arquivos do computador ou do celular",
+     "Agente próprio com OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter e APIs compatíveis",
+     "Skills, servidores MCP, navegador embutido, artefatos e memória local editável",
+     "Remote Screen: ver e controlar a tela do computador pelo iPhone ou Android",
+     "macOS, Windows e Linux; iPhone e Android em beta; gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/yetone/alma",
+    "license": "MIT",
+    "name": "Alma",
+    "short": "AL"
+   },
+   "howto": [
+    "Baixe o Alma só do site oficial alma.now: instaladores para macOS, Windows e Linux, APK para Android e beta do iPhone pelo TestFlight. Não precisa compilar nada.",
+    "Se você já usa o herdr, abra o Alma no computador: ele encontra o servidor local sozinho e mostra seus agentes Claude Code, Codex e pi como conversas.",
+    "Para usar o agente próprio, conecte suas chaves (OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou API compatível) e, se quiser, adicione skills e servidores MCP.",
+    "No celular, instale o app beta e escaneie o código de pareamento exibido no Alma do computador para receber avisos e responder os agentes de qualquer lugar."
+   ],
+   "language": "Go",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Editor de código completo com agentes de IA integrados (hoje Grok Build)",
+     "Agentes na nuvem, automações e revisão de código (Bugbot) nos planos Premium ou acima",
+     "Modelos próprios incluídos na assinatura; modelos de terceiros pelo preço de API",
+     "Autocomplete, diffs e checkpoints dentro do próprio editor",
+     "Apps para desktop, web e celular, com handoff entre local e nuvem",
+     "Assinatura mensal ou anual; plano gratuito limitado para testar"
+    ],
+    "name": "Cursor",
+    "price": "The X Subscription: Plus US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium US$ 30/mês (US$ 300/ano, comparável ao antigo Pro de US$ 20; modelos de terceiros cobrados à parte pelo preço de API); Super US$ 100/mês e Ultra US$ 200/mês. Desde 30/11/2026 o Cursor é o Grok Build (página e fórum oficiais do Cursor/Grok, verificados em 25/12/2026)",
+    "savings": "US$ 300/ano (Premium no plano anual), sem contar o custo dos seus próprios modelos e chaves no Alma",
+    "short": "CU",
+    "url": "https://grok.com/news/cursor-is-now-grok-build"
+   },
+   "short": "Alma vs Cursor",
+   "slug": "alma",
+   "stars": "~4.880",
+   "summary": "Harness de agentes de IA gratuito e open source (MIT) e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android: mostra agentes Claude Code, Codex e pi como chats, avisa qual precisa de você e deixa responder do computador ou do celular, com agente próprio, skills, MCP e navegador embutido.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor",
+   "warning": "Projeto muito jovem no GitHub (repositório criado em 24/12/2026, ainda sem releases no GitHub — os instaladores ficam no alma.now) e apps móveis em beta público: baixe só do site oficial e espere arestas. O Alma é gratuito, mas os modelos não: você usa suas próprias chaves e assinaturas e paga esse uso aos provedores. Ele também não substitui um editor de código como o Cursor — é a camada para comandar agentes; para editar arquivos, continue com seu editor. E como o Alma pode aprovar comandos e controlar a tela do computador pelo celular, pareie só aparelhos seus e revise o que o agente vai executar antes de aprovar."
+  },
+  {
+   "body": [
+    "O Smooth é um shell gratuito e open source (GPL-3.0), escrito em Rust, que toma o lugar da barra de tarefas, do menu Iniciar, do Alt+Tab e das configurações rápidas do Windows 11. É um único programa nativo de 3,6 MB, desenhado pelo compositor do próprio Windows — sem motor de navegador, sem serviço em segundo plano e sem conta. A barra flutuante é feita de ilhas de vidro (apps, data e clima, memória, processador, discos, rede, limites de planos de IA, atividade no GitHub, tempo de tela, papel de parede) que você arrasta para reordenar, aparece em todas as telas, embaixo ou em cima, e pode se esconder sozinha. As cores acompanham o papel de parede, com tema claro e escuro.",
+    "No meio, uma pílula mostra o que importa agora — música com onda sonora ao vivo, timer, próximo evento, notificação, volume, microfone ou câmera em uso, código de login para copiar — e um clique abre o painel inicial: player, área de itens copiados e arquivos soltos, lista de tarefas, notificações e calendário (digitar “dentista amanhã às 15h” já cria o evento). O Win+V abre o histórico da área de transferência com textos, links, cores, arquivos e imagens visíveis, com busca; capturas de tela voam para a pílula e podem ser arrastadas para um chat ou pasta, ou anotadas. Start e busca abrem com a tecla Windows (apps, jogos da Steam, configurações, arquivos, contas e web), o Alt+Tab mostra janelas ao vivo com filtro por texto, e as configurações rápidas reúnem Wi-Fi, Bluetooth, volume por app, brilho, energia, seletor de cores e os ícones da bandeja. Sem telemetria: a rede só é usada para checar atualização no GitHub (dá para desligar) e para o que você ligar, como clima e calendário.",
+    "O equivalente pago é o Stardock Start11 v3, o clássico substituto do menu Iniciar e da barra de tarefas para Windows 10 e 11: US$ 10/ano no plano anual ou US$ 20 na licença permanente da v3, cada um com 5 ativações, widgets no menu Iniciar, barra em ilhas, grupos de apps e galeria de estilos — com suporte da empresa e interface em português do Brasil. O Smooth vai além na proposta (troca também Alt+Tab, configurações rápidas e área de transferência) e economiza os US$ 10/ano do plano anual, ou os US$ 20 da licença permanente, mas é um projeto bem no começo: versão 0.5, testado em uma única build do Windows, sem interface em português (inglês e polonês) e sem suporte comercial. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-25",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/fursonek/smooth/releases",
+    "features": [
+     "Substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas do Windows 11",
+     "Barra flutuante de vidro com ilhas arrastáveis: apps, clima, CPU, memória, discos e rede",
+     "Pílula central com música, timer, notificações e painel inicial com tarefas e calendário",
+     "Histórico da área de transferência com imagens no Win+V e capturas que voam para a pílula",
+     "Um único executável em Rust (3,6 MB), sem conta, anúncios ou telemetria",
+     "Gratuito e open source (GPL-3.0); interface em inglês e polonês"
+    ],
+    "github": "https://github.com/fursonek/smooth",
+    "license": "GPL-3.0",
+    "name": "Smooth",
+    "short": "SM"
+   },
+   "howto": [
+    "Baixe o smooth.exe só da página oficial de releases no GitHub. É um arquivo único; como não é assinado, o Windows pode avisar na primeira execução.",
+    "Teste sem compromisso: rode smooth.exe --try para abrir o Smooth ao lado da barra de tarefas normal, sem tomar nenhuma tecla e sem mudar nada.",
+    "Para usar de verdade, rode smooth.exe; com smooth.exe --install ele se copia para os seus programas e cria atalho. Precisa de Windows 11 x64.",
+    "Se algo der errado, smooth --restore traz a barra de tarefas de volta; --quit encerra e --uninstall remove. As configurações ficam em %LOCALAPPDATA%\\Smooth."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#1B4F9C",
+    "features": [
+     "Menu Iniciar personalizável com vários estilos, seções, abas e widgets",
+     "Barra de tarefas em ilhas arredondadas, grupos de apps e espaços de trabalho",
+     "Busca própria sem anúncios, com integração ao Everything",
+     "Galeria de estilos da Stardock e da comunidade, com compartilhamento de layouts",
+     "Windows 10 e 11, interface em português do Brasil e suporte da empresa",
+     "Licença anual ou permanente, 5 ativações; teste gratuito disponível"
+    ],
+    "name": "Stardock Start11",
+    "price": "Start11 v3: US$ 10/ano no plano anual (suporta v2 e v3) ou US$ 20 na licença permanente da v3, cada um com 5 ativações simultâneas, Windows 10/11 e interface em português do Brasil (página oficial stardock.com/products/start11, verificada em 25/12/2026)",
+    "savings": "US$ 10/ano (plano anual) ou US$ 20 da licença permanente do Start11 v3",
+    "short": "S11",
+    "url": "https://www.stardock.com/products/start11/"
+   },
+   "short": "Smooth vs Stardock Start11",
+   "slug": "smooth",
+   "stars": "~2.810",
+   "summary": "Shell gratuito e open source (GPL-3.0) em Rust para Windows 11 que substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas por uma barra flutuante de vidro com painel inicial, busca, área de transferência com imagens e controles de mídia, sem conta nem telemetria.",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11",
+   "warning": "Projeto bem no começo (repositório criado em 24/12/2026, versão 0.5, testado pelo autor em uma única build do Windows 11, a 26300): espere arestas, e partes como bateria, brilho de notebook e Wi-Fi só foram testadas com dados simulados; telas de toque, IME, jogos em tela cheia exclusiva e ARM64 não foram testados. O executável não é assinado, então baixe só das releases oficiais. A favor dele: nenhum arquivo do sistema é tocado, não pede administrador, um processo guarda restaura sua barra de tarefas se ele fechar ou travar, e o modo --try testa sem mudar nada. A interface é em inglês e polonês — sem português por enquanto."
+  },
+  {
+   "body": [
+    "O Paperbat é um estúdio de PDF desktop gratuito e open source (MIT), 100% offline, escrito em Rust puro com Tauri 2 — o instalador do Windows tem só 5,43 MB. O diferencial é a edição de verdade dentro do PDF: clicar num texto existente e mudar conteúdo, cor, negrito, tamanho ou posição direto no fluxo do documento, trocar ou remover imagens embutidas, com localizar e substituir no documento inteiro e desfazer/refazer instantâneo — sem o truque do retângulo branco por cima. São 36 ferramentas offline: organizar páginas, mesclar, comprimir com consciência de imagens, assinar, criptografar com AES-256, ocultar dados sensíveis, formulários AcroForms, numeração Bates para fluxos jurídicos, comparação visual entre revisões e auditoria de pré-impressão com nota de 0 a 100.",
+    "A conversão também é toda local e em Rust puro, sem LibreOffice, Python ou nuvem: PDF para Word (.docx), Markdown, HTML e imagens PNG/JPEG em 150 DPI, além de resumos extrativos offline e 8 modelos embutidos. O mesmo motor alimenta uma CLI com 32 comandos para scripts e um servidor MCP com 22 ferramentas para agentes de IA, que roda só por stdin/stdout, sem abrir portas de rede, e pode ser limitado a pastas específicas de leitura e escrita. Tem versões para Windows (instalador, MSI e portátil) e Linux (AppImage e .deb); macOS ainda é compilando do código-fonte. Sem conta, sem telemetria e com CSP que bloqueia hosts externos: seus PDFs nunca saem da máquina.",
+    "O equivalente pago é o Adobe Acrobat Pro, a referência em PDF: no Brasil, R$ 61,79/mês no plano anual com cobranças mensais — R$ 741,48 por ano — com edição avançada, OCR de documentos digitalizados, comparação de PDFs, ocultação de informações, formulários e assinaturas eletrônicas com acompanhamento, além de nuvem, apps móveis e o ecossistema Adobe (o Assistente de IA é cobrado à parte). O Paperbat cobre o trabalho local de editar, converter, comprimir, assinar e proteger PDFs economizando os R$ 741,48/ano da assinatura, mas não tem OCR, nuvem, colaboração nem suporte comercial — e é um projeto jovem. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-25",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/TargetZero1/paperbat/releases",
+    "features": [
+     "Edição real de texto e imagens dentro do PDF, com localizar/substituir e desfazer",
+     "36 ferramentas offline: organizar, mesclar, comprimir, assinar, formulários e Bates",
+     "Converte para Word, Markdown, HTML e imagens, tudo local e em Rust puro",
+     "Criptografia AES-256, ocultação de dados e auditoria de pré-impressão 0–100",
+     "CLI com 32 comandos e servidor MCP com 22 ferramentas para agentes de IA",
+     "Instalador de ~5 MB, sem conta nem telemetria; gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/TargetZero1/paperbat",
+    "license": "MIT",
+    "name": "Paperbat",
+    "short": "PB"
+   },
+   "howto": [
+    "Baixe o Paperbat só das releases oficiais do GitHub: no Windows, o instalador .exe (5,43 MB), o MSI ou o portátil; no Linux, o AppImage ou o .deb. Confira o SHA256SUMS.txt da release.",
+    "Instale e, se quiser, defina o Paperbat como app padrão de PDF nas configurações do Windows.",
+    "Abra um PDF e clique num texto existente para editar conteúdo, fonte, cor ou posição; use a barra de ferramentas para converter, comprimir, assinar ou proteger com senha.",
+    "Para automação, use a CLI paperbat (32 comandos) ou o servidor MCP embutido, limitando as pastas de leitura e escrita com --read-root e --write-root."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#EB1000",
+    "features": [
+     "Edição avançada de texto e imagens em PDFs, com OCR de documentos digitalizados",
+     "Conversão para Word, Excel e PowerPoint e criação de PDFs de vários formatos",
+     "Comparação de versões, ocultação de informações confidenciais e proteção com senha",
+     "Formulários, assinatura eletrônica com solicitação e acompanhamento de respostas",
+     "Nuvem Adobe com 100 GB, apps móveis e acesso pelo navegador",
+     "Assinatura mensal ou anual, com atualizações contínuas e suporte da Adobe"
+    ],
+    "name": "Adobe Acrobat Pro",
+    "price": "R$ 61,79/mês no plano anual com cobranças mensais (preço Brasil; Assistente de IA Plus à parte, R$ 15,63/mês) — página oficial adobe.com/br/acrobat/plans.html, verificada em 25/12/2026",
+    "savings": "R$ 741,48/ano (R$ 61,79 × 12 do Acrobat Pro)",
+    "short": "AP",
+    "url": "https://www.adobe.com/br/acrobat/acrobat-pro.html"
+   },
+   "short": "Paperbat vs Adobe Acrobat Pro",
+   "slug": "paperbat",
+   "stars": "~585",
+   "summary": "Estúdio de PDF desktop gratuito e open source (MIT), 100% offline e em Rust puro (Tauri 2, instalador de ~5 MB): edição real de texto e imagens dentro do PDF, conversão para Word/Markdown/HTML, compressão, assinatura, criptografia AES-256, formulários e 36 ferramentas, sem conta nem telemetria.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "Paperbat — estúdio de PDF gratuito e open source, alternativa ao Adobe Acrobat Pro",
+   "warning": "Projeto jovem (repositório criado em 09/12/2026, versão 1.1.4): baixe só das releases oficiais, confira o SHA256SUMS.txt e trabalhe numa cópia dos PDFs importantes enquanto testa — edição dentro do fluxo do PDF é poderosa, e um arquivo malformado pode não abrir em outros leitores. Não há OCR (documento digitalizado continua sendo imagem), nem nuvem, colaboração ou assinatura eletrônica com validade jurídica e acompanhamento como no Acrobat; a assinatura do Paperbat é a marca visual/criptográfica local. No macOS ainda não há instalador pronto — só compilando do código-fonte. O servidor MCP é opcional e sem rede, mas limite as pastas com --read-root/--write-root antes de ligá-lo a um agente de IA."
   }
  ],
  "site": {

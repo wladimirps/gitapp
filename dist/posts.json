@@ -1,5 +1,32 @@
 [
   {
+    "slug": "smooth",
+    "title": "Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11",
+    "short": "Smooth vs Stardock Start11",
+    "category": "Utilitários",
+    "free": "Smooth",
+    "paid": "Stardock Start11",
+    "url": "/comparativo/smooth/"
+  },
+  {
+    "slug": "paperbat",
+    "title": "Paperbat — estúdio de PDF gratuito e open source, alternativa ao Adobe Acrobat Pro",
+    "short": "Paperbat vs Adobe Acrobat Pro",
+    "category": "Produtividade",
+    "free": "Paperbat",
+    "paid": "Adobe Acrobat Pro",
+    "url": "/comparativo/paperbat/"
+  },
+  {
+    "slug": "alma",
+    "title": "Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor",
+    "short": "Alma vs Cursor",
+    "category": "Desenvolvimento",
+    "free": "Alma",
+    "paid": "Cursor",
+    "url": "/comparativo/alma/"
+  },
+  {
     "slug": "rustyrar",
     "title": "RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR",
     "short": "RustyRAR vs WinRAR",
