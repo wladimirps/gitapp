@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11 — GitApp</title>
+<meta name="description" content="Shell gratuito e open source (GPL-3.0) em Rust para Windows 11 que substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas por uma barra flutuante de vidro com painel inicial, busca, área de transferência com imagens e controles de mídia, sem conta nem telemetria.">
+<meta property="og:title" content="Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11 — GitApp">
+<meta property="og:description" content="Shell gratuito e open source (GPL-3.0) em Rust para Windows 11 que substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas por uma barra flutuante de vidro com painel inicial, busca, área de transferência com imagens e controles de mídia, sem conta nem telemetria.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/smooth-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/smooth-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Utilitários</span>
+<h1>Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11</h1>
+<p class="lede">Shell gratuito e open source (GPL-3.0) em Rust para Windows 11 que substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas por uma barra flutuante de vidro com painel inicial, busca, área de transferência com imagens e controles de mídia, sem conta nem telemetria.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-25 · Linguagem: Rust · <a href="https://github.com/fursonek/smooth" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/smooth-paid.svg" alt="Stardock Start11" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Stardock Start11</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Menu Iniciar personalizável com vários estilos, seções, abas e widgets</li><li>Barra de tarefas em ilhas arredondadas, grupos de apps e espaços de trabalho</li><li>Busca própria sem anúncios, com integração ao Everything</li><li>Galeria de estilos da Stardock e da comunidade, com compartilhamento de layouts</li><li>Windows 10 e 11, interface em português do Brasil e suporte da empresa</li><li>Licença anual ou permanente, 5 ativações; teste gratuito disponível</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Start11 v3: US$ 10/ano no plano anual (suporta v2 e v3) ou US$ 20 na licença permanente da v3, cada um com 5 ativações simultâneas, Windows 10/11 e interface em português do Brasil (página oficial stardock.com/products/start11, verificada em 25/12/2026)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.stardock.com/products/start11/" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/smooth-free.svg" alt="Smooth" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Smooth</h2>
+    <div class="role">Licença: GPL-3.0</div>
+    <ul><li>Substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas do Windows 11</li><li>Barra flutuante de vidro com ilhas arrastáveis: apps, clima, CPU, memória, discos e rede</li><li>Pílula central com música, timer, notificações e painel inicial com tarefas e calendário</li><li>Histórico da área de transferência com imagens no Win+V e capturas que voam para a pílula</li><li>Um único executável em Rust (3,6 MB), sem conta, anúncios ou telemetria</li><li>Gratuito e open source (GPL-3.0); interface em inglês e polonês</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/fursonek/smooth/releases" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/fursonek/smooth" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Start11 v3: US$ 10/ano no plano anual (suporta v2 e v3) ou US$ 20 na licença permanente da v3, cada um com 5 ativações simultâneas, Windows 10/11 e interface em português do Brasil (página oficial stardock.com/products/start11, verificada em 25/12/2026)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 10/ano (plano anual) ou US$ 20 da licença permanente do Start11 v3</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">GPL-3.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~2.810</div></div>
+</div>
+<div class="prose">
+<p>O Smooth é um shell gratuito e open source (GPL-3.0), escrito em Rust, que toma o lugar da barra de tarefas, do menu Iniciar, do Alt+Tab e das configurações rápidas do Windows 11. É um único programa nativo de 3,6 MB, desenhado pelo compositor do próprio Windows — sem motor de navegador, sem serviço em segundo plano e sem conta. A barra flutuante é feita de ilhas de vidro (apps, data e clima, memória, processador, discos, rede, limites de planos de IA, atividade no GitHub, tempo de tela, papel de parede) que você arrasta para reordenar, aparece em todas as telas, embaixo ou em cima, e pode se esconder sozinha. As cores acompanham o papel de parede, com tema claro e escuro.</p><p>No meio, uma pílula mostra o que importa agora — música com onda sonora ao vivo, timer, próximo evento, notificação, volume, microfone ou câmera em uso, código de login para copiar — e um clique abre o painel inicial: player, área de itens copiados e arquivos soltos, lista de tarefas, notificações e calendário (digitar “dentista amanhã às 15h” já cria o evento). O Win+V abre o histórico da área de transferência com textos, links, cores, arquivos e imagens visíveis, com busca; capturas de tela voam para a pílula e podem ser arrastadas para um chat ou pasta, ou anotadas. Start e busca abrem com a tecla Windows (apps, jogos da Steam, configurações, arquivos, contas e web), o Alt+Tab mostra janelas ao vivo com filtro por texto, e as configurações rápidas reúnem Wi-Fi, Bluetooth, volume por app, brilho, energia, seletor de cores e os ícones da bandeja. Sem telemetria: a rede só é usada para checar atualização no GitHub (dá para desligar) e para o que você ligar, como clima e calendário.</p><p>O equivalente pago é o Stardock Start11 v3, o clássico substituto do menu Iniciar e da barra de tarefas para Windows 10 e 11: US$ 10/ano no plano anual ou US$ 20 na licença permanente da v3, cada um com 5 ativações, widgets no menu Iniciar, barra em ilhas, grupos de apps e galeria de estilos — com suporte da empresa e interface em português do Brasil. O Smooth vai além na proposta (troca também Alt+Tab, configurações rápidas e área de transferência) e economiza os US$ 10/ano do plano anual, ou os US$ 20 da licença permanente, mas é um projeto bem no começo: versão 0.5, testado em uma única build do Windows, sem interface em português (inglês e polonês) e sem suporte comercial. Veja o aviso abaixo.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Smooth <span class="free-col">(grátis)</span></th><th>Stardock Start11 (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Start11 v3: US$ 10/ano no plano anual (suporta v2 e v3) ou US$ 20 na licença permanente da v3, cada um com 5 ativações simultâneas, Windows 10/11 e interface em português do Brasil (página oficial stardock.com/products/start11, verificada em 25/12/2026)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Start11 v3: US$ 10/ano no plano anual (suporta v2 e v3) ou US$ 20 na licença permanente da v3, cada um com 5 ativações simultâneas, Windows 10/11 e interface em português do Brasil (página oficial stardock.com/products/start11, verificada em 25/12/2026)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 10/ano (plano anual) ou US$ 20 da licença permanente do Start11 v3</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (GPL-3.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Projeto bem no começo (repositório criado em 24/12/2026, versão 0.5, testado pelo autor em uma única build do Windows 11, a 26300): espere arestas, e partes como bateria, brilho de notebook e Wi-Fi só foram testadas com dados simulados; telas de toque, IME, jogos em tela cheia exclusiva e ARM64 não foram testados. O executável não é assinado, então baixe só das releases oficiais. A favor dele: nenhum arquivo do sistema é tocado, não pede administrador, um processo guarda restaura sua barra de tarefas se ele fechar ou travar, e o modo --try testa sem mudar nada. A interface é em inglês e polonês — sem português por enquanto.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o smooth.exe só da página oficial de releases no GitHub. É um arquivo único; como não é assinado, o Windows pode avisar na primeira execução.</li><li>Teste sem compromisso: rode smooth.exe --try para abrir o Smooth ao lado da barra de tarefas normal, sem tomar nenhuma tecla e sem mudar nada.</li><li>Para usar de verdade, rode smooth.exe; com smooth.exe --install ele se copia para os seus programas e cria atalho. Precisa de Windows 11 x64.</li><li>Se algo der errado, smooth --restore traz a barra de tarefas de volta; --quit encerra e --uninstall remove. As configurações ficam em %LOCALAPPDATA%\Smooth.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/fursonek/smooth/releases" target="_blank" rel="noopener">⬇ Baixar Smooth grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/fursonek/smooth" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.stardock.com/products/start11/" target="_blank" rel="noopener">Ver Stardock Start11 ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F&text=Smooth%20%E2%80%94%20barra%20de%20tarefas%20e%20menu%20Iniciar%20gratuitos%20e%20open%20source%20para%20Windows%2011%2C%20alternativa%20ao%20Stardock%20Start11" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F&text=Smooth%20%E2%80%94%20barra%20de%20tarefas%20e%20menu%20Iniciar%20gratuitos%20e%20open%20source%20para%20Windows%2011%2C%20alternativa%20ao%20Stardock%20Start11" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Smooth%20%E2%80%94%20barra%20de%20tarefas%20e%20menu%20Iniciar%20gratuitos%20e%20open%20source%20para%20Windows%2011%2C%20alternativa%20ao%20Stardock%20Start11%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR RustyRAR vs WinRAR RustyRAR WinRAR Utilitários">
+
+<a class="banner" href="/comparativo/rustyrar/" aria-label="RustyRAR vs WinRAR">
+  <span class="banner-side banner-paid has-img" style="background:#7B2D8B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyrar-paid.svg" alt="WinRAR" loading="lazy" decoding="async"><span class="banner-mono">WR</span>
+    <span class="banner-name">WinRAR</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyrar-free.svg" alt="RustyRAR" loading="lazy" decoding="async"><span class="banner-mono">RR</span>
+    <span class="banner-name">RustyRAR</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rustyrar/">RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 24 de dez. de 2026</div>
+  <p>Gerenciador de arquivos compactados gratuito e open source (MIT) em Rust para Windows e Linux: ZIP, RAR, 7Z, TAR e ZST, senha AES-256, menu de botão direito no Explorer, prévia do conteúdo e zero anúncios ou telemetria.</p>
+  <a class="btn btn-leia" href="/comparativo/rustyrar/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F&text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F&text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart homelab-diagram vs Lucidchart homelab-diagram Lucidchart Utilitários">
+
+<a class="banner" href="/comparativo/homelab-diagram/" aria-label="homelab-diagram vs Lucidchart">
+  <span class="banner-side banner-paid has-img" style="background:#F26522">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-paid.svg" alt="Lucidchart" loading="lazy" decoding="async"><span class="banner-mono">LU</span>
+    <span class="banner-name">Lucidchart</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-free.svg" alt="homelab-diagram" loading="lazy" decoding="async"><span class="banner-mono">HD</span>
+    <span class="banner-name">homelab-diagram</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/homelab-diagram/">homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 23 de dez. de 2026</div>
+  <p>Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/homelab-diagram/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus RustyFiles vs Directory Opus RustyFiles Directory Opus Utilitários">
+
+<a class="banner" href="/comparativo/rustyfiles/" aria-label="RustyFiles vs Directory Opus">
+  <span class="banner-side banner-paid has-img" style="background:#2F5597">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-paid.svg" alt="Directory Opus" loading="lazy" decoding="async"><span class="banner-mono">DO</span>
+    <span class="banner-name">Directory Opus</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyfiles-free.svg" alt="RustyFiles" loading="lazy" decoding="async"><span class="banner-mono">RF</span>
+    <span class="banner-name">RustyFiles</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rustyfiles/">RustyFiles — gerenciador de arquivos gratuito e rápido para Windows e macOS, alternativa ao Directory Opus</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 21 de dez. de 2026</div>
+  <p>Gerenciador de arquivos gratuito e rápido para Windows e macOS, em Rust: abas, painéis duplos, compactados abertos como pastas e prévia com a barra de espaço, prometendo nunca travar nem em pastas com 100 mil arquivos — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/rustyfiles/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F&text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyFiles%20%E2%80%94%20gerenciador%20de%20arquivos%20gratuito%20e%20r%C3%A1pido%20para%20Windows%20e%20macOS%2C%20alternativa%20ao%20Directory%20Opus%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyfiles%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>

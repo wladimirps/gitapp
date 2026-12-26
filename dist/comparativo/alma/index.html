@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor — GitApp</title>
+<meta name="description" content="Harness de agentes de IA gratuito e open source (MIT) e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android: mostra agentes Claude Code, Codex e pi como chats, avisa qual precisa de você e deixa responder do computador ou do celular, com agente próprio, skills, MCP e navegador embutido.">
+<meta property="og:title" content="Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor — GitApp">
+<meta property="og:description" content="Harness de agentes de IA gratuito e open source (MIT) e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android: mostra agentes Claude Code, Codex e pi como chats, avisa qual precisa de você e deixa responder do computador ou do celular, com agente próprio, skills, MCP e navegador embutido.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/alma-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/alma-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Desenvolvimento</span>
+<h1>Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor</h1>
+<p class="lede">Harness de agentes de IA gratuito e open source (MIT) e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android: mostra agentes Claude Code, Codex e pi como chats, avisa qual precisa de você e deixa responder do computador ou do celular, com agente próprio, skills, MCP e navegador embutido.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-25 · Linguagem: Go · <a href="https://github.com/yetone/alma" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/alma-paid.svg" alt="Cursor" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Cursor</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Editor de código completo com agentes de IA integrados (hoje Grok Build)</li><li>Agentes na nuvem, automações e revisão de código (Bugbot) nos planos Premium ou acima</li><li>Modelos próprios incluídos na assinatura; modelos de terceiros pelo preço de API</li><li>Autocomplete, diffs e checkpoints dentro do próprio editor</li><li>Apps para desktop, web e celular, com handoff entre local e nuvem</li><li>Assinatura mensal ou anual; plano gratuito limitado para testar</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">The X Subscription: Plus US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium US$ 30/mês (US$ 300/ano, comparável ao antigo Pro de US$ 20; modelos de terceiros cobrados à parte pelo preço de API); Super US$ 100/mês e Ultra US$ 200/mês. Desde 30/11/2026 o Cursor é o Grok Build (página e fórum oficiais do Cursor/Grok, verificados em 25/12/2026)</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://grok.com/news/cursor-is-now-grok-build" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/alma-free.svg" alt="Alma" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Alma</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Agentes Claude Code, Codex e pi como chats, com quem precisa de você no topo</li><li>Responder, aprovar comandos e enviar arquivos do computador ou do celular</li><li>Agente próprio com OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter e APIs compatíveis</li><li>Skills, servidores MCP, navegador embutido, artefatos e memória local editável</li><li>Remote Screen: ver e controlar a tela do computador pelo iPhone ou Android</li><li>macOS, Windows e Linux; iPhone e Android em beta; gratuito e open source (MIT)</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://alma.now" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/yetone/alma" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">The X Subscription: Plus US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium US$ 30/mês (US$ 300/ano, comparável ao antigo Pro de US$ 20; modelos de terceiros cobrados à parte pelo preço de API); Super US$ 100/mês e Ultra US$ 200/mês. Desde 30/11/2026 o Cursor é o Grok Build (página e fórum oficiais do Cursor/Grok, verificados em 25/12/2026)</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 300/ano (Premium no plano anual), sem contar o custo dos seus próprios modelos e chaves no Alma</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~4.880</div></div>
+</div>
+<div class="prose">
+<p>O Alma é um harness de agentes de IA gratuito e open source (MIT) e, ao mesmo tempo, o cliente gráfico do herdr, o runtime onde agentes de código vivem no terminal. Ele roda em macOS, Windows e Linux, com apps de iPhone (TestFlight) e Android (APK) em beta público: cada agente Claude Code, Codex ou pi aparece como uma conversa limpa, os que estão esperando uma pergunta ou permissão sobem para o topo (com push no celular) e você responde com um toque — escolher uma opção, aprovar um comando, enfileirar a próxima mensagem ou enviar arquivos e fotos. O terminal de verdade continua a um clique, e dá para iniciar novos agentes e workspaces pelo próprio Alma.</p><p>Sem o herdr, o Alma também funciona sozinho: agente próprio com OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou qualquer API compatível (troca de modelo no meio da conversa), skills, servidores MCP, navegador embutido que ele dirige e você assiste, artefatos vivos dentro da conversa e memória local que você pode ler, editar ou apagar. As conversas ficam num banco de dados na sua máquina e as suas chaves falam direto com os provedores. Pelo celular pareado, além dos agentes, você vê e controla a tela inteira do computador (Remote Screen), com conexão criptografada de ponta a ponta pelo relay do Alma ou direto no mesmo Wi-Fi. O ponto de atenção: o app é grátis, mas os modelos não são — você usa as suas próprias chaves e assinaturas (Claude Code, Codex, APIs), e paga esse uso aos provedores.</p><p>O equivalente pago é o Cursor — que desde 30/11/2026 virou o Grok Build, vendido dentro da The X Subscription: Plus a US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium a US$ 30/mês (US$ 300/ano), o plano comparável ao antigo Pro de US$ 20, com agentes na nuvem e modelos de terceiros cobrados à parte pelo preço de API. O Cursor é um editor de código completo, com IDE, autocomplete e agentes integrados; o Alma não é um editor — é a camada para comandar vários agentes (inclusive os que você já paga) de qualquer tela. Para quem já tem Claude Code ou Codex e quer acompanhar e responder os agentes do celular sem assinar outro editor, o Alma economiza os US$ 300/ano do Premium, sem contar o que você já gasta com os seus modelos. Veja o aviso abaixo.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Alma <span class="free-col">(grátis)</span></th><th>Cursor (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>The X Subscription: Plus US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium US$ 30/mês (US$ 300/ano, comparável ao antigo Pro de US$ 20; modelos de terceiros cobrados à parte pelo preço de API); Super US$ 100/mês e Ultra US$ 200/mês. Desde 30/11/2026 o Cursor é o Grok Build (página e fórum oficiais do Cursor/Grok, verificados em 25/12/2026)</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>The X Subscription: Plus US$ 8/mês (US$ 80/ano, só modelos próprios) e Premium US$ 30/mês (US$ 300/ano, comparável ao antigo Pro de US$ 20; modelos de terceiros cobrados à parte pelo preço de API); Super US$ 100/mês e Ultra US$ 200/mês. Desde 30/11/2026 o Cursor é o Grok Build (página e fórum oficiais do Cursor/Grok, verificados em 25/12/2026)</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 300/ano (Premium no plano anual), sem contar o custo dos seus próprios modelos e chaves no Alma</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Projeto muito jovem no GitHub (repositório criado em 24/12/2026, ainda sem releases no GitHub — os instaladores ficam no alma.now) e apps móveis em beta público: baixe só do site oficial e espere arestas. O Alma é gratuito, mas os modelos não: você usa suas próprias chaves e assinaturas e paga esse uso aos provedores. Ele também não substitui um editor de código como o Cursor — é a camada para comandar agentes; para editar arquivos, continue com seu editor. E como o Alma pode aprovar comandos e controlar a tela do computador pelo celular, pareie só aparelhos seus e revise o que o agente vai executar antes de aprovar.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o Alma só do site oficial alma.now: instaladores para macOS, Windows e Linux, APK para Android e beta do iPhone pelo TestFlight. Não precisa compilar nada.</li><li>Se você já usa o herdr, abra o Alma no computador: ele encontra o servidor local sozinho e mostra seus agentes Claude Code, Codex e pi como conversas.</li><li>Para usar o agente próprio, conecte suas chaves (OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter ou API compatível) e, se quiser, adicione skills e servidores MCP.</li><li>No celular, instale o app beta e escaneie o código de pareamento exibido no Alma do computador para receber avisos e responder os agentes de qualquer lugar.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://alma.now" target="_blank" rel="noopener">⬇ Baixar Alma grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/yetone/alma" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://grok.com/news/cursor-is-now-grok-build" target="_blank" rel="noopener">Ver Cursor ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F&text=Alma%20%E2%80%94%20harness%20de%20agentes%20de%20IA%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Cursor" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F&text=Alma%20%E2%80%94%20harness%20de%20agentes%20de%20IA%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Cursor" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Alma%20%E2%80%94%20harness%20de%20agentes%20de%20IA%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Cursor%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="OpenIDEA — IDE gratuita em Rust no estilo do IntelliJ IDEA, alternativa ao IntelliJ IDEA Ultimate OpenIDEA vs IntelliJ IDEA Ultimate OpenIDEA IntelliJ IDEA Ultimate Desenvolvimento">
+
+<a class="banner" href="/comparativo/openidea/" aria-label="OpenIDEA vs IntelliJ IDEA Ultimate">
+  <span class="banner-side banner-paid has-img" style="background:#000000">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openidea-paid.svg" alt="IntelliJ IDEA Ultimate" loading="lazy" decoding="async"><span class="banner-mono">IJ</span>
+    <span class="banner-name">IntelliJ IDEA Ultimate</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openidea-free.svg" alt="OpenIDEA" loading="lazy" decoding="async"><span class="banner-mono">OI</span>
+    <span class="banner-name">OpenIDEA</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/openidea/">OpenIDEA — IDE gratuita em Rust no estilo do IntelliJ IDEA, alternativa ao IntelliJ IDEA Ultimate</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 22 de dez. de 2026</div>
+  <p>IDE gratuita e nativa com núcleo em Rust no estilo do IntelliJ IDEA: mesmo keymap, tool windows e Search Everywhere, editor, debugger, Git, terminal e clientes de banco de dados e HTTP para mais de 60 linguagens — open source (Apache-2.0).</p>
+  <a class="btn btn-leia" href="/comparativo/openidea/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F&text=OpenIDEA%20%E2%80%94%20IDE%20gratuita%20em%20Rust%20no%20estilo%20do%20IntelliJ%20IDEA%2C%20alternativa%20ao%20IntelliJ%20IDEA%20Ultimate" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F&text=OpenIDEA%20%E2%80%94%20IDE%20gratuita%20em%20Rust%20no%20estilo%20do%20IntelliJ%20IDEA%2C%20alternativa%20ao%20IntelliJ%20IDEA%20Ultimate" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=OpenIDEA%20%E2%80%94%20IDE%20gratuita%20em%20Rust%20no%20estilo%20do%20IntelliJ%20IDEA%2C%20alternativa%20ao%20IntelliJ%20IDEA%20Ultimate%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Origami Studio — prototipagem interativa da Meta, agora open source, para macOS Origami Studio vs ProtoPie Origami Studio ProtoPie Desenvolvimento">
+
+<a class="banner" href="/comparativo/origami-studio/" aria-label="Origami Studio vs ProtoPie">
+  <span class="banner-side banner-paid has-img" style="background:#7B61FF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/origami-studio-paid.svg" alt="ProtoPie" loading="lazy" decoding="async"><span class="banner-mono">PP</span>
+    <span class="banner-name">ProtoPie</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/origami-studio-free.svg" alt="Origami Studio" loading="lazy" decoding="async"><span class="banner-mono">OR</span>
+    <span class="banner-name">Origami Studio</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/origami-studio/">Origami Studio — prototipagem interativa da Meta, agora open source, para macOS</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 19 de dez. de 2026</div>
+  <p>Monte a interface no canvas, conecte gestos, lógica e animação no editor de patches e veja o resultado ao vivo na tela ou no iPhone/iPad pelo Origami Viewer — a ferramenta de prototipagem da Meta, com o código-fonte aberto sob Apache-2.0.</p>
+  <a class="btn btn-leia" href="/comparativo/origami-studio/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F&text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F&text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Ponytail — faz seu agente de IA escrever menos código e revisar melhor, grátis Ponytail vs CodeRabbit Ponytail CodeRabbit Desenvolvimento">
+
+<a class="banner" href="/comparativo/ponytail/" aria-label="Ponytail vs CodeRabbit">
+  <span class="banner-side banner-paid has-img" style="background:#FF6B2B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/ponytail-paid.svg" alt="CodeRabbit" loading="lazy" decoding="async"><span class="banner-mono">CR</span>
+    <span class="banner-name">CodeRabbit</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/ponytail-free.svg" alt="Ponytail" loading="lazy" decoding="async"><span class="banner-mono">PT</span>
+    <span class="banner-name">Ponytail</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/ponytail/">Ponytail — faz seu agente de IA escrever menos código e revisar melhor, grátis</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 16 de dez. de 2026</div>
+  <p>Skill gratuita para agentes de programação como Claude Code e Codex que corta código desnecessário, mantém testes e segurança, e traz comandos de revisão e auditoria do repositório.</p>
+  <a class="btn btn-leia" href="/comparativo/ponytail/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F&text=Ponytail%20%E2%80%94%20faz%20seu%20agente%20de%20IA%20escrever%20menos%20c%C3%B3digo%20e%20revisar%20melhor%2C%20gr%C3%A1tis" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F&text=Ponytail%20%E2%80%94%20faz%20seu%20agente%20de%20IA%20escrever%20menos%20c%C3%B3digo%20e%20revisar%20melhor%2C%20gr%C3%A1tis" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Ponytail%20%E2%80%94%20faz%20seu%20agente%20de%20IA%20escrever%20menos%20c%C3%B3digo%20e%20revisar%20melhor%2C%20gr%C3%A1tis%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fponytail%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
