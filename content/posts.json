@@ -7812,6 +7812,181 @@
    ],
    "title": "Paperbat — estúdio de PDF gratuito e open source, alternativa ao Adobe Acrobat Pro",
    "warning": "Projeto jovem (repositório criado em 09/12/2026, versão 1.1.4): baixe só das releases oficiais, confira o SHA256SUMS.txt e trabalhe numa cópia dos PDFs importantes enquanto testa — edição dentro do fluxo do PDF é poderosa, e um arquivo malformado pode não abrir em outros leitores. Não há OCR (documento digitalizado continua sendo imagem), nem nuvem, colaboração ou assinatura eletrônica com validade jurídica e acompanhamento como no Acrobat; a assinatura do Paperbat é a marca visual/criptográfica local. No macOS ainda não há instalador pronto — só compilando do código-fonte. O servidor MCP é opcional e sem rede, mas limite as pastas com --read-root/--write-root antes de ligá-lo a um agente de IA."
+  },
+  {
+   "body": [
+    "O Horizon é um radar de notícias pessoal gratuito e open source (MIT), escrito em Python e nº 1 do GitHub Trending do dia, com cerca de 19,6 mil estrelas. Em vez de você abrir dez feeds e decidir o que vale a leitura, ele coleta as suas fontes — RSS/Atom, Hacker News, Reddit, canais públicos do Telegram, perfis do X, eventos e releases do GitHub, notícias financeiras e Google News —, deduplica o que se repete e usa um LLM para pontuar cada item de 0 a 10 segundo os seus critérios. O resultado é um briefing diário ranqueado, com contexto, resumo e discussão da comunidade, entregue onde você já lê: arquivo Markdown, site no GitHub Pages, e-mail, WeChat ou webhook para Slack, Discord, DingTalk e afins.",
+    "O diferencial são os perfis de processamento: cada tipo de conteúdo (notícia de tecnologia, artigo de engenharia, finanças, material de criador de IA) tem sua própria régua de pontuação e formato de saída, editável em Markdown sem tocar em Python. Você define notas de corte por perfil, limites por categoria e o tamanho total do briefing. Ele roda na sua máquina ou servidor — instalação por CLI com uv, Docker ou até como skill de um assistente de IA — e fala com Claude, GPT, Gemini, DeepSeek, Ollama local e outros provedores. O ponto de atenção: o Horizon é grátis, mas o modelo não necessariamente — você usa suas próprias chaves e paga esse uso ao provedor (ou roda um modelo local com Ollama), e os briefings prontos são em inglês e chinês, com perfis personalizáveis.",
+    "O equivalente pago é o Feedly Pro, o leitor de feeds clássico: US$ 6/mês no plano anual (US$ 72/ano) ou US$ 8/mês no mensal, com até 1.000 feeds, busca, notas e destaques, sem anúncios — e a parte de IA do Feedly (Feedly AI, filtros de silêncio, deduplicação, newsletters e RSS Builder) fica no Pro+, a US$ 12/mês no anual (US$ 144/ano). O Feedly é hospedado, tem apps prontos e não pede instalação nem chave de API; o Horizon exige rodar o seu próprio serviço e configurar fontes e modelo, mas entrega o briefing já filtrado e pontuado, sem limite de feeds, e economiza os US$ 72/ano do Pro — ou os US$ 144/ano do Pro+, que é o plano comparável em IA —, sem contar o custo do seu LLM. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-26",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Thysrael/Horizon/releases",
+    "features": [
+     "Coleta RSS, Hacker News, Reddit, Telegram, X, GitHub, finanças e Google News",
+     "LLM pontua cada item de 0 a 10 com perfis de critérios editáveis em Markdown",
+     "Briefing diário ranqueado com contexto, resumo e discussão da comunidade",
+     "Entrega em Markdown, GitHub Pages, e-mail, WeChat ou webhook (Slack, Discord etc.)",
+     "Roda na sua infraestrutura: CLI com uv, Docker, GitHub Actions ou skill de agente",
+     "Gratuito e open source (MIT); briefings em inglês e chinês, perfis personalizáveis"
+    ],
+    "github": "https://github.com/Thysrael/Horizon",
+    "license": "MIT",
+    "name": "Horizon",
+    "short": "HO"
+   },
+   "howto": [
+    "Clone o repositório oficial e instale com uv (Python 3.11.5+): git clone https://github.com/Thysrael/Horizon.git, entre na pasta e rode uv sync. Também há Docker Compose pronto.",
+    "Rode o assistente interativo uv run horizon-wizard: ele pergunta seus interesses e gera o data/config.json com fontes e perfis.",
+    "Configure o provedor de IA no config (Claude, GPT, Gemini, DeepSeek ou Ollama local) e coloque a chave no arquivo .env — nunca compartilhe esse arquivo.",
+    "Rode uv run horizon para gerar o primeiro briefing em data/summaries/ e, se quiser todo dia, agende pelo GitHub Actions (workflow daily-summary) ou no seu servidor."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#2BB673",
+    "features": [
+     "Leitor de feeds hospedado, com apps web, iOS e Android prontos para usar",
+     "Pro: até 1.000 feeds, busca, notas e destaques, sem anúncios patrocinados",
+     "Integrações com Evernote, OneNote, Zapier, IFTTT, LinkedIn e Buffer",
+     "Pro+: Feedly AI com tópicos, filtros de silêncio e deduplicação",
+     "Pro+: newsletters, feeds do Google News e RSS Builder para sites sem feed",
+     "Plano gratuito limitado (100 feeds) para testar antes de assinar"
+    ],
+    "name": "Feedly Pro",
+    "price": "Pro: US$ 6/mês no plano anual (US$ 72/ano) ou US$ 8/mês no mensal, até 1.000 feeds; Pro+ (com Feedly AI, filtros de silêncio, deduplicação, newsletters e RSS Builder): US$ 12/mês no anual (US$ 144/ano; primeiro ano em oferta a US$ 99), até 2.500 feeds. Preços dos EUA da página oficial feedly.com/i/pro conferidos em leituras de dezembro/2026 — a página oficial abriu mas não renderizou os valores nesta verificação, e o Feedly varia o preço por região, então confira o valor na sua tela antes de assinar",
+    "savings": "US$ 72/ano (Feedly Pro no plano anual) ou US$ 144/ano (Pro+, o plano com IA), sem contar o custo do seu próprio LLM/chaves no Horizon",
+    "short": "FE",
+    "url": "https://feedly.com/i/pro"
+   },
+   "short": "Horizon vs Feedly Pro",
+   "slug": "horizon",
+   "stars": "~19.618",
+   "summary": "Radar de notícias pessoal gratuito e open source (MIT) que roda na sua infraestrutura: coleta RSS, Hacker News, Reddit, Telegram, X, GitHub e Google News, filtra e pontua com o LLM que você escolher e entrega um briefing diário ranqueado em Markdown, e-mail, GitHub Pages ou webhook.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "Horizon — radar de notícias com IA gratuito e open source, alternativa ao Feedly Pro",
+   "warning": "O Horizon é gratuito, mas o modelo de IA não necessariamente: você usa suas próprias chaves e paga esse uso ao provedor, ou roda um modelo local com Ollama. É um serviço para você mesmo hospedar e configurar (CLI/Docker), sem app pronto nem suporte comercial, e os briefings de fábrica são em inglês e chinês. Algumas fontes pedem credenciais próprias (por exemplo, X via Apify ou cookies, Telegram e notícias financeiras). Baixe só do repositório oficial e guarde suas chaves no .env, fora de qualquer compartilhamento."
+  },
+  {
+   "body": [
+    "O OpenUltron é um assistente de voz gratuito e open source (Apache-2.0), construído sobre o OpenJarvis, de Stanford, para Windows 10/11 e Android — sem assinatura e sem conta com o projeto. Você fala “Ultron” e pergunta o clima, pede um lembrete, manda tocar música, abrir um app ou resumir a tela; ele responde falando, em inglês, hindi ou português do Brasil. No PC, a palavra de ativação, a transcrição e o reconhecimento da sua voz rodam offline na sua máquina (ele aprende a sua voz e ignora a TV ou outra pessoa chamando), e há comandos instantâneos de hora, volume, mídia e brilho que nem chamam a IA. No celular, alarmes, timers e lanterna funcionam sem chave nenhuma.",
+    "O recurso que chama atenção é o modo Pilot: ele clica, rola e digita nos seus apps do Windows ou do Android por você — abrir a calculadora e fazer a conta, rolar um feed e curtir, escrever um comentário — sempre pedindo um “sim” antes de postar, enviar, comprar ou apagar, e parando com Esc duas vezes ou ao você mexer no mouse. No Android ele se recusa a operar apps de banco, pagamento e senhas. Para pensar, você escolhe: chaves gratuitas (NVIDIA Nemotron, OpenRouter, Google), a sua chave paga se quiser, um modelo local com Ollama no PC ou o Gemma rodando no próprio celular, até em modo avião. PC e celular podem se ligar por QR code via Tailscale, compartilhando o mesmo cérebro e histórico.",
+    "O equivalente pago é o ChatGPT Plus, a US$ 20/mês cobrados mensalmente (US$ 240/ano, sem plano anual), com modelos de raciocínio avançados, voz com vídeo ao vivo, geração de imagens, pesquisa profunda, memória e Codex expandidos, tudo hospedado e pronto para usar em qualquer aparelho. Vale o registro: o controle do computador da OpenAI (Skydive) não está no Plus — fica nos planos Pro. O OpenUltron não entrega a qualidade nem a conveniência dos modelos de ponta da OpenAI, e a instalação no PC é por clone do repositório com uv e Node, sem instalador de um clique; em troca, ele é seu, roda local ou com chaves gratuitas, opera o seu PC e celular de verdade e economiza os US$ 240/ano do Plus. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-26",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/codeWithNitish01/OpenUltron/releases",
+    "features": [
+     "Assistente de voz para Windows 10/11 e Android, com português do Brasil",
+     "Modo Pilot: clica, rola e digita nos seus apps, pedindo confirmação antes de ações arriscadas",
+     "Palavra de ativação, transcrição e reconhecimento da sua voz offline no PC",
+     "Funciona com chaves gratuitas de IA, modelo local (Ollama/Gemma) ou sua chave paga",
+     "Lembretes, música, clima, notícias, câmera que traduz e memória no aparelho",
+     "Gratuito e open source (Apache-2.0), sem assinatura nem conta com o projeto"
+    ],
+    "github": "https://github.com/codeWithNitish01/OpenUltron",
+    "license": "Apache-2.0",
+    "name": "OpenUltron",
+    "short": "OU"
+   },
+   "howto": [
+    "No PC (Windows 10/11): instale o uv e o Node.js 22.22+, clone o repositório oficial, rode uv sync com os extras de desktop e voz conforme o guia do projeto e dê dois cliques em Start Ultron.cmd.",
+    "Escolha como ele pensa: pegue uma chave gratuita (NVIDIA Nemotron ou OpenRouter) ou instale o Ollama para rodar um modelo local, totalmente offline.",
+    "No Android: baixe o APK só da página oficial de releases no GitHub, permita a instalação e escolha entre ligar ao PC, usar uma chave de IA ou o Gemma no próprio celular.",
+    "Diga “Ultron” e faça um pedido simples; para ele operar apps, ative o modo Pilot e acompanhe — ele pede confirmação antes de postar, enviar, comprar ou apagar."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#10A37F",
+    "features": [
+     "Modelos de raciocínio avançados com limites bem maiores que o plano gratuito",
+     "Voz com vídeo ao vivo, geração e edição de imagens e uploads expandidos",
+     "Pesquisa profunda (deep research), memória e contexto expandidos",
+     "Projetos, tarefas agendadas e ações de agente entre apps e arquivos",
+     "Codex expandido no desktop, web e celular",
+     "Hospedado e pronto para usar na web, iOS, Android, Mac e Windows"
+    ],
+    "name": "ChatGPT Plus",
+    "price": "US$ 20/mês, cobrado mensalmente (US$ 240/ano; a OpenAI não oferece plano anual nem pagamento adiantado do Plus, e o uso de API é cobrado à parte). Página oficial chatgpt.com/pricing e Help Center oficial da OpenAI ('What is ChatGPT Plus?'), verificados em 26/12/2026",
+    "savings": "US$ 240/ano (ChatGPT Plus), sem contar eventuais chaves pagas que você optar por usar no OpenUltron",
+    "short": "CG",
+    "url": "https://chatgpt.com/pricing"
+   },
+   "short": "OpenUltron vs ChatGPT Plus",
+   "slug": "openultron",
+   "stars": "~4.887",
+   "summary": "Assistente de voz gratuito e open source (Apache-2.0) para Windows 10/11 e Android: conversa por voz em português do Brasil, lembra do que você pede, controla música, lembretes e apps e, no modo Pilot, usa o mouse ou a tela do celular por você — pedindo confirmação antes de postar, enviar, comprar ou apagar.",
+   "tags": [
+    "produtividade",
+    "sistemas-operacionais"
+   ],
+   "title": "OpenUltron — assistente de voz com IA gratuito e open source para Windows e Android, alternativa ao ChatGPT Plus",
+   "warning": "Projeto jovem (repositório criado em 28/11/2026): o app Android é versão de teste, distribuída como APK fora da Play Store (o Android vai avisar), e ainda não há versão para iPhone. No PC a instalação é manual (clone + uv + Node), sem instalador assinado de um clique. O modo Pilot opera seus apps de verdade: acompanhe as primeiras execuções, revise o que ele vai fazer e nunca autorize ações em apps de banco ou senhas. Chaves gratuitas têm limites e a política de privacidade do provedor escolhido vale para o que você enviar; para privacidade máxima, use modelo local. Baixe só do repositório oficial."
+  },
+  {
+   "body": [
+    "O Tern é um terminal gratuito e open source (MIT), escrito em Rust pela Stencil Labs, que tenta juntar num lugar só o que hoje fica espalhado entre terminal, editor, navegador e apps de agente. A interface é nativa (DOM retido, motor de CSS e renderizador GPU próprios, sem web view nem Chromium embutido) e os painéis rodam num daemon de sessão por usuário: você fecha a janela, sai do Tern ou reinicia a máquina e cada painel volta no seu diretório, com a tela e o histórico salvos — inclusive uma conversa de agente no meio. A mesma sessão pode ser aberta no macOS, Windows e Linux, nos apps de iPhone, iPad e Android e numa aba do navegador: digita num aparelho, os outros acompanham, e dá para servir sessões de um servidor remoto sobre QUIC.",
+    "Ao lado do shell ficam 13 blocos integrados: cliente git, editor de código com language servers e modo Vim, Markdown que edita como documento, prévia de imagens, PDFs e mídia, painel de arquivos, navegador, Jupyter, SQLite, kanban do seu TODO.md, canvas, tarefas e chats de agentes (Claude Code, Codex, Copilot, Antigravity ou qualquer agente ACP) desenhados nativamente. Programas podem descrever a própria interface pelo Tern Surface Protocol e virar diagramas Mermaid, matemática TeX e páginas vivas dentro do terminal; 73 “lentes” transformam a saída de git, cargo, docker, kubectl e terraform em tabelas e árvores. Há SDKs em Rust, Python, Go e TypeScript, plugins em Luau sandboxed, 43 idiomas de interface e compatibilidade com o núcleo do kitty e o modo de controle do tmux.",
+    "O equivalente pago é o Warp, o terminal moderno com agente de IA integrado: o terminal em si é gratuito, e o plano pago de entrada é o Build, a US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, incluindo US$ 20/mês de uso de agente a preços de API, modelos de ponta hospedados, agentes na nuvem e indexação ampla de código. O Tern não inclui uso de IA nem modelos hospedados — os agentes que você já tem (e paga) rodam dentro dele —, mas entrega o workspace, a persistência de sessão e o acesso de qualquer tela sem assinatura, economizando os US$ 216/ano do Build para quem não precisa do pacote de IA do Warp. Veja o aviso abaixo."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2026-12-26",
+   "featured": false,
+   "free": {
+    "download": "https://build.stencil.so/tern",
+    "features": [
+     "Terminal nativo em Rust, sem Electron nem Chromium embutido",
+     "Sessões persistem ao fechar a janela ou reiniciar, com tela e histórico salvos",
+     "Mesma sessão no desktop, iPhone, iPad, Android e navegador, inclusive servidor remoto",
+     "Blocos integrados: git, editor com LSP, arquivos, navegador, Jupyter, SQLite e kanban",
+     "Chats de agentes (Claude Code, Codex, Copilot e ACP) ao lado do shell",
+     "Gratuito e open source (MIT), com SDKs, plugins Luau e interface em 43 idiomas"
+    ],
+    "github": "https://github.com/stencil-hq/tern",
+    "license": "MIT",
+    "name": "Tern",
+    "short": "TE"
+   },
+   "howto": [
+    "Baixe só dos canais oficiais: instaladores e arquivos para cada plataforma em build.stencil.so/tern, ou o instalador de uma linha do site oficial (stencil.so/tern) — confira o script antes de executar, como em qualquer curl | sh.",
+    "Abra o Tern e rode seus comandos normalmente: os painéis ficam no daemon de sessão, então fechar a janela não encerra o seu trabalho.",
+    "Use o ⌘K (ou o atalho da sua plataforma) para abrir blocos ao lado do shell: git, arquivos, editor, navegador ou o chat do seu agente.",
+    "Para continuar de outra tela, instale o app do celular ou sirva a sessão no navegador; para um servidor, tern remote setup instala o Tern via seu próprio SSH, sem sudo."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Terminal moderno com blocos de comando, editor de entrada e agente de IA integrado",
+     "Build inclui US$ 20/mês de uso de agente a preços de API, com modelos de ponta hospedados",
+     "Agentes na nuvem, CLI do agente e conversas sincronizadas entre aparelhos",
+     "Indexação de até 40 bases de código no Build, com limites altos de arquivos",
+     "Warp Drive para workflows, notebooks e colaboração em equipe",
+     "macOS, Windows e Linux, com suporte por e-mail nos planos pagos"
+    ],
+    "name": "Warp",
+    "price": "Terminal gratuito (plano Free, US$ 0, sem uso de agente incluído); Build: US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, com US$ 20/mês de uso de agente incluído a preços de API; Max: US$ 180/mês no anual (US$ 200 no mensal). Página oficial warp.dev/pricing, verificada em 26/12/2026",
+    "savings": "US$ 216/ano (Warp Build no plano anual), para quem não precisa do uso de IA incluído do Warp",
+    "short": "WA",
+    "url": "https://www.warp.dev/pricing?product=warp"
+   },
+   "short": "Tern vs Warp",
+   "slug": "tern",
+   "stars": "~3.361",
+   "summary": "Terminal nativo em Rust, gratuito e open source (MIT), com o workspace dentro dele: sessões que sobrevivem a fechar a janela e reiniciar, a mesma sessão no desktop, celular e navegador, blocos de git, arquivos, editor, navegador e chats de agentes ao lado do shell, sem Electron nem Chromium embutido.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp",
+   "warning": "Projeto muito jovem no GitHub (repositório criado em 08/12/2026, ainda com poucas releases): espere arestas e mudanças rápidas, e teste antes de virar seu terminal principal. O Tern não inclui uso de IA nem modelos hospedados — os agentes rodam com as suas próprias assinaturas e chaves. Como ele mantém sessões vivas, serve acesso remoto e pode ser controlado por scripts e plugins, instale só dos canais oficiais, revise scripts de instalação antes de executar e trate o acesso remoto (relay e chaves) com o mesmo cuidado de um SSH."
   }
  ],
  "site": {

@@ -1,5 +1,32 @@
 [
   {
+    "slug": "tern",
+    "title": "Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp",
+    "short": "Tern vs Warp",
+    "category": "Desenvolvimento",
+    "free": "Tern",
+    "paid": "Warp",
+    "url": "/comparativo/tern/"
+  },
+  {
+    "slug": "openultron",
+    "title": "OpenUltron — assistente de voz com IA gratuito e open source para Windows e Android, alternativa ao ChatGPT Plus",
+    "short": "OpenUltron vs ChatGPT Plus",
+    "category": "Produtividade",
+    "free": "OpenUltron",
+    "paid": "ChatGPT Plus",
+    "url": "/comparativo/openultron/"
+  },
+  {
+    "slug": "horizon",
+    "title": "Horizon — radar de notícias com IA gratuito e open source, alternativa ao Feedly Pro",
+    "short": "Horizon vs Feedly Pro",
+    "category": "Produtividade",
+    "free": "Horizon",
+    "paid": "Feedly Pro",
+    "url": "/comparativo/horizon/"
+  },
+  {
     "slug": "smooth",
     "title": "Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11",
     "short": "Smooth vs Stardock Start11",
