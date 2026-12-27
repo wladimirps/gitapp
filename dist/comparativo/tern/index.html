@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp — GitApp</title>
+<meta name="description" content="Terminal nativo em Rust, gratuito e open source (MIT), com o workspace dentro dele: sessões que sobrevivem a fechar a janela e reiniciar, a mesma sessão no desktop, celular e navegador, blocos de git, arquivos, editor, navegador e chats de agentes ao lado do shell, sem Electron nem Chromium embutido.">
+<meta property="og:title" content="Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp — GitApp">
+<meta property="og:description" content="Terminal nativo em Rust, gratuito e open source (MIT), com o workspace dentro dele: sessões que sobrevivem a fechar a janela e reiniciar, a mesma sessão no desktop, celular e navegador, blocos de git, arquivos, editor, navegador e chats de agentes ao lado do shell, sem Electron nem Chromium embutido.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/tern-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/tern-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Desenvolvimento</span>
+<h1>Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp</h1>
+<p class="lede">Terminal nativo em Rust, gratuito e open source (MIT), com o workspace dentro dele: sessões que sobrevivem a fechar a janela e reiniciar, a mesma sessão no desktop, celular e navegador, blocos de git, arquivos, editor, navegador e chats de agentes ao lado do shell, sem Electron nem Chromium embutido.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-26 · Linguagem: Rust · <a href="https://github.com/stencil-hq/tern" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/tern-paid.svg" alt="Warp" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Warp</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Terminal moderno com blocos de comando, editor de entrada e agente de IA integrado</li><li>Build inclui US$ 20/mês de uso de agente a preços de API, com modelos de ponta hospedados</li><li>Agentes na nuvem, CLI do agente e conversas sincronizadas entre aparelhos</li><li>Indexação de até 40 bases de código no Build, com limites altos de arquivos</li><li>Warp Drive para workflows, notebooks e colaboração em equipe</li><li>macOS, Windows e Linux, com suporte por e-mail nos planos pagos</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">Terminal gratuito (plano Free, US$ 0, sem uso de agente incluído); Build: US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, com US$ 20/mês de uso de agente incluído a preços de API; Max: US$ 180/mês no anual (US$ 200 no mensal). Página oficial warp.dev/pricing, verificada em 26/12/2026</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.warp.dev/pricing?product=warp" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/tern-free.svg" alt="Tern" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>Tern</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Terminal nativo em Rust, sem Electron nem Chromium embutido</li><li>Sessões persistem ao fechar a janela ou reiniciar, com tela e histórico salvos</li><li>Mesma sessão no desktop, iPhone, iPad, Android e navegador, inclusive servidor remoto</li><li>Blocos integrados: git, editor com LSP, arquivos, navegador, Jupyter, SQLite e kanban</li><li>Chats de agentes (Claude Code, Codex, Copilot e ACP) ao lado do shell</li><li>Gratuito e open source (MIT), com SDKs, plugins Luau e interface em 43 idiomas</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://build.stencil.so/tern" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/stencil-hq/tern" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">Terminal gratuito (plano Free, US$ 0, sem uso de agente incluído); Build: US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, com US$ 20/mês de uso de agente incluído a preços de API; Max: US$ 180/mês no anual (US$ 200 no mensal). Página oficial warp.dev/pricing, verificada em 26/12/2026</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 216/ano (Warp Build no plano anual), para quem não precisa do uso de IA incluído do Warp</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~3.361</div></div>
+</div>
+<div class="prose">
+<p>O Tern é um terminal gratuito e open source (MIT), escrito em Rust pela Stencil Labs, que tenta juntar num lugar só o que hoje fica espalhado entre terminal, editor, navegador e apps de agente. A interface é nativa (DOM retido, motor de CSS e renderizador GPU próprios, sem web view nem Chromium embutido) e os painéis rodam num daemon de sessão por usuário: você fecha a janela, sai do Tern ou reinicia a máquina e cada painel volta no seu diretório, com a tela e o histórico salvos — inclusive uma conversa de agente no meio. A mesma sessão pode ser aberta no macOS, Windows e Linux, nos apps de iPhone, iPad e Android e numa aba do navegador: digita num aparelho, os outros acompanham, e dá para servir sessões de um servidor remoto sobre QUIC.</p><p>Ao lado do shell ficam 13 blocos integrados: cliente git, editor de código com language servers e modo Vim, Markdown que edita como documento, prévia de imagens, PDFs e mídia, painel de arquivos, navegador, Jupyter, SQLite, kanban do seu TODO.md, canvas, tarefas e chats de agentes (Claude Code, Codex, Copilot, Antigravity ou qualquer agente ACP) desenhados nativamente. Programas podem descrever a própria interface pelo Tern Surface Protocol e virar diagramas Mermaid, matemática TeX e páginas vivas dentro do terminal; 73 “lentes” transformam a saída de git, cargo, docker, kubectl e terraform em tabelas e árvores. Há SDKs em Rust, Python, Go e TypeScript, plugins em Luau sandboxed, 43 idiomas de interface e compatibilidade com o núcleo do kitty e o modo de controle do tmux.</p><p>O equivalente pago é o Warp, o terminal moderno com agente de IA integrado: o terminal em si é gratuito, e o plano pago de entrada é o Build, a US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, incluindo US$ 20/mês de uso de agente a preços de API, modelos de ponta hospedados, agentes na nuvem e indexação ampla de código. O Tern não inclui uso de IA nem modelos hospedados — os agentes que você já tem (e paga) rodam dentro dele —, mas entrega o workspace, a persistência de sessão e o acesso de qualquer tela sem assinatura, economizando os US$ 216/ano do Build para quem não precisa do pacote de IA do Warp. Veja o aviso abaixo.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>Tern <span class="free-col">(grátis)</span></th><th>Warp (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>Terminal gratuito (plano Free, US$ 0, sem uso de agente incluído); Build: US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, com US$ 20/mês de uso de agente incluído a preços de API; Max: US$ 180/mês no anual (US$ 200 no mensal). Página oficial warp.dev/pricing, verificada em 26/12/2026</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>Terminal gratuito (plano Free, US$ 0, sem uso de agente incluído); Build: US$ 18/mês no plano anual (US$ 216/ano) ou US$ 20/mês no mensal, com US$ 20/mês de uso de agente incluído a preços de API; Max: US$ 180/mês no anual (US$ 200 no mensal). Página oficial warp.dev/pricing, verificada em 26/12/2026</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 216/ano (Warp Build no plano anual), para quem não precisa do uso de IA incluído do Warp</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> Projeto muito jovem no GitHub (repositório criado em 08/12/2026, ainda com poucas releases): espere arestas e mudanças rápidas, e teste antes de virar seu terminal principal. O Tern não inclui uso de IA nem modelos hospedados — os agentes rodam com as suas próprias assinaturas e chaves. Como ele mantém sessões vivas, serve acesso remoto e pode ser controlado por scripts e plugins, instale só dos canais oficiais, revise scripts de instalação antes de executar e trate o acesso remoto (relay e chaves) com o mesmo cuidado de um SSH.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe só dos canais oficiais: instaladores e arquivos para cada plataforma em build.stencil.so/tern, ou o instalador de uma linha do site oficial (stencil.so/tern) — confira o script antes de executar, como em qualquer curl | sh.</li><li>Abra o Tern e rode seus comandos normalmente: os painéis ficam no daemon de sessão, então fechar a janela não encerra o seu trabalho.</li><li>Use o ⌘K (ou o atalho da sua plataforma) para abrir blocos ao lado do shell: git, arquivos, editor, navegador ou o chat do seu agente.</li><li>Para continuar de outra tela, instale o app do celular ou sirva a sessão no navegador; para um servidor, tern remote setup instala o Tern via seu próprio SSH, sem sudo.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://build.stencil.so/tern" target="_blank" rel="noopener">⬇ Baixar Tern grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/stencil-hq/tern" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.warp.dev/pricing?product=warp" target="_blank" rel="noopener">Ver Warp ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ftern%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ftern%2F&text=Tern%20%E2%80%94%20terminal%20com%20workspace%20integrado%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Warp" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ftern%2F&text=Tern%20%E2%80%94%20terminal%20com%20workspace%20integrado%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Warp" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Tern%20%E2%80%94%20terminal%20com%20workspace%20integrado%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Warp%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Ftern%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor Alma vs Cursor Alma Cursor Desenvolvimento">
+
+<a class="banner" href="/comparativo/alma/" aria-label="Alma vs Cursor">
+  <span class="banner-side banner-paid has-img" style="background:#111111">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/alma-paid.svg" alt="Cursor" loading="lazy" decoding="async"><span class="banner-mono">CU</span>
+    <span class="banner-name">Cursor</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/alma-free.svg" alt="Alma" loading="lazy" decoding="async"><span class="banner-mono">AL</span>
+    <span class="banner-name">Alma</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/alma/">Alma — harness de agentes de IA gratuito e open source, alternativa ao Cursor</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 25 de dez. de 2026</div>
+  <p>Harness de agentes de IA gratuito e open source (MIT) e cliente gráfico do herdr para macOS, Windows, Linux, iPhone e Android: mostra agentes Claude Code, Codex e pi como chats, avisa qual precisa de você e deixa responder do computador ou do celular, com agente próprio, skills, MCP e navegador embutido.</p>
+  <a class="btn btn-leia" href="/comparativo/alma/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F&text=Alma%20%E2%80%94%20harness%20de%20agentes%20de%20IA%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Cursor" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F&text=Alma%20%E2%80%94%20harness%20de%20agentes%20de%20IA%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Cursor" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Alma%20%E2%80%94%20harness%20de%20agentes%20de%20IA%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Cursor%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Falma%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="OpenIDEA — IDE gratuita em Rust no estilo do IntelliJ IDEA, alternativa ao IntelliJ IDEA Ultimate OpenIDEA vs IntelliJ IDEA Ultimate OpenIDEA IntelliJ IDEA Ultimate Desenvolvimento">
+
+<a class="banner" href="/comparativo/openidea/" aria-label="OpenIDEA vs IntelliJ IDEA Ultimate">
+  <span class="banner-side banner-paid has-img" style="background:#000000">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openidea-paid.svg" alt="IntelliJ IDEA Ultimate" loading="lazy" decoding="async"><span class="banner-mono">IJ</span>
+    <span class="banner-name">IntelliJ IDEA Ultimate</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/openidea-free.svg" alt="OpenIDEA" loading="lazy" decoding="async"><span class="banner-mono">OI</span>
+    <span class="banner-name">OpenIDEA</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/openidea/">OpenIDEA — IDE gratuita em Rust no estilo do IntelliJ IDEA, alternativa ao IntelliJ IDEA Ultimate</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 22 de dez. de 2026</div>
+  <p>IDE gratuita e nativa com núcleo em Rust no estilo do IntelliJ IDEA: mesmo keymap, tool windows e Search Everywhere, editor, debugger, Git, terminal e clientes de banco de dados e HTTP para mais de 60 linguagens — open source (Apache-2.0).</p>
+  <a class="btn btn-leia" href="/comparativo/openidea/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F&text=OpenIDEA%20%E2%80%94%20IDE%20gratuita%20em%20Rust%20no%20estilo%20do%20IntelliJ%20IDEA%2C%20alternativa%20ao%20IntelliJ%20IDEA%20Ultimate" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F&text=OpenIDEA%20%E2%80%94%20IDE%20gratuita%20em%20Rust%20no%20estilo%20do%20IntelliJ%20IDEA%2C%20alternativa%20ao%20IntelliJ%20IDEA%20Ultimate" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=OpenIDEA%20%E2%80%94%20IDE%20gratuita%20em%20Rust%20no%20estilo%20do%20IntelliJ%20IDEA%2C%20alternativa%20ao%20IntelliJ%20IDEA%20Ultimate%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fopenidea%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Origami Studio — prototipagem interativa da Meta, agora open source, para macOS Origami Studio vs ProtoPie Origami Studio ProtoPie Desenvolvimento">
+
+<a class="banner" href="/comparativo/origami-studio/" aria-label="Origami Studio vs ProtoPie">
+  <span class="banner-side banner-paid has-img" style="background:#7B61FF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/origami-studio-paid.svg" alt="ProtoPie" loading="lazy" decoding="async"><span class="banner-mono">PP</span>
+    <span class="banner-name">ProtoPie</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/origami-studio-free.svg" alt="Origami Studio" loading="lazy" decoding="async"><span class="banner-mono">OR</span>
+    <span class="banner-name">Origami Studio</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/origami-studio/">Origami Studio — prototipagem interativa da Meta, agora open source, para macOS</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 19 de dez. de 2026</div>
+  <p>Monte a interface no canvas, conecte gestos, lógica e animação no editor de patches e veja o resultado ao vivo na tela ou no iPhone/iPad pelo Origami Viewer — a ferramenta de prototipagem da Meta, com o código-fonte aberto sob Apache-2.0.</p>
+  <a class="btn btn-leia" href="/comparativo/origami-studio/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F&text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F&text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Origami%20Studio%20%E2%80%94%20prototipagem%20interativa%20da%20Meta%2C%20agora%20open%20source%2C%20para%20macOS%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Forigami-studio%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
