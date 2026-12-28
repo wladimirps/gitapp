@@ -7987,6 +7987,177 @@
    ],
    "title": "Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp",
    "warning": "Projeto muito jovem no GitHub (repositório criado em 08/12/2026, ainda com poucas releases): espere arestas e mudanças rápidas, e teste antes de virar seu terminal principal. O Tern não inclui uso de IA nem modelos hospedados — os agentes rodam com as suas próprias assinaturas e chaves. Como ele mantém sessões vivas, serve acesso remoto e pode ser controlado por scripts e plugins, instale só dos canais oficiais, revise scripts de instalação antes de executar e trate o acesso remoto (relay e chaves) com o mesmo cuidado de um SSH."
+  },
+  {
+   "body": [
+    "O Bloodshot inverte o fluxo tradicional de edição: em vez de arrastar clipes numa linha do tempo, você escreve o filme em código (na linguagem Blood) e compila tudo para um único binário nativo de cerca de 5 MB. No mesmo código ficam modelagem 3D com texturas PBR procedurais e importação/exportação glTF/GLB, path tracing com materiais OpenPBR e câmeras físicas, simulações de fluidos, fogo, fumaça e tecido, motion graphics 2D com máscaras e rastreamento, composição, edição multitrilha com rampas de velocidade e LUTs, e mixagem de som com masterização em loudness BS.1770-4. Cada quadro renderiza de forma independente e determinística: dá para conferir, dividir a renderização entre máquinas e obter sempre os mesmos pixels e o mesmo áudio, com exportação em H.264, HEVC, ProRes e EXR.",
+    "O equivalente pago é o Adobe Premiere (o antigo Premiere Pro), o editor de vídeo profissional da Adobe, com edição por texto, máscaras e rastreamento com IA, mixagem de áudio assistida, correção de cor, integração com Photoshop e After Effects e créditos generativos mensais. Na página oficial da Adobe no Brasil, o Premiere individual custa R$ 72,09/mês no plano anual cobrado mensalmente, ou seja, R$ 865,08 por ano. O Bloodshot é gratuito e open source (MIT), então a economia potencial é esse valor anual — mas a troca não é um para um: quem edita vídeo gravado no dia a dia, com prazos e clientes, continua precisando de um editor de linha do tempo como o Premiere; o Bloodshot faz sentido para quem quer gerar filmes, animações e motion graphics a partir de código, com controle total e reprodutibilidade.",
+    "O projeto é muito jovem: nasceu no fim de dezembro de 2026, está na versão 0.1.0 e os próprios autores avisam que vai mudar muito, sem compatibilidade garantida antes da 1.0. Há builds oficiais para macOS Apple Silicon e Linux x86_64 (Windows é experimental, compilando do código-fonte). Trate como uma ferramenta promissora para experimentar e prototipar, não como substituto imediato do seu editor principal. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-27",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/anomalyco/bloodshot/releases/latest",
+    "features": [
+     "Filme inteiro em código: 3D, VFX, motion 2D, edição e som no mesmo projeto",
+     "Path tracing com OpenPBR, câmeras físicas e grade AgX/OCIO",
+     "Simulações de fluidos, fogo, fumaça, fratura, tecido e rigging com lip-sync",
+     "Renderização determinística quadro a quadro, divisível entre máquinas",
+     "Exporta H.264, HEVC, ProRes e EXR; binário nativo de ~5 MB",
+     "Gratuito e open source (MIT), para macOS Apple Silicon e Linux x86_64"
+    ],
+    "github": "https://github.com/anomalyco/bloodshot",
+    "license": "MIT",
+    "name": "Bloodshot",
+    "short": "BS"
+   },
+   "howto": [
+    "Baixe só dos canais oficiais: a página de releases do GitHub do projeto (macOS Apple Silicon e Linux x86_64) ou o Homebrew indicado no README; confira qualquer script de instalação antes de executá-lo.",
+    "Comece pelos filmes de exemplo do repositório (como o Celadon, um estudo 3D de 2 segundos) e renderize um quadro parado para ver o resultado sem esperar o filme inteiro.",
+    "Ajuste parâmetros tipados pela linha de comando para iterar rápido e só renderize a sequência completa quando o quadro estiver certo.",
+    "Guarde o código do filme no seu controle de versão: como a saída é determinística, o mesmo código gera sempre o mesmo filme."
+   ],
+   "language": "Blood",
+   "paid": {
+    "color": "#2A0A4A",
+    "features": [
+     "Editor de vídeo profissional com linha do tempo, edição por texto e multicâmera",
+     "Máscaras, rastreamento e ferramentas de IA (Firefly e parceiros) com créditos generativos mensais",
+     "Correção de cor, mixagem de áudio assistida e títulos animados com modelos",
+     "Integração com Photoshop, After Effects, Illustrator e Frame.io",
+     "Desktop e celular, com suporte oficial da Adobe e atualizações contínuas"
+    ],
+    "name": "Adobe Premiere",
+    "price": "R$ 72,09/mês no plano anual cobrado mensalmente (R$ 865,08/ano), app individual. Página oficial de planos da Adobe Brasil, verificada em 27/12/2026",
+    "savings": "R$ 865,08/ano (Premiere individual no plano anual)",
+    "short": "PR",
+    "url": "https://www.adobe.com/br/creativecloud/plans.html"
+   },
+   "short": "Bloodshot vs Adobe Premiere",
+   "slug": "bloodshot",
+   "stars": "~4.610",
+   "summary": "Estúdio de cinema code-first gratuito e open source (MIT): você escreve o filme em código e o Bloodshot junta modelagem 3D, path tracing, simulação, motion graphics 2D, composição, edição e mixagem de som num único binário nativo, com renderização determinística quadro a quadro.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "Bloodshot — estúdio de cinema em código, gratuito e open source, alternativa ao Adobe Premiere",
+   "warning": "Projeto recém-lançado (versão 0.1.0, repositório criado em 25/12/2026): os autores avisam que ele vai mudar muito e que não há garantia de compatibilidade antes da 1.0, então filmes escritos hoje podem precisar de ajustes. Ele não substitui um editor de linha do tempo para vídeo gravado — é um estúdio em código, pensado para gerar filmes e animações programaticamente. Builds oficiais só para macOS Apple Silicon e Linux x86_64; no Windows, o caminho é compilar do código-fonte (experimental)."
+  },
+  {
+   "body": [
+    "O LightCraft é um quarto escuro digital completo num app nativo só, escrito do zero em Rust puro para macOS, Windows e Linux (e no navegador, via WebAssembly). Todo ajuste é não destrutivo — os originais nunca são tocados — e passa por um pipeline de 32 bits em ponto flutuante, com gama ampla: exposição, contraste, realces e sombras com mapeamento local de tons, balanço de branco, vibrance que protege tons de pele, mixer de cores de 8 bandas, rodas de color grading de 3 vias, textura, clareza, dehaze, vinheta e grão de filme, além de curvas paramétricas e por pontos. A decodificação RAW é nativa (DNG, CR2, ARW, NEF, RAF inclusive X-Trans, RW2, PEF e ORF) e o pipeline em GPU responde em poucos milissegundos a cada movimento de controle.",
+    "Na organização, ele traz álbuns aninhados em pastas, avaliações, flags, etiquetas de cor, busca por campos (câmera, ISO, data, palavra-chave) e grades virtualizadas que aguentam catálogos grandes. As máscaras incluem pincel, gradientes linear e radial e seleções por luminância, cor, céu, assunto e fundo, com 17 ajustes locais por máscara; são 41 presets embutidos, com controle de intensidade, e dá para copiar e sincronizar edições entre fotos. Tudo roda local: sem conta, sem nuvem, sem telemetria e sem assinatura — diferente do Lightroom, em que a biblioteca vive sincronizada nos servidores da Adobe.",
+    "O equivalente pago é o Adobe Lightroom: na página oficial da Adobe no Brasil, o plano individual custa R$ 37,59/mês no anual cobrado mensalmente (R$ 451,08/ano), incluindo Lightroom para desktop, celular e web, o Lightroom Classic e 1 TB de nuvem; o plano Fotografia, com Photoshop junto, sai por R$ 62,68/mês. O LightCraft é gratuito e open source (MIT ou Apache-2.0), então a economia é de R$ 451,08/ano em relação ao plano individual — em troca, você abre mão da sincronização em nuvem, dos apps móveis e dos recursos de IA generativa da Adobe. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-27",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/storytold/lightcraft/releases/latest",
+    "features": [
+     "Revelação RAW não destrutiva em pipeline de 32 bits, originais intocados",
+     "Luz, cor, efeitos, curvas, mixer de 8 bandas e color grading de 3 vias",
+     "Máscaras por pincel, gradientes, luminância, cor, céu, assunto e fundo",
+     "Biblioteca com álbuns, avaliações, flags e busca por campos, sem nuvem",
+     "41 presets embutidos e sincronização de edições entre fotos",
+     "Nativo em Rust para macOS, Windows, Linux e web; sem conta nem telemetria"
+    ],
+    "github": "https://github.com/storytold/lightcraft",
+    "license": "MIT ou Apache-2.0",
+    "name": "LightCraft",
+    "short": "LC"
+   },
+   "howto": [
+    "Baixe o instalador da sua plataforma na página de releases do GitHub do projeto (Windows, macOS universal, AppImage/.deb/.rpm no Linux) e confira o checksum SHA256 publicado junto aos arquivos.",
+    "Aponte o LightCraft para a pasta das suas fotos: ele monta a biblioteca local sem mover nem alterar os arquivos originais.",
+    "Revele uma foto RAW com os painéis de luz e cor, teste o antes/depois e exporte uma cópia para comparar com o seu fluxo atual.",
+    "Importe seus presets ou monte os seus e sincronize a edição para o restante da série antes de migrar o catálogo inteiro."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#31A8FF",
+    "features": [
+     "Edição e organização de fotos no desktop, celular e web, com sincronização em nuvem",
+     "Lightroom Classic incluído e 1 TB de armazenamento no plano individual",
+     "Remoção de elementos e desfoque com IA generativa, presets premium",
+     "Máscaras de assunto, céu e fundo com IA e ajustes seletivos",
+     "Tutoriais guiados, fontes e suporte oficial da Adobe"
+    ],
+    "name": "Adobe Lightroom",
+    "price": "R$ 37,59/mês no plano anual cobrado mensalmente (R$ 451,08/ano), plano individual com 1 TB de nuvem; plano Fotografia (com Photoshop) R$ 62,68/mês. Página oficial de planos do Lightroom da Adobe Brasil, verificada em 27/12/2026",
+    "savings": "R$ 451,08/ano (Lightroom individual no plano anual)",
+    "short": "LR",
+    "url": "https://www.adobe.com/br/products/photoshop-lightroom/plans.html"
+   },
+   "short": "LightCraft vs Adobe Lightroom",
+   "slug": "lightcraft",
+   "stars": "~17.342",
+   "summary": "Biblioteca de fotos e revelador RAW não destrutivo, gratuito e open source (MIT ou Apache-2.0), escrito do zero em Rust puro: ajustes de luz, cor e efeitos, máscaras precisas, presets, organização completa e nenhum cadastro, nuvem ou assinatura — suas fotos ficam na sua máquina.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "LightCraft — revelador RAW não destrutivo gratuito e open source, alternativa ao Adobe Lightroom",
+   "warning": "Projeto jovem e em movimento rápido (o próprio selo do repositório diz isso): espere mudanças frequentes e confira as notas de cada versão. Não há sincronização em nuvem nem apps de celular — a biblioteca é local, então backup das fotos e do catálogo é por sua conta. Máscaras por objeto/descrição e reconhecimento de rostos usam modelos opcionais instalados à parte, com termos próprios; e catálogos e presets do Lightroom não migram automaticamente — teste com uma cópia das suas fotos antes de trocar de vez."
+  },
+  {
+   "body": [
+    "O OpenBar é um app de gráficos de mercado nativo, compilado em Go (sem Electron nem Chromium embutido), que roda em Windows 10/11, macOS 13+ e Linux num binário leve — cerca de 5,5 MB no macOS e 7,2 MB no Windows. Ele cobre cripto (mais de 1.300 pares na Binance, além de Bybit e MEXC), futuros CME, forex e ações americanas e de outros mercados a partir de feeds públicos, sem login, sem assinatura e sem chave de API para os gráficos. São 8 tipos de gráfico (incluindo Heikin Ashi, Renko e Baseline), 12 timeframes, comparação normalizada entre ativos, watchlists com busca global, screener técnico e book de ofertas L2 de cripto ao vivo.",
+    "Na análise, ele traz 38 indicadores e estratégias embutidos (incluindo VPVR, SMC e VWAP ancorado), 17 ferramentas de desenho, todos os 41 layouts multigráfico de 2 a 8 painéis, alertas de preço com notificação do sistema, bar replay com paper trading e compatibilidade com Pine Script v5/v6: dá para colar indicadores e estratégias do TradingView, rodar backtesting com a função strategy() e guardar scripts próprios numa pasta com recarregamento automático. Tudo fica local, sem telemetria, e há uma API HTTP opcional só na sua máquina para scripts e agentes.",
+    "O equivalente pago é o TradingView Premium: na página oficial de preços, ele custa US$ 59,95/mês na cobrança anual, ou seja, US$ 719,40 por ano (impostos podem ser acrescentados conforme o país), com 8 gráficos por aba, 25 indicadores por gráfico, 400 alertas de preço e 400 técnicos que não expiram, 20 mil barras históricas e até 6 assinaturas de dados em tempo real. O OpenBar é gratuito e open source (MIT), então a economia potencial é de US$ 719,40/ano para quem usa principalmente os gráficos — mas ele não tem sincronização em nuvem, comunidade, dados oficiais de bolsas nem execução de ordens em corretora, e alguns feeds públicos têm atraso. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-27",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/margbug01/OpenBar/releases/latest",
+    "features": [
+     "App nativo em Go, sem Electron, login, assinatura ou chave de API",
+     "Cripto, futuros CME, forex e ações a partir de feeds públicos",
+     "41 layouts multigráfico, 8 tipos de gráfico e 12 timeframes",
+     "38 indicadores embutidos e Pine Script v5/v6 com backtesting",
+     "Alertas de preço no desktop e bar replay com paper trading",
+     "Gratuito e open source (MIT), leve: ~5,5 MB no macOS, ~7,2 MB no Windows"
+    ],
+    "github": "https://github.com/margbug01/OpenBar",
+    "license": "MIT",
+    "name": "OpenBar",
+    "short": "OB"
+   },
+   "howto": [
+    "Baixe a versão da sua plataforma na página de releases do GitHub do projeto (DMG no macOS, ZIP no Windows, .deb/.rpm no Linux) — só dos canais oficiais.",
+    "Abra o app e busque um ativo com Ctrl+K (ou Cmd+K no Mac): cripto e os demais mercados públicos carregam sem cadastro nem chave de API.",
+    "Monte seu layout multigráfico, adicione indicadores e cole um Pine Script seu para testar a compatibilidade com o que você já usa.",
+    "Configure alertas de preço e use o bar replay com paper trading para treinar antes de qualquer decisão com dinheiro real."
+   ],
+   "language": "Go",
+   "paid": {
+    "color": "#131722",
+    "features": [
+     "8 gráficos por aba e 25 indicadores por gráfico, desenhos ilimitados",
+     "400 alertas de preço e 400 técnicos que não expiram",
+     "20 mil barras históricas e até 6 assinaturas de dados em tempo real",
+     "Pine Script completo, screeners, bar replay e dados de bolsas do mundo todo",
+     "Web, desktop e celular sincronizados, com comunidade e suporte prioritário"
+    ],
+    "name": "TradingView Premium",
+    "price": "US$ 59,95/mês na cobrança anual (US$ 719,40/ano), impostos podem ser acrescentados conforme o país. Página oficial de preços do TradingView, verificada em 27/12/2026",
+    "savings": "US$ 719,40/ano (TradingView Premium na cobrança anual)",
+    "short": "TV",
+    "url": "https://www.tradingview.com/pricing/"
+   },
+   "short": "OpenBar vs TradingView Premium",
+   "slug": "openbar",
+   "stars": "~1.103",
+   "summary": "App nativo gratuito e open source (MIT) para Windows, macOS e Linux, em Go e sem Electron, login ou chave de API: cripto, futuros CME, forex e ações, Pine Script v5/v6 com backtesting, 41 layouts multigráfico, alertas de preço e bar replay com paper trading.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "OpenBar — gráficos de mercado nativos gratuitos e open source, alternativa ao TradingView Premium",
+   "warning": "O OpenBar é uma ferramenta de análise, não uma corretora: ele não executa ordens ao vivo nem dá recomendação de investimento, e o paper trading é simulação local. Parte dos feeds públicos tem atraso (futuros CME com 10 minutos, por exemplo) e a cobertura de bolsas é menor que a do TradingView, que vende dados oficiais em tempo real. O Pine Script ainda não cobre tudo (faltam, por exemplo, bibliotecas importadas e alguns tipos), e os binários não têm assinatura comercial, então o Windows e o macOS podem mostrar avisos na primeira abertura — baixe só das releases oficiais e confira o SHA-256 publicado quando houver."
   }
  ],
  "site": {

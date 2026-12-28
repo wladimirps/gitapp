@@ -1,5 +1,32 @@
 [
   {
+    "slug": "openbar",
+    "title": "OpenBar — gráficos de mercado nativos gratuitos e open source, alternativa ao TradingView Premium",
+    "short": "OpenBar vs TradingView Premium",
+    "category": "Produtividade",
+    "free": "OpenBar",
+    "paid": "TradingView Premium",
+    "url": "/comparativo/openbar/"
+  },
+  {
+    "slug": "lightcraft",
+    "title": "LightCraft — revelador RAW não destrutivo gratuito e open source, alternativa ao Adobe Lightroom",
+    "short": "LightCraft vs Adobe Lightroom",
+    "category": "Multimídia",
+    "free": "LightCraft",
+    "paid": "Adobe Lightroom",
+    "url": "/comparativo/lightcraft/"
+  },
+  {
+    "slug": "bloodshot",
+    "title": "Bloodshot — estúdio de cinema em código, gratuito e open source, alternativa ao Adobe Premiere",
+    "short": "Bloodshot vs Adobe Premiere",
+    "category": "Multimídia",
+    "free": "Bloodshot",
+    "paid": "Adobe Premiere",
+    "url": "/comparativo/bloodshot/"
+  },
+  {
     "slug": "tern",
     "title": "Tern — terminal com workspace integrado gratuito e open source, alternativa ao Warp",
     "short": "Tern vs Warp",
