@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PocketNT — programas do Windows rodando no Android sem máquina virtual, alternativa gratuita ao Microsoft Windows 365 — GitApp</title>
+<meta name="description" content="Kernel NT em modo de usuário, gratuito e open source (GPL-3.0), que roda programas do Windows no Android sem máquina virtual: ARM64 nativo no processador do celular e x64/x86 32-bit pelo tradutor Prism do próprio Windows.">
+<meta property="og:title" content="PocketNT — programas do Windows rodando no Android sem máquina virtual, alternativa gratuita ao Microsoft Windows 365 — GitApp">
+<meta property="og:description" content="Kernel NT em modo de usuário, gratuito e open source (GPL-3.0), que roda programas do Windows no Android sem máquina virtual: ARM64 nativo no processador do celular e x64/x86 32-bit pelo tradutor Prism do próprio Windows.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/pocketnt-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/pocketnt-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Utilitários</span>
+<h1>PocketNT — programas do Windows rodando no Android sem máquina virtual, alternativa gratuita ao Microsoft Windows 365</h1>
+<p class="lede">Kernel NT em modo de usuário, gratuito e open source (GPL-3.0), que roda programas do Windows no Android sem máquina virtual: ARM64 nativo no processador do celular e x64/x86 32-bit pelo tradutor Prism do próprio Windows.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-28 · Linguagem: C++ · <a href="https://github.com/everettjf/PocketNT" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/pocketnt-paid.svg" alt="Microsoft Windows 365" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Microsoft Windows 365</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>PC completo do Windows na nuvem da Microsoft, acessível de qualquer aparelho</li><li>Configurações de 2 a 32 vCPU, até 128 GB de RAM e 2 TB, incluindo opções com GPU</li><li>Gerenciamento centralizado com Microsoft Intune para empresas</li><li>Desktop, aplicativos e dados sempre sincronizados na nuvem</li><li>Suporte e infraestrutura oficiais da Microsoft</li></ul>
+    <div class="price-line"><span class="from">A partir de</span><span class="price">US$ 28,00 por usuário/mês no plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB), totalizando US$ 336,00/ano, sem impostos e com requisitos de licenciamento. Página oficial de preços da Microsoft, verificada em 28/12/2026</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing?pricing-tab=2" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/pocketnt-free.svg" alt="PocketNT" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>PocketNT</h2>
+    <div class="role">Licença: GPL-3.0</div>
+    <ul><li>Programas do Windows no Android sem máquina virtual: ARM64 nativo na CPU do celular</li><li>x64 e x86 32-bit pelo tradutor Prism do próprio Windows 11 para Arm</li><li>Área de trabalho, menu Iniciar, barra de tarefas, Explorer e arquivos do celular como unidade</li><li>Edge, VS Code, LibreOffice, VLC, 7-Zip, Git, Node.js e Python entre os programas que já rodam</li><li>Direct3D 11 na GPU via Vulkan, som pelo Android e instaladores MSI</li><li>Gratuito e open source (GPL-3.0), sem root e sem computador para instalar</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://github.com/everettjf/PocketNT/releases/latest" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/everettjf/PocketNT" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">US$ 28,00 por usuário/mês no plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB), totalizando US$ 336,00/ano, sem impostos e com requisitos de licenciamento. Página oficial de preços da Microsoft, verificada em 28/12/2026</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 336,00/ano (Windows 365 Enterprise mais simples)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">GPL-3.0</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~1.738</div></div>
+</div>
+<div class="prose">
+<p>O PocketNT carrega programas do Windows sem modificação e as DLLs da própria Microsoft dentro de processos comuns do Android, respondendo às chamadas de sistema que eles fazem — não há máquina virtual nem emulação do processador. Programas ARM64 rodam direto na CPU do celular; programas x64 e x86 de 32 bits rodam pelo Prism, o tradutor do Windows 11 para Arm, que o PocketNT executa. Ele traz área de trabalho, menu Iniciar próprio com busca, barra de tarefas, Explorer, área de transferência compartilhada com o Android e os arquivos do celular como uma unidade.</p><p>Segundo o projeto, já funcionam Edge, Firefox, Visual Studio Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js e Python, além de instaladores MSI, .NET, PowerShell, Direct3D 11 na GPU do celular via Vulkan e som pelo Android. Para instalar, é preciso um celular ou tablet arm64 com Android 10 ou mais novo, cerca de 14 GB livres e uma licença do Windows 11: o APK baixa o Windows (6,4 GB) dos servidores da Microsoft, confere e instala, sem computador e sem root.</p><p>O equivalente pago para ter Windows em qualquer aparelho é o Microsoft Windows 365, o PC na nuvem da Microsoft: na página oficial de preços, o plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB) custa US$ 28,00 por usuário/mês, ou US$ 336,00 por ano, com requisitos de licenciamento adicionais. O PocketNT é gratuito e open source (GPL-3.0) e roda no seu próprio aparelho, sem mensalidade de nuvem — mas é um projeto jovem, testado em um único aparelho, e você continua precisando da licença do Windows. Veja o aviso abaixo.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>PocketNT <span class="free-col">(grátis)</span></th><th>Microsoft Windows 365 (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>US$ 28,00 por usuário/mês no plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB), totalizando US$ 336,00/ano, sem impostos e com requisitos de licenciamento. Página oficial de preços da Microsoft, verificada em 28/12/2026</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>US$ 28,00 por usuário/mês no plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB), totalizando US$ 336,00/ano, sem impostos e com requisitos de licenciamento. Página oficial de preços da Microsoft, verificada em 28/12/2026</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 336,00/ano (Windows 365 Enterprise mais simples)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (GPL-3.0)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O PocketNT é muito jovem (primeira versão pública em dezembro de 2026) e foi testado em um único aparelho, um Pixel 10 Pro: muitos programas ainda não abrem, e não funcionam ainda a Microsoft Store e apps empacotados, impressão, som AAC, firewall e agendador de tarefas do Windows. Na segurança, os programas rodam com os direitos do app Android, mas as fronteiras internas do Windows (permissões, tokens, contêineres) não são aplicadas — não abra nada em que você não confie. A licença GPL-3.0 cobre só o PocketNT: o Windows e os programas que você rodar têm as licenças deles, e você precisa de uma licença válida do Windows 11.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Confira os requisitos: aparelho arm64 com Android 10 ou mais novo, cerca de 14 GB livres e uma licença do Windows 11.</li><li>Baixe o APK na página de releases do GitHub do projeto e abra no celular — só dos canais oficiais.</li><li>Escolha o idioma do Windows, aceite os termos da Microsoft e toque em baixar e instalar: o app baixa os 6,4 GB do Windows dos servidores da Microsoft e instala sozinho.</li><li>Abra os programas pelo menu Iniciar do PocketNT, preferindo as versões ARM64 quando existirem, pois abrem mais rápido.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://github.com/everettjf/PocketNT/releases/latest" target="_blank" rel="noopener">⬇ Baixar PocketNT grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/everettjf/PocketNT" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing?pricing-tab=2" target="_blank" rel="noopener">Ver Microsoft Windows 365 ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpocketnt%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpocketnt%2F&text=PocketNT%20%E2%80%94%20programas%20do%20Windows%20rodando%20no%20Android%20sem%20m%C3%A1quina%20virtual%2C%20alternativa%20gratuita%20ao%20Microsoft%20Windows%20365" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpocketnt%2F&text=PocketNT%20%E2%80%94%20programas%20do%20Windows%20rodando%20no%20Android%20sem%20m%C3%A1quina%20virtual%2C%20alternativa%20gratuita%20ao%20Microsoft%20Windows%20365" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=PocketNT%20%E2%80%94%20programas%20do%20Windows%20rodando%20no%20Android%20sem%20m%C3%A1quina%20virtual%2C%20alternativa%20gratuita%20ao%20Microsoft%20Windows%20365%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fpocketnt%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11 Smooth vs Stardock Start11 Smooth Stardock Start11 Utilitários">
+
+<a class="banner" href="/comparativo/smooth/" aria-label="Smooth vs Stardock Start11">
+  <span class="banner-side banner-paid has-img" style="background:#1B4F9C">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/smooth-paid.svg" alt="Stardock Start11" loading="lazy" decoding="async"><span class="banner-mono">S11</span>
+    <span class="banner-name">Stardock Start11</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/smooth-free.svg" alt="Smooth" loading="lazy" decoding="async"><span class="banner-mono">SM</span>
+    <span class="banner-name">Smooth</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/smooth/">Smooth — barra de tarefas e menu Iniciar gratuitos e open source para Windows 11, alternativa ao Stardock Start11</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 25 de dez. de 2026</div>
+  <p>Shell gratuito e open source (GPL-3.0) em Rust para Windows 11 que substitui barra de tarefas, menu Iniciar, Alt+Tab e configurações rápidas por uma barra flutuante de vidro com painel inicial, busca, área de transferência com imagens e controles de mídia, sem conta nem telemetria.</p>
+  <a class="btn btn-leia" href="/comparativo/smooth/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F&text=Smooth%20%E2%80%94%20barra%20de%20tarefas%20e%20menu%20Iniciar%20gratuitos%20e%20open%20source%20para%20Windows%2011%2C%20alternativa%20ao%20Stardock%20Start11" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F&text=Smooth%20%E2%80%94%20barra%20de%20tarefas%20e%20menu%20Iniciar%20gratuitos%20e%20open%20source%20para%20Windows%2011%2C%20alternativa%20ao%20Stardock%20Start11" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Smooth%20%E2%80%94%20barra%20de%20tarefas%20e%20menu%20Iniciar%20gratuitos%20e%20open%20source%20para%20Windows%2011%2C%20alternativa%20ao%20Stardock%20Start11%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fsmooth%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR RustyRAR vs WinRAR RustyRAR WinRAR Utilitários">
+
+<a class="banner" href="/comparativo/rustyrar/" aria-label="RustyRAR vs WinRAR">
+  <span class="banner-side banner-paid has-img" style="background:#7B2D8B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyrar-paid.svg" alt="WinRAR" loading="lazy" decoding="async"><span class="banner-mono">WR</span>
+    <span class="banner-name">WinRAR</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/rustyrar-free.svg" alt="RustyRAR" loading="lazy" decoding="async"><span class="banner-mono">RR</span>
+    <span class="banner-name">RustyRAR</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/rustyrar/">RustyRAR — gerenciador de arquivos compactados gratuito e open source, alternativa ao WinRAR</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 24 de dez. de 2026</div>
+  <p>Gerenciador de arquivos compactados gratuito e open source (MIT) em Rust para Windows e Linux: ZIP, RAR, 7Z, TAR e ZST, senha AES-256, menu de botão direito no Explorer, prévia do conteúdo e zero anúncios ou telemetria.</p>
+  <a class="btn btn-leia" href="/comparativo/rustyrar/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F&text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F&text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RustyRAR%20%E2%80%94%20gerenciador%20de%20arquivos%20compactados%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20WinRAR%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Frustyrar%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart homelab-diagram vs Lucidchart homelab-diagram Lucidchart Utilitários">
+
+<a class="banner" href="/comparativo/homelab-diagram/" aria-label="homelab-diagram vs Lucidchart">
+  <span class="banner-side banner-paid has-img" style="background:#F26522">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-paid.svg" alt="Lucidchart" loading="lazy" decoding="async"><span class="banner-mono">LU</span>
+    <span class="banner-name">Lucidchart</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/homelab-diagram-free.svg" alt="homelab-diagram" loading="lazy" decoding="async"><span class="banner-mono">HD</span>
+    <span class="banner-name">homelab-diagram</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/homelab-diagram/">homelab-diagram — diagramas de rede do homelab gratuitos e open source, alternativa ao Lucidchart</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 23 de dez. de 2026</div>
+  <p>Editor gratuito de diagramas de rede para homelab que roda no navegador: arrastar switches, roteadores, servidores e VMs, conectar portas, definir redes e VLANs, inventário de dispositivos e exportação PNG/SVG, com dados salvos só no seu navegador e opção self-hosted (Docker ou servidor próprio) — open source (MIT).</p>
+  <a class="btn btn-leia" href="/comparativo/homelab-diagram/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F&text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=homelab-diagram%20%E2%80%94%20diagramas%20de%20rede%20do%20homelab%20gratuitos%20e%20open%20source%2C%20alternativa%20ao%20Lucidchart%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fhomelab-diagram%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
