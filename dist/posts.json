@@ -1,5 +1,32 @@
 [
   {
+    "slug": "puter-everything",
+    "title": "Everything (Puter) — dezenas de apps gratuitos e open source no navegador, alternativa ao Microsoft 365",
+    "short": "Everything (Puter) vs Microsoft 365",
+    "category": "Produtividade",
+    "free": "Everything (Puter)",
+    "paid": "Microsoft 365 Family",
+    "url": "/comparativo/puter-everything/"
+  },
+  {
+    "slug": "pocketnt",
+    "title": "PocketNT — programas do Windows rodando no Android sem máquina virtual, alternativa gratuita ao Microsoft Windows 365",
+    "short": "PocketNT vs Microsoft Windows 365",
+    "category": "Utilitários",
+    "free": "PocketNT",
+    "paid": "Microsoft Windows 365",
+    "url": "/comparativo/pocketnt/"
+  },
+  {
+    "slug": "cinetic",
+    "title": "Cinetic — filmes de lançamento e motion design a partir de código, alternativa gratuita ao Adobe After Effects",
+    "short": "Cinetic vs Adobe After Effects",
+    "category": "Multimídia",
+    "free": "Cinetic",
+    "paid": "Adobe After Effects",
+    "url": "/comparativo/cinetic/"
+  },
+  {
     "slug": "openbar",
     "title": "OpenBar — gráficos de mercado nativos gratuitos e open source, alternativa ao TradingView Premium",
     "short": "OpenBar vs TradingView Premium",

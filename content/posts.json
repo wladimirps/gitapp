@@ -8158,6 +8158,178 @@
    ],
    "title": "OpenBar — gráficos de mercado nativos gratuitos e open source, alternativa ao TradingView Premium",
    "warning": "O OpenBar é uma ferramenta de análise, não uma corretora: ele não executa ordens ao vivo nem dá recomendação de investimento, e o paper trading é simulação local. Parte dos feeds públicos tem atraso (futuros CME com 10 minutos, por exemplo) e a cobertura de bolsas é menor que a do TradingView, que vende dados oficiais em tempo real. O Pine Script ainda não cobre tudo (faltam, por exemplo, bibliotecas importadas e alguns tipos), e os binários não têm assinatura comercial, então o Windows e o macOS podem mostrar avisos na primeira abertura — baixe só das releases oficiais e confira o SHA-256 publicado quando houver."
+  },
+  {
+   "body": [
+    "O Cinetic Studio não é um editor de vídeo com linha do tempo: é uma skill de motion design para agentes de programação como Claude Code e Codex. Você entrega um briefing — lançamento de produto, demonstração de recurso, atualização ou vídeo explicativo — e o agente, guiado pelo Cinetic, escreve o roteiro, anima a arte, corta acompanhando a música e verifica a exportação. O resultado é o filme pronto e também o código-fonte dele, que dá para ajustar e renderizar de novo quando o produto mudar.",
+    "Na versão 3.1, dá para colocar um trecho em movimento dentro de uma palavra, curvar o texto ao longo de um caminho e sincronizar cada palavra com a sua voz. O formato padrão é paisagem 1920 × 1080 a 60 fps, e o pacote traz ferramentas locais de direção, lettering, efeitos de composição, som e revisão quadro a quadro. A renderização local usa Python 3.10+ e FFmpeg; os guias funcionam com o renderizador que você já usa.",
+    "O equivalente pago é o Adobe After Effects: na página oficial de planos da Adobe Brasil, o aplicativo individual sai por R$ 72,09/mês no plano anual cobrado mensalmente (preço exclusivo Brasil), ou seja, R$ 865,08 por ano. O Cinetic é gratuito e open source (MIT), então a economia potencial é de R$ 865,08/ano — mas ele não substitui o After Effects para quem edita manualmente: não há interface visual de composição, e você precisa de um agente de programação (que pode ter custo próprio) para dirigir o trabalho. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-28",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/Leonxlnx/cinetic/releases/latest",
+    "features": [
+     "Skill de motion design para agentes de programação (Claude Code, Codex e outros)",
+     "Do briefing ao filme: roteiro, animação, corte na música e conferência da exportação",
+     "Você recebe o filme e o código editável para renderizar de novo",
+     "Texto em movimento, trechos dentro de palavras e sincronia palavra a palavra com a voz",
+     "Formato padrão 1920 × 1080 a 60 fps, renderização local com Python e FFmpeg",
+     "Gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/Leonxlnx/cinetic",
+    "license": "MIT",
+    "name": "Cinetic",
+    "short": "CI"
+   },
+   "howto": [
+    "Instale a skill no seu agente: rode npx skills add Leonxlnx/cinetic --skill cinetic-studio no terminal, ou use o plug-in do Claude Code/Codex conforme o README do projeto.",
+    "Prepare o ambiente de renderização local com Python 3.10+ e FFmpeg, seguindo as instruções de setup do repositório.",
+    "Peça ao agente um filme curto com um briefing claro, por exemplo: use o Cinetic Studio para fazer um filme de 20 segundos do recurso novo, mostrando antes e depois.",
+    "Revise a exportação, peça ajustes no código gerado e renderize de novo — o projeto do filme fica seu para reaproveitar."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#00005B",
+    "features": [
+     "Animação e composição visual padrão do setor, com linha do tempo manual",
+     "Títulos, logotipos, personagens e efeitos visuais em 2D e 3D",
+     "Integração com Premiere, Photoshop, Illustrator e o restante da Creative Cloud",
+     "Biblioteca de efeitos e plug-ins de centenas de parceiros",
+     "Suporte oficial da Adobe e atualizações contínuas"
+    ],
+    "name": "Adobe After Effects",
+    "price": "R$ 72,09/mês no plano anual cobrado mensalmente (preço exclusivo Brasil, aplicativo individual), totalizando R$ 865,08/ano. Página oficial de planos da Adobe Brasil, verificada em 28/12/2026",
+    "savings": "R$ 865,08/ano (After Effects individual no plano anual)",
+    "short": "AE",
+    "url": "https://www.adobe.com/br/products/aftereffects.html"
+   },
+   "short": "Cinetic vs Adobe After Effects",
+   "slug": "cinetic",
+   "stars": "~15.202",
+   "summary": "Skill gratuita e open source (MIT) para agentes de programação: você passa um briefing e o agente escreve o roteiro, anima a arte, corta no ritmo da música e confere a exportação — você fica com o filme e com o código para alterar depois.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "Cinetic — filmes de lançamento e motion design a partir de código, alternativa gratuita ao Adobe After Effects",
+   "warning": "O Cinetic depende de um agente de programação para funcionar: sem Claude Code, Codex ou similar (que podem exigir assinatura própria), ele não produz nada sozinho, e não oferece a edição manual quadro a quadro do After Effects. O catálogo de sons do Studio aponta para gravações com termos próprios — confira a licença de cada trilha e inclua os créditos exigidos antes de publicar. Baixe só dos canais oficiais do projeto."
+  },
+  {
+   "body": [
+    "O PocketNT carrega programas do Windows sem modificação e as DLLs da própria Microsoft dentro de processos comuns do Android, respondendo às chamadas de sistema que eles fazem — não há máquina virtual nem emulação do processador. Programas ARM64 rodam direto na CPU do celular; programas x64 e x86 de 32 bits rodam pelo Prism, o tradutor do Windows 11 para Arm, que o PocketNT executa. Ele traz área de trabalho, menu Iniciar próprio com busca, barra de tarefas, Explorer, área de transferência compartilhada com o Android e os arquivos do celular como uma unidade.",
+    "Segundo o projeto, já funcionam Edge, Firefox, Visual Studio Code, LibreOffice, Paint.NET, VLC, 7-Zip, Notepad++, Git, Node.js e Python, além de instaladores MSI, .NET, PowerShell, Direct3D 11 na GPU do celular via Vulkan e som pelo Android. Para instalar, é preciso um celular ou tablet arm64 com Android 10 ou mais novo, cerca de 14 GB livres e uma licença do Windows 11: o APK baixa o Windows (6,4 GB) dos servidores da Microsoft, confere e instala, sem computador e sem root.",
+    "O equivalente pago para ter Windows em qualquer aparelho é o Microsoft Windows 365, o PC na nuvem da Microsoft: na página oficial de preços, o plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB) custa US$ 28,00 por usuário/mês, ou US$ 336,00 por ano, com requisitos de licenciamento adicionais. O PocketNT é gratuito e open source (GPL-3.0) e roda no seu próprio aparelho, sem mensalidade de nuvem — mas é um projeto jovem, testado em um único aparelho, e você continua precisando da licença do Windows. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-28",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/everettjf/PocketNT/releases/latest",
+    "features": [
+     "Programas do Windows no Android sem máquina virtual: ARM64 nativo na CPU do celular",
+     "x64 e x86 32-bit pelo tradutor Prism do próprio Windows 11 para Arm",
+     "Área de trabalho, menu Iniciar, barra de tarefas, Explorer e arquivos do celular como unidade",
+     "Edge, VS Code, LibreOffice, VLC, 7-Zip, Git, Node.js e Python entre os programas que já rodam",
+     "Direct3D 11 na GPU via Vulkan, som pelo Android e instaladores MSI",
+     "Gratuito e open source (GPL-3.0), sem root e sem computador para instalar"
+    ],
+    "github": "https://github.com/everettjf/PocketNT",
+    "license": "GPL-3.0",
+    "name": "PocketNT",
+    "short": "PN"
+   },
+   "howto": [
+    "Confira os requisitos: aparelho arm64 com Android 10 ou mais novo, cerca de 14 GB livres e uma licença do Windows 11.",
+    "Baixe o APK na página de releases do GitHub do projeto e abra no celular — só dos canais oficiais.",
+    "Escolha o idioma do Windows, aceite os termos da Microsoft e toque em baixar e instalar: o app baixa os 6,4 GB do Windows dos servidores da Microsoft e instala sozinho.",
+    "Abra os programas pelo menu Iniciar do PocketNT, preferindo as versões ARM64 quando existirem, pois abrem mais rápido."
+   ],
+   "language": "C++",
+   "paid": {
+    "color": "#0078D4",
+    "features": [
+     "PC completo do Windows na nuvem da Microsoft, acessível de qualquer aparelho",
+     "Configurações de 2 a 32 vCPU, até 128 GB de RAM e 2 TB, incluindo opções com GPU",
+     "Gerenciamento centralizado com Microsoft Intune para empresas",
+     "Desktop, aplicativos e dados sempre sincronizados na nuvem",
+     "Suporte e infraestrutura oficiais da Microsoft"
+    ],
+    "name": "Microsoft Windows 365",
+    "price": "US$ 28,00 por usuário/mês no plano Enterprise mais simples (2 vCPU, 4 GB de RAM, 64 GB), totalizando US$ 336,00/ano, sem impostos e com requisitos de licenciamento. Página oficial de preços da Microsoft, verificada em 28/12/2026",
+    "savings": "US$ 336,00/ano (Windows 365 Enterprise mais simples)",
+    "short": "W3",
+    "url": "https://www.microsoft.com/en-us/windows-365/enterprise/all-pricing?pricing-tab=2"
+   },
+   "short": "PocketNT vs Microsoft Windows 365",
+   "slug": "pocketnt",
+   "stars": "~1.738",
+   "summary": "Kernel NT em modo de usuário, gratuito e open source (GPL-3.0), que roda programas do Windows no Android sem máquina virtual: ARM64 nativo no processador do celular e x64/x86 32-bit pelo tradutor Prism do próprio Windows.",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "PocketNT — programas do Windows rodando no Android sem máquina virtual, alternativa gratuita ao Microsoft Windows 365",
+   "warning": "O PocketNT é muito jovem (primeira versão pública em dezembro de 2026) e foi testado em um único aparelho, um Pixel 10 Pro: muitos programas ainda não abrem, e não funcionam ainda a Microsoft Store e apps empacotados, impressão, som AAC, firewall e agendador de tarefas do Windows. Na segurança, os programas rodam com os direitos do app Android, mas as fronteiras internas do Windows (permissões, tokens, contêineres) não são aplicadas — não abra nada em que você não confie. A licença GPL-3.0 cobre só o PocketNT: o Windows e os programas que você rodar têm as licenças deles, e você precisa de uma licença válida do Windows 11."
+  },
+  {
+   "body": [
+    "O Everything Project, da equipe do Puter, é um esforço para reconstruir do zero, como alternativas gratuitas e open source, os softwares proprietários mais usados — do Office ao Slack e do Photoshop ao AutoCAD. Tudo vive num único repositório com dezenas de aplicativos em nove categorias: escritório, colaboração, ferramentas criativas, engenharia, produtividade, finanças, negócios, ferramentas de desenvolvedor e jogos. Na parte de escritório, há Spreadsheet (alternativa ao Excel), Documents (ao Word), Presentation (ao PowerPoint), quadro branco, PDF, notas e registros.",
+    "A maioria dos apps abre direto no navegador, sem instalar nada, pelos endereços oficiais do projeto (por exemplo, spreadsheet.puter.com e documents.puter.com), e o código é aberto para quem quiser rodar localmente: com Node.js 22.12 ou mais novo, basta clonar o repositório, entrar na pasta do app e rodar npm install e npm run dev. Além do escritório, há reuniões, chat de equipe, e-mail, calendário, estúdio de foto e de vídeo, CAD, tarefas, projetos, contabilidade, CRM e até xadrez.",
+    "O equivalente pago é o Microsoft 365: na página oficial da Microsoft Brasil, o plano Family custa R$ 599,00/ano para até seis pessoas, com Word, Excel, PowerPoint, Outlook e OneNote para desktop, 2 TB de armazenamento em nuvem compartilhado e Copilot para o titular. O Everything é gratuito e open source (MIT), então a economia potencial é de R$ 599,00/ano — mas os apps são novos, não têm a profundidade nem a compatibilidade total dos originais, e recursos de IA podem exigir conta no Puter. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-28",
+   "featured": false,
+   "free": {
+    "download": "https://spreadsheet.puter.com",
+    "features": [
+     "Dezenas de apps gratuitos e open source num só projeto: escritório, colaboração, criação, engenharia e mais",
+     "Spreadsheet, Documents e Presentation como alternativas a Excel, Word e PowerPoint",
+     "A maioria abre direto no navegador, sem instalar nada",
+     "Código aberto para rodar localmente com Node.js 22.12 ou mais novo",
+     "Reuniões, chat, e-mail, calendário, foto, vídeo, CAD, tarefas, CRM e jogos incluídos",
+     "Gratuito e open source (MIT, salvo indicação contrária em apps específicos)"
+    ],
+    "github": "https://github.com/HeyPuter/everything",
+    "license": "MIT",
+    "name": "Everything (Puter)",
+    "short": "EV"
+   },
+   "howto": [
+    "Escolha um app na tabela do README do repositório oficial e abra o endereço dele no navegador, por exemplo spreadsheet.puter.com para a planilha ou documents.puter.com para documentos.",
+    "Teste com um arquivo seu de verdade (uma planilha ou documento do dia a dia) e confira se a formatação e as fórmulas se mantêm.",
+    "Para rodar localmente, clone o repositório, entre na pasta do app em src/, rode npm install e depois npm run dev (requer Node.js 22.12 ou mais novo).",
+    "Mantenha cópias dos arquivos importantes fora do serviço enquanto os apps amadurecem."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#D83B01",
+    "features": [
+     "Word, Excel, PowerPoint, Outlook e OneNote completos para desktop, web e celular",
+     "Até seis pessoas, cada uma em até cinco dispositivos ao mesmo tempo",
+     "2 TB de armazenamento em nuvem compartilhado no OneDrive",
+     "Copilot nos aplicativos para o titular da assinatura",
+     "Compatibilidade total com os formatos do Office e suporte oficial da Microsoft"
+    ],
+    "name": "Microsoft 365 Family",
+    "price": "R$ 599,00/ano no plano Family (até seis pessoas). Página oficial do Microsoft 365 para uso individual da Microsoft Brasil, verificada em 28/12/2026",
+    "savings": "R$ 599,00/ano (Microsoft 365 Family)",
+    "short": "M3",
+    "url": "https://www.microsoft.com/pt-br/microsoft-365/microsoft-365-benefits"
+   },
+   "short": "Everything (Puter) vs Microsoft 365",
+   "slug": "puter-everything",
+   "stars": "~16.102",
+   "summary": "Projeto da equipe do Puter, gratuito e open source (MIT), que reconstrói do zero os softwares pagos do dia a dia como apps web: planilha, documentos, apresentação, reuniões, chat, edição de foto e muito mais, direto no navegador ou rodando localmente.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "Everything (Puter) — dezenas de apps gratuitos e open source no navegador, alternativa ao Microsoft 365",
+   "warning": "Os apps do Everything são novos e ainda não têm a profundidade, a compatibilidade de formatos nem a estabilidade do Microsoft 365: teste com cópias antes de confiar documentos importantes, e alguns recursos de IA usam o serviço do Puter, podendo exigir conta e créditos. A licença do repositório é MIT salvo indicação contrária, e bibliotecas de terceiros mantêm as próprias licenças. Use só os endereços oficiais do projeto (domínios puter.com listados no README)."
   }
  ],
  "site": {
