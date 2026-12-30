@@ -8330,6 +8330,180 @@
    ],
    "title": "Everything (Puter) — dezenas de apps gratuitos e open source no navegador, alternativa ao Microsoft 365",
    "warning": "Os apps do Everything são novos e ainda não têm a profundidade, a compatibilidade de formatos nem a estabilidade do Microsoft 365: teste com cópias antes de confiar documentos importantes, e alguns recursos de IA usam o serviço do Puter, podendo exigir conta e créditos. A licença do repositório é MIT salvo indicação contrária, e bibliotecas de terceiros mantêm as próprias licenças. Use só os endereços oficiais do projeto (domínios puter.com listados no README)."
+  },
+  {
+   "body": [
+    "O Tinydroid não é um emulador completo: é uma camada de compatibilidade, na linha do Wine, mas para apps Android. Em vez de ligar um celular virtual inteiro, com kernel e centenas de processos, ele mantém só o que o app enxerga do Android 11 e roda tudo em um único processo no Windows, no Linux e até no navegador (WebAssembly). Você abre o programa, arrasta um APK para a janela e usa o app, sem virtualização para ativar na BIOS.",
+    "O projeto compara o mesmo app no Android 11 usando 2.962 MB de RAM no emulador do Android Studio e 6 MB no Tinydroid, com cerca de 120 MB em disco em vez de aproximadamente 3,2 GB — números do próprio projeto, não um benchmark independente. Funcionam apps com views do Android, Jetpack Compose, Flutter, React Native, páginas web embutidas e código C/C++, com OpenGL ES 3, vídeo H.264/H.265, som, arquivos, área de transferência, APKs divididos e rede. Para desenvolvedores, o adb conecta em localhost:5555 e Android Studio, Gradle, Flutter e React Native enxergam o aparelho como qualquer outro; falta ainda o depurador JDWP.",
+    "O equivalente pago é o Genymotion Desktop: na página oficial de preços, o plano Individual (freelancer ou autônomo) custa US$ 239,99/ano por computador e o Business, US$ 479,99/ano por usuário e estação, com widgets Pro, versão mais recente do Android e suporte por e-mail; há também uma edição gratuita limitada para uso pessoal. A economia potencial é de US$ 239,99/ano em relação ao Individual — mas atenção à licença do Tinydroid: ele é PolyForm Noncommercial 1.0.0, grátis para uso pessoal/não comercial e para desenvolvedor solo (inclusive testando app que vende), enquanto empresas precisam de licença paga. Ou seja, não é open source e o uso comercial em empresa não é gratuito em nenhum dos dois lados. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-29",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/zhinea/tinydroid/releases",
+    "features": [
+     "Roda apps Android 11 em um único processo, sem máquina virtual nem kernel para ligar",
+     "Windows 10 1803+ (64-bit), Linux x86-64 e navegador (WebAssembly)",
+     "Uso de memória muito menor que um emulador tradicional, segundo o projeto",
+     "Arraste um APK para a janela e use; adb em localhost:5555 para desenvolvedores",
+     "OpenGL ES 3, vídeo H.264/H.265, som, arquivos, clipboard, split APKs e rede",
+     "Um dispositivo por computador, por design — sem farm de celulares"
+    ],
+    "github": "https://github.com/zhinea/tinydroid",
+    "license": "PolyForm Noncommercial 1.0.0 — grátis só para uso pessoal/não comercial e desenvolvedor solo; empresas pagam licença (não é open source)",
+    "name": "Tinydroid",
+    "short": "TD"
+   },
+   "howto": [
+    "Baixe o ZIP do Windows (ou o .tar.xz do Linux) na página de releases do GitHub oficial do projeto.",
+    "Descompacte e rode o executável; no Windows 10 1803 ou mais novo, arraste um APK de fonte confiável para a janela.",
+    "No Linux, rode ./tinydroid --serve 8080 --net e abra http://localhost:8080 no navegador.",
+    "Para desenvolver, conecte com adb connect localhost:5555 e instale seu app de teste."
+   ],
+   "language": "C",
+   "paid": {
+    "color": "#D6336C",
+    "features": [
+     "Dispositivos virtuais Android completos no PC e no Mac, com widgets Pro",
+     "Versão mais recente do Android e perfis de aparelho configuráveis",
+     "Planos Individual, Business, Educacional e Premium, além de nuvem",
+     "Suporte por e-mail (prioridade alta no Business) e teste Pro de 30 dias",
+     "Edição gratuita limitada para uso pessoal"
+    ],
+    "name": "Genymotion Desktop",
+    "price": "US$ 239,99/ano no plano Individual (por computador); Business US$ 479,99/ano por usuário e estação. Página oficial de preços da Genymotion, verificada em 29/12/2026",
+    "savings": "US$ 239,99/ano (Genymotion Desktop Individual)",
+    "short": "GE",
+    "url": "https://www.genymotion.com/pricing/"
+   },
+   "short": "Tinydroid vs Genymotion Desktop",
+   "slug": "tinydroid",
+   "stars": "~2.289",
+   "summary": "Camada de compatibilidade experimental que roda apps Android 11 no Windows, Linux e navegador em um único processo, sem máquina virtual e com uso de memória muito menor que um emulador tradicional. Grátis só para uso pessoal/não comercial e desenvolvedor solo (PolyForm Noncommercial 1.0.0) — não é open source.",
+   "tags": [
+    "utilitarios",
+    "sistemas-operacionais"
+   ],
+   "title": "Tinydroid — apps Android 11 no PC sem máquina virtual, alternativa ao Genymotion Desktop",
+   "warning": "O Tinydroid é experimental e NÃO é open source: a licença PolyForm Noncommercial 1.0.0 libera o uso pessoal/não comercial e o desenvolvedor solo, mas empresa usando no trabalho precisa de licença paga. Não tem Google Play nem serviços do Google, não tem root, câmera, Bluetooth ou bibliotecas 32-bit, e apps que exigem celular certificado (bancos, DRM) não rodam. É um dispositivo por computador e o projeto proíbe botting, criação em massa de contas, trapaça e qualquer abuso. O executável do Windows não é assinado, então o Windows/Defender pode alertar — baixe só das releases oficiais e nunca desative o antivírus para forçar a instalação."
+  },
+  {
+   "body": [
+    "O Moltskin Browser é um navegador anti-detect local-first, gratuito e open source (MIT), construído sobre um Chromium 159 modificado. Cada janela roda num perfil isolado, com diretório próprio, cookies separados, fingerprint coerente de hardware e sistema operacional e proxy próprio — pensado para gerenciar várias contas legítimas (lojas, clientes de agência, testes de localização) e também como navegador isolado por perfil para agentes de IA como Claude Code, Codex, Antigravity, Cursor e Playwright, via CLI, MCP e CDP.",
+    "Entre os recursos estão isolamento de fingerprint no kernel (Canvas, WebGL, WebAudio, fontes, tela e proteção contra vazamento de WebRTC), pool inteligente de proxies com alinhamento automático de fuso e idioma, operações em lote, importação de planilhas e de outros navegadores anti-detect, cofre local de credenciais com 2FA TOTP e um daemon local em 127.0.0.1 com SQLite — sem conta na nuvem, sem telemetria e sem planos pagos, segundo o projeto. Há pacotes para Windows, macOS (Apple Silicon e Intel) e Linux na versão 1.0.20.",
+    "O equivalente pago é o Multilogin: na página oficial da empresa (atualização de preços em dólar, revisada em 10/12/2026), o plano pago de entrada, Pro 10, custa US$ 11/mês ou US$ 92/ano para 10 perfis, e os planos sobem por número de perfis (Pro 50 por US$ 29/mês ou US$ 243/ano; Business a partir de US$ 40/mês ou US$ 336/ano para 100 perfis), com proxies e minutos de celular na nuvem incluídos. Como o Moltskin é gratuito e open source (MIT), a economia potencial é de US$ 92/ano em relação ao Pro 10 anual — em troca, você abre mão da nuvem, dos proxies incluídos, dos celulares na nuvem e do suporte 24/7 do Multilogin, e assume a manutenção local. Veja o aviso abaixo."
+   ],
+   "category": "Utilitários",
+   "category_slug": "utilitarios",
+   "date": "2026-12-29",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/yushui2022/Moltskin-Browser/releases",
+    "features": [
+     "Chromium 159 modificado com fingerprint próprio e coerente por janela/perfil",
+     "Perfis isolados com cookies, diretório e proxy separados por perfil",
+     "Pool de proxies SOCKS5/HTTP(S) com alinhamento de fuso e idioma",
+     "Runtime local para agentes de IA: CLI, MCP e integração Playwright/CDP",
+     "100% local: sem conta na nuvem, sem telemetria e sem planos pagos",
+     "Windows, macOS e Linux; gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/yushui2022/Moltskin-Browser",
+    "license": "MIT",
+    "name": "Moltskin Browser",
+    "short": "MB"
+   },
+   "howto": [
+    "Baixe o pacote do seu sistema (Windows, macOS ou Linux) na página de releases do GitHub oficial do projeto.",
+    "Instale ou descompacte e abra o painel do Moltskin.",
+    "Crie um perfil com nome, sistema operacional e idioma, e associe um proxy próprio se precisar.",
+    "Abra cada conta ou cliente no seu perfil isolado e confira o fingerprint antes de usar."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#6C3CE9",
+    "features": [
+     "Perfis de navegador com fingerprint avançado e Cookie Robot",
+     "Celulares na nuvem (cloud phones) nos mesmos planos",
+     "Tráfego de proxy residencial/móvel incluído por plano",
+     "Espaços de equipe e controle de acesso nos planos Business",
+     "Automação com Puppeteer, Playwright e Selenium e suporte 24/7",
+     "Plano gratuito limitado a 5 perfis na nuvem"
+    ],
+    "name": "Multilogin",
+    "price": "a partir de US$ 11/mês ou US$ 92/ano no plano Pro 10 (10 perfis). Página oficial do Multilogin com a tabela de preços em dólar, verificada em 29/12/2026",
+    "savings": "US$ 92/ano (Multilogin Pro 10, cobrança anual)",
+    "short": "ML",
+    "url": "https://multilogin.com/blog/multilogin-usd-pricing-update/"
+   },
+   "short": "Moltskin Browser vs Multilogin",
+   "slug": "moltskin-browser",
+   "stars": "~2.151",
+   "summary": "Navegador anti-detect gratuito e open source (MIT) baseado em Chromium modificado, com perfis isolados, fingerprint próprio por janela, proxy por perfil e runtime local para agentes de IA, para Windows, macOS e Linux — sem conta na nuvem nem planos pagos.",
+   "tags": [
+    "utilitarios"
+   ],
+   "title": "Moltskin Browser — perfis isolados e fingerprint próprio, alternativa gratuita e open source ao Multilogin",
+   "warning": "Use o Moltskin só para fins legítimos — gestão de perfis e contas próprias ou de clientes autorizados, testes e agentes de IA — e respeite os termos de uso dos sites acessados; perfis isolados não autorizam burlar regras de plataformas, criar contas em massa ou fraudar. O projeto está em beta, não passou por auditoria de segurança independente e um Chromium modificado exige confiança no código: baixe só das releases oficiais, confira os checksums publicados e mantenha o navegador atualizado para não ficar para trás nas correções do Chromium."
+  },
+  {
+   "body": [
+    "O PacketTriage é o passo antes do mergulho profundo no Wireshark: você abre um arquivo de captura (.pcap, .pcapng, versões com gzip ou o texto de um tcpdump -n) e ele lê a captura inteira, aponta o que está quebrado em linguagem simples, mostra os pacotes que provam cada achado e entrega o filtro do Wireshark para você confirmar. São 330 assinaturas em 19 grupos — TCP, DNS, TLS, bancos de dados, identidade, arquivos, e-mail, voz, roteamento, DHCP, nuvem, VPN, redes industriais e segurança/forense — com inventário de ativos, grafo de investigação, mapa do tráfego, linha do tempo do incidente e comparação antes/depois de uma mudança.",
+    "Tudo roda no navegador, em packettriage.com, sem upload da captura, sem conta e sem instalar nada; também dá para baixar um único arquivo HTML das releases e usar offline, ou rodar o mesmo motor pela linha de comando. A página declara análise 100% local, com CSP que bloqueia conexões de saída do app; só dois recursos opcionais usam internet, com chave sua: consulta ao VirusTotal e o assistente Flima AI — a captura em si nunca é enviada. Quatro capturas de exemplo vêm embutidas para testar sem ter um PCAP à mão.",
+    "O equivalente pago é o Colasoft Capsa, analisador de rede comercial para Windows com captura em tempo real, mais de 1.800 protocolos, dashboard, diagnóstico automático e análises de segurança e VoIP. Na página oficial do produto e na loja da Colasoft abertas em 29/12/2026, a edição Enterprise aparece como paga, com licença perpétua de 1 ou 5 lugares e 1 ano de manutenção, mas sem valor exibido — por isso o preço consta como não divulgado e a economia em 1 ano não é calculável a partir da página oficial. O PacketTriage, em troca, é gratuito e open source (AGPL-3.0), mas está em beta, não captura tráfego ao vivo e não substitui o Capsa nem o Wireshark. Veja o aviso abaixo."
+   ],
+   "category": "Segurança",
+   "category_slug": "seguranca",
+   "date": "2026-12-29",
+   "featured": false,
+   "free": {
+    "download": "https://packettriage.com",
+    "features": [
+     "Roda inteiro no navegador, sem upload da captura e sem conta",
+     "330 assinaturas em 19 grupos, com diagnóstico em linguagem simples e causa raiz",
+     "Grafo de investigação, mapa do tráfego, inventário de ativos e linha do tempo",
+     "Comparação antes/depois e filtro do Wireshark para confirmar cada achado",
+     "Abre pcap, pcapng, gzip e texto de tcpdump; arquivo HTML único offline e CLI",
+     "Gratuito e open source (AGPL-3.0), em beta"
+    ],
+    "github": "https://github.com/devzeroo/PacketTriage",
+    "license": "AGPL-3.0",
+    "name": "PacketTriage",
+    "short": "PT"
+   },
+   "howto": [
+    "Abra packettriage.com e clique em Launch app — ou baixe o arquivo HTML único da release mais recente no GitHub para usar offline.",
+    "Abra sua captura .pcap/.pcapng (ou teste uma das quatro capturas de exemplo embutidas).",
+    "Comece pela aba de diagnóstico: leia o caso, a causa provável e o nível de certeza.",
+    "Confirme o achado no Wireshark com o filtro que o próprio PacketTriage entrega."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#005BAC",
+    "features": [
+     "Captura de pacotes em tempo real em redes com fio e Wi-Fi (802.11a/b/g/n)",
+     "Mais de 1.800 protocolos e subprotocolos, incluindo VoIP",
+     "Dashboard, diagnóstico automático de especialista e estatísticas por host",
+     "Análise de segurança: DoS/DDoS, ARP, varredura de portas e conversas suspeitas",
+     "Alarmes por e-mail/áudio, agendamento de capturas e relatórios",
+     "Licença perpétua (1 ou 5 lugares) com 1 ano de manutenção; teste de 30 dias e edição Free limitada a 10 IPs"
+    ],
+    "name": "Colasoft Capsa Enterprise",
+    "price": "preço não divulgado",
+    "savings": "não calculável — preço não verificado na página oficial",
+    "short": "CC",
+    "url": "https://www.colasoft.com/capsa/"
+   },
+   "short": "PacketTriage vs Colasoft Capsa",
+   "slug": "packettriage",
+   "stars": "~1.059",
+   "summary": "Analisador de capturas PCAP gratuito e open source (AGPL-3.0), em beta, que roda inteiro no navegador sem upload: explica o que está errado na rede em linguagem simples, com centenas de assinaturas, causa raiz, grafo de investigação e linha do tempo do incidente.",
+   "tags": [
+    "seguranca"
+   ],
+   "title": "PacketTriage — diagnóstico de PCAP em linguagem simples no navegador, alternativa gratuita e open source ao Colasoft Capsa",
+   "warning": "O PacketTriage está em beta: a maioria dos testes das assinaturas usa tráfego sintético (e 62 capturas reais públicas), então espere diagnósticos errados ou faltando em redes reais. Cada diagnóstico é uma pista a confirmar — não é prova forense — e sinais de ataque podem ser agentes de monitoramento, atualizadores ou CDNs. Ele não captura tráfego ao vivo: capture antes com Wireshark ou tcpdump e analise o arquivo. Use só capturas que você tem autorização para ler, porque PCAP pode conter senhas, endereços internos e tráfego sensível, e nunca anexe uma captura real a um chamado público."
   }
  ],
  "site": {
