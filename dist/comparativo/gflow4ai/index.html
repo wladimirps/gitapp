@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GFlow4AI — estúdio gratuito e open source para criar imagens e vídeos com seus agentes, alternativa ao Runway — GitApp</title>
+<meta name="description" content="Estúdio criativo gratuito e open source (MIT) para Windows, em beta público, que transforma suas próprias contas do Google Flow numa fila de criação de imagens e vídeos dirigível por Claude, ChatGPT, Cursor ou qualquer agente MCP/REST, com biblioteca local dos resultados.">
+<meta property="og:title" content="GFlow4AI — estúdio gratuito e open source para criar imagens e vídeos com seus agentes, alternativa ao Runway — GitApp">
+<meta property="og:description" content="Estúdio criativo gratuito e open source (MIT) para Windows, em beta público, que transforma suas próprias contas do Google Flow numa fila de criação de imagens e vídeos dirigível por Claude, ChatGPT, Cursor ou qualquer agente MCP/REST, com biblioteca local dos resultados.">
+<meta property="og:image" content="https://gitapp.tudonofree.com/assets/img/gflow4ai-free.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gitapp.tudonofree.com/assets/img/gflow4ai-free.svg">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=c887f92e50">
+<script>try{var t=localStorage.getItem('gitapp-theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}</script>
+
+</head>
+<body>
+<header class="wrap"><div class="topbar"><a class="brand" href="/" style="text-decoration:none"><img src="/assets/logo.svg" alt="GitApp" width="58" height="58"><span><span class="brand-name">Git<b>App</b></span><span class="brand-sub" style="display:block">Tudo no Free.com</span></span></a><p class="tagline">Comparativos, alternativas gratuitas<br>e testes de aplicativos</p><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar entre tema escuro e claro" title="Alternar tema"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div><nav class="mainnav"><a href="/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6h-6v6H4z"/></svg>Início</a><a href="/programas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg>Programas</a><a href="/comparativos/" class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 7l6-2 6 2M6 7l-2.5 5.5a3 3 0 0 0 5 0L6 7zm12 0l-2.5 5.5a3 3 0 0 0 5 0L18 7z"/></svg>Comparativos</a><a href="/alternativas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v13M4 12h16v8H4zM12 8s-4.5.3-4.5-2.3C7.5 3.5 12 4 12 8zm0 0s4.5.3 4.5-2.3C16.5 3.5 12 4 12 8z"/></svg>Alternativas Grátis</a><a href="/tutoriais/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg>Tutoriais</a><a href="/windows/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5L11 4v7H3zM12.5 3.8L21 2.5v8.5h-8.5zM3 12.5h8V20L3 18.6zM12.5 12.5H21V22l-8.5-1.4z"/></svg>Windows</a><a href="/dicas/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3zM9.5 19h5M10.5 21.5h3"/></svg>Dicas</a><a class="nav-search" href="/#pesquisa" aria-label="Pesquisar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a></nav></header>
+<main class="wrap">
+<div class="post-head">
+<span class="pill pill-green">⚖ Comparativo</span> <span class="cat-badge">Multimídia</span>
+<h1>GFlow4AI — estúdio gratuito e open source para criar imagens e vídeos com seus agentes, alternativa ao Runway</h1>
+<p class="lede">Estúdio criativo gratuito e open source (MIT) para Windows, em beta público, que transforma suas próprias contas do Google Flow numa fila de criação de imagens e vídeos dirigível por Claude, ChatGPT, Cursor ou qualquer agente MCP/REST, com biblioteca local dos resultados.</p>
+<p style="color:var(--muted-2);font-size:13.5px">Publicado em 2026-12-30 · Linguagem: TypeScript · <a href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener">Repositório no GitHub ↗</a></p>
+</div>
+
+<section class="hero" style="margin-bottom:0">
+
+<div class="vs-grid">
+  <div class="vs-panel vs-panel-paid">
+    <div class="vs-shot vs-shot-paid"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/gflow4ai-paid.svg" alt="Runway" loading="lazy" decoding="async"></div>
+    <span class="pill pill-blue">Versão paga</span>
+    <h2>Runway</h2>
+    <div class="role">Aplicativo original — versão paga</div>
+    <ul><li>Geração e edição de vídeo e imagem com IA na nuvem, sem instalar nada</li><li>Todos os modelos de vídeo e imagem nos planos pagos, sem marca d&#x27;água</li><li>625 créditos/mês no Standard; planos maiores com mais créditos</li><li>Plano gratuito com 125 créditos únicos para testar</li><li>Planos de equipe e API para desenvolvedores</li></ul>
+    <div class="price-line"><span class="from"></span><span class="price">a partir de US$ 12/mês no plano Standard com cobrança anual (US$ 15/mês no mensal), 625 créditos/mês. Página oficial do Runway, verificada em 30/12/2026</span></div>
+    <div class="vs-actions"><a class="btn btn-paid" href="https://runway.com/use-cases/ugc-ads" target="_blank" rel="noopener">Conhecer Plano ↗</a></div>
+  </div>
+  <div class="vs-badge">VS</div>
+  <div class="vs-panel vs-panel-free">
+    <div class="vs-shot vs-shot-free"><img class="side-img fit-cover" style="object-position:center" src="/assets/img/gflow4ai-free.svg" alt="GFlow4AI" loading="lazy" decoding="async"></div>
+    <span class="pill pill-green">Uso grátis</span>
+    <h2>GFlow4AI</h2>
+    <div class="role">Licença: MIT</div>
+    <ul><li>Fila durável de imagens e vídeos com biblioteca local dos resultados</li><li>Dirigível por agentes via MCP (14 ferramentas) e REST, com chaves por agente</li><li>Perfis separados: uma conta Google, um Chrome e proxy opcional por perfil</li><li>Estimativa e teto de créditos por trabalho e por dia, contra gasto surpresa</li><li>Personagens e vozes reutilizáveis entre cenas</li><li>Windows 10/11 x64 com Chrome; gratuito e open source (MIT), em beta público</li></ul>
+    <div class="vs-actions">
+      <a class="btn btn-free" href="https://gflow4ai.andrewbabo.com/download" target="_blank" rel="noopener">⬇ Acessar agora (Grátis) ↗</a>
+      <a class="btn btn-ghost btn-sm" href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="facts">
+  <div class="fact"><div class="k">Preço do pago</div><div class="v">a partir de US$ 12/mês no plano Standard com cobrança anual (US$ 15/mês no mensal), 625 créditos/mês. Página oficial do Runway, verificada em 30/12/2026</div></div>
+  <div class="fact"><div class="k">Economia em 1 ano</div><div class="v">US$ 144/ano (Runway Standard, cobrança anual)</div></div>
+  <div class="fact"><div class="k">Licença</div><div class="v">MIT</div></div>
+  <div class="fact"><div class="k">Estrelas no GitHub</div><div class="v">★ ~2.126</div></div>
+</div>
+<div class="prose">
+<p>O GFlow4AI é um aplicativo gratuito e open source (MIT) para Windows 10/11 que organiza a criação de imagens e vídeos: você escreve o pedido (ou seu agente de IA escreve), ele entra numa fila que sobrevive a reinícios, um perfil livre pega o trabalho, cria no Google Flow pela conta daquele perfil e baixa o resultado para uma biblioteca no seu disco. Cada perfil é uma conta Google com seu próprio Chrome e proxy opcional, dá para acompanhar todas as telas ao vivo, reutilizar personagens e vozes e controlar o gasto com estimativa e teto de créditos por trabalho e por dia.</p><p>O diferencial é a direção por agentes: com a API local ligada, Claude, ChatGPT, Cursor, n8n ou qualquer cliente MCP/REST cria, acompanha, estende, edita e baixa imagens e vídeos por você, com chaves separadas por agente e proteção contra envio duplicado. Não há conta do GFlow4AI nem servidor no meio: perfis, fila e arquivos ficam no seu PC. Importante: ele não concede acesso nem créditos do Flow — quem gera é a sua própria conta Google, com os créditos dela.</p><p>O equivalente pago é o Runway, plataforma de vídeo e imagem com IA por assinatura: na página oficial da empresa (verificada em 30/12/2026), os planos pagos começam no Standard, por US$ 12/mês na cobrança anual (US$ 15 no mensal), com 625 créditos/mês, todos os modelos de vídeo e imagem e sem marca d&#x27;água; há um plano gratuito com 125 créditos únicos. A economia potencial é de US$ 144/ano em relação ao Standard anual — em troca, no GFlow4AI você usa os modelos e créditos da sua conta do Flow, assume o beta e os riscos descritos no aviso abaixo.</p>
+<h2>Comparativo lado a lado</h2>
+
+<table class="compare-table">
+<tr><th></th><th>GFlow4AI <span class="free-col">(grátis)</span></th><th>Runway (pago)</th></tr>
+<tr><td>Preço</td><td class="free-col">US$ 0</td><td>a partir de US$ 12/mês no plano Standard com cobrança anual (US$ 15/mês no mensal), 625 créditos/mês. Página oficial do Runway, verificada em 30/12/2026</td></tr>
+<tr><td>Custo em 1 ano</td><td class="free-col">US$ 0</td><td>a partir de US$ 12/mês no plano Standard com cobrança anual (US$ 15/mês no mensal), 625 créditos/mês. Página oficial do Runway, verificada em 30/12/2026</td></tr>
+<tr><td>Economia em 1 ano</td><td class="free-col">US$ 144/ano (Runway Standard, cobrança anual)</td><td>—</td></tr>
+<tr><td>Código aberto</td><td class="free-col">Sim (MIT)</td><td>Não</td></tr>
+</table>
+<div class="warning"><b>Atenção:</b> O GFlow4AI está em beta público e é um projeto independente: não é produto oficial do Google, não é patrocinado nem endossado por ele e não concede acesso nem créditos do Flow — ele usa a conta Google do próprio usuário. O README alerta que o Google pode restringir contas que usam automação; respeitar os termos do Google é responsabilidade sua. O instalador ainda não é assinado, então confira o SHA-256 da página de download antes de executar.</div>
+<h2>Como começar</h2>
+<ol class="howto"><li>Baixe o instalador na página oficial de download do projeto (Windows 10/11 x64, com Chrome instalado) e confira o SHA-256 mostrado na página.</li><li>Abra o app, adicione um perfil e faça login na sua conta Google na janela normal do Chrome que abrir.</li><li>No Studio, escreva o pedido, escolha imagem ou vídeo e o modelo, e envie para a fila.</li><li>Opcional: em Configurações → API e agente, ligue o servidor e conecte seu agente MCP/REST com uma chave própria.</li></ol>
+<h2>Links</h2>
+<p><a class="btn btn-free btn-sm" href="https://gflow4ai.andrewbabo.com/download" target="_blank" rel="noopener">⬇ Baixar GFlow4AI grátis ↗</a>
+<a class="btn btn-ghost btn-sm" href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+<a class="btn btn-paid btn-sm" href="https://runway.com/use-cases/ugc-ads" target="_blank" rel="noopener">Ver Runway ↗</a></p>
+<div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fgflow4ai%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fgflow4ai%2F&text=GFlow4AI%20%E2%80%94%20est%C3%BAdio%20gratuito%20e%20open%20source%20para%20criar%20imagens%20e%20v%C3%ADdeos%20com%20seus%20agentes%2C%20alternativa%20ao%20Runway" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fgflow4ai%2F&text=GFlow4AI%20%E2%80%94%20est%C3%BAdio%20gratuito%20e%20open%20source%20para%20criar%20imagens%20e%20v%C3%ADdeos%20com%20seus%20agentes%2C%20alternativa%20ao%20Runway" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=GFlow4AI%20%E2%80%94%20est%C3%BAdio%20gratuito%20e%20open%20source%20para%20criar%20imagens%20e%20v%C3%ADdeos%20com%20seus%20agentes%2C%20alternativa%20ao%20Runway%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fgflow4ai%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+</div>
+<div class="related"><div class="section-head"><h2>Veja <span class="hl">também</span></h2></div>
+<div class="grid">
+<article class="card" data-search="RAEA (Render Anything) — motion graphics e vídeo a partir de código, alternativa gratuita ao Adobe After Effects RAEA vs Adobe After Effects RAEA (Render Anything Engine) Adobe After Effects Multimídia">
+
+<a class="banner" href="/comparativo/raea/" aria-label="RAEA vs Adobe After Effects">
+  <span class="banner-side banner-paid has-img" style="background:#00005B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/raea-paid.svg" alt="Adobe After Effects" loading="lazy" decoding="async"><span class="banner-mono">AE</span>
+    <span class="banner-name">Adobe After Effects</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/raea-free.svg" alt="RAEA (Render Anything Engine)" loading="lazy" decoding="async"><span class="banner-mono">RA</span>
+    <span class="banner-name">RAEA (Render Anything Engine)</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/raea/">RAEA (Render Anything) — motion graphics e vídeo a partir de código, alternativa gratuita ao Adobe After Effects</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 30 de dez. de 2026</div>
+  <p>Motor de renderização gratuito (licença FSL-1.1-ALv2, source-available — não é open source) que cria vídeos, motion graphics, 3D e jogos a partir de TypeScript com Solid e Three.js, renderizando na sua própria GPU em macOS, Linux e Windows, com seu agente de IA editando por você.</p>
+  <a class="btn btn-leia" href="/comparativo/raea/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fraea%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fraea%2F&text=RAEA%20%28Render%20Anything%29%20%E2%80%94%20motion%20graphics%20e%20v%C3%ADdeo%20a%20partir%20de%20c%C3%B3digo%2C%20alternativa%20gratuita%20ao%20Adobe%20After%20Effects" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fraea%2F&text=RAEA%20%28Render%20Anything%29%20%E2%80%94%20motion%20graphics%20e%20v%C3%ADdeo%20a%20partir%20de%20c%C3%B3digo%2C%20alternativa%20gratuita%20ao%20Adobe%20After%20Effects" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=RAEA%20%28Render%20Anything%29%20%E2%80%94%20motion%20graphics%20e%20v%C3%ADdeo%20a%20partir%20de%20c%C3%B3digo%2C%20alternativa%20gratuita%20ao%20Adobe%20After%20Effects%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fraea%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="Cinetic — filmes de lançamento e motion design a partir de código, alternativa gratuita ao Adobe After Effects Cinetic vs Adobe After Effects Cinetic Adobe After Effects Multimídia">
+
+<a class="banner" href="/comparativo/cinetic/" aria-label="Cinetic vs Adobe After Effects">
+  <span class="banner-side banner-paid has-img" style="background:#00005B">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/cinetic-paid.svg" alt="Adobe After Effects" loading="lazy" decoding="async"><span class="banner-mono">AE</span>
+    <span class="banner-name">Adobe After Effects</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/cinetic-free.svg" alt="Cinetic" loading="lazy" decoding="async"><span class="banner-mono">CI</span>
+    <span class="banner-name">Cinetic</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/cinetic/">Cinetic — filmes de lançamento e motion design a partir de código, alternativa gratuita ao Adobe After Effects</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 28 de dez. de 2026</div>
+  <p>Skill gratuita e open source (MIT) para agentes de programação: você passa um briefing e o agente escreve o roteiro, anima a arte, corta no ritmo da música e confere a exportação — você fica com o filme e com o código para alterar depois.</p>
+  <a class="btn btn-leia" href="/comparativo/cinetic/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fcinetic%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fcinetic%2F&text=Cinetic%20%E2%80%94%20filmes%20de%20lan%C3%A7amento%20e%20motion%20design%20a%20partir%20de%20c%C3%B3digo%2C%20alternativa%20gratuita%20ao%20Adobe%20After%20Effects" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fcinetic%2F&text=Cinetic%20%E2%80%94%20filmes%20de%20lan%C3%A7amento%20e%20motion%20design%20a%20partir%20de%20c%C3%B3digo%2C%20alternativa%20gratuita%20ao%20Adobe%20After%20Effects" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=Cinetic%20%E2%80%94%20filmes%20de%20lan%C3%A7amento%20e%20motion%20design%20a%20partir%20de%20c%C3%B3digo%2C%20alternativa%20gratuita%20ao%20Adobe%20After%20Effects%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Fcinetic%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article>
+<article class="card" data-search="LightCraft — revelador RAW não destrutivo gratuito e open source, alternativa ao Adobe Lightroom LightCraft vs Adobe Lightroom LightCraft Adobe Lightroom Multimídia">
+
+<a class="banner" href="/comparativo/lightcraft/" aria-label="LightCraft vs Adobe Lightroom">
+  <span class="banner-side banner-paid has-img" style="background:#31A8FF">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/lightcraft-paid.svg" alt="Adobe Lightroom" loading="lazy" decoding="async"><span class="banner-mono">LR</span>
+    <span class="banner-name">Adobe Lightroom</span>
+    <span class="banner-badge badge-paid">Pago</span>
+  </span>
+  <span class="banner-vs">VS</span>
+  <span class="banner-side banner-free has-img">
+    <img class="side-img fit-cover" style="object-position:center" src="/assets/img/lightcraft-free.svg" alt="LightCraft" loading="lazy" decoding="async"><span class="banner-mono">LC</span>
+    <span class="banner-name">LightCraft</span>
+    <span class="banner-badge badge-free">Grátis · Open Source</span>
+  </span>
+</a>
+  <div class="card-body">
+  <h3><a href="/comparativo/lightcraft/">LightCraft — revelador RAW não destrutivo gratuito e open source, alternativa ao Adobe Lightroom</a></h3>
+  <div class="byline">👤 GitApp &nbsp; 📅 27 de dez. de 2026</div>
+  <p>Biblioteca de fotos e revelador RAW não destrutivo, gratuito e open source (MIT ou Apache-2.0), escrito do zero em Rust puro: ajustes de luz, cor e efeitos, máscaras precisas, presets, organização completa e nenhum cadastro, nuvem ou assinatura — suas fotos ficam na sua máquina.</p>
+  <a class="btn btn-leia" href="/comparativo/lightcraft/"><img src="/assets/logo.svg" alt="" width="20" height="20"> Leia mais</a>
+  <div class="share"><span>Compartilhe nas redes</span><div class="share-icons"><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flightcraft%2F" target="_blank" rel="noopener" aria-label="Compartilhar no Facebook"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-7h2.5l.5-3.5H15V8.2c0-1 .4-1.7 1.8-1.7h1.8V3.4C18 3.3 17 3.2 15.9 3.2c-2.5 0-4.2 1.5-4.2 4.3v2.9H9v3.5h2.7V21H15z"/></svg></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flightcraft%2F&text=LightCraft%20%E2%80%94%20revelador%20RAW%20n%C3%A3o%20destrutivo%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Adobe%20Lightroom" target="_blank" rel="noopener" aria-label="Compartilhar no X"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7.2 9.3L4.6 20h2.6l5.2-6.7L16.8 20H20l-7.5-9.7L18.9 4h-2.6l-4.7 6L8 4H4z"/></svg></a><a href="https://t.me/share/url?url=https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flightcraft%2F&text=LightCraft%20%E2%80%94%20revelador%20RAW%20n%C3%A3o%20destrutivo%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Adobe%20Lightroom" target="_blank" rel="noopener" aria-label="Compartilhar no Telegram"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a><a href="https://api.whatsapp.com/send?text=LightCraft%20%E2%80%94%20revelador%20RAW%20n%C3%A3o%20destrutivo%20gratuito%20e%20open%20source%2C%20alternativa%20ao%20Adobe%20Lightroom%20https%3A%2F%2Fgitapp.tudonofree.com%2Fcomparativo%2Flightcraft%2F" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1.5-1.5-2-1-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1-2L9 8.5z"/></svg></a></div></div>
+  </div>
+</article></div></div>
+</main>
+<footer><div class="wrap"><div class="f-grid"><div><div class="brand-name" style="font-size:28px">Git<b>App</b></div><div style="margin-top:4px">Tudo no Free.com — comparativos, alternativas gratuitas e testes de aplicativos.</div></div><nav><a href="/">Início</a><a href="/programas/">Programas</a><a href="/comparativos/">Comparativos</a><a href="/alternativas/">Alternativas Grátis</a><a href="/tutoriais/">Tutoriais</a><a href="/windows/">Windows</a><a href="/dicas/">Dicas</a></nav></div><p class="fine">Preços verificados em dezembro de 2026 nas páginas oficiais dos fornecedores — confirme o valor atual no site do fornecedor antes de assinar. Licenças dos projetos gratuitos conforme declarado em cada repositório no GitHub. GitApp é um projeto do Tudo no Free (tudonofree.com).</p></div></footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var btn = document.getElementById('theme-toggle');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('gitapp-theme', next); } catch (e) {}
+    });
+  }
+  var box = document.getElementById('busca-site');
+  if (!box) return;
+  box.addEventListener('input', function () {
+    var q = box.value.trim().toLowerCase();
+    var cards = document.querySelectorAll('[data-search]');
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hit = !q || c.getAttribute('data-search').toLowerCase().indexOf(q) !== -1;
+      c.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    var empty = document.getElementById('busca-vazia');
+    if (empty) empty.style.display = (shown === 0 && q) ? '' : 'none';
+  });
+});
+</script>
+
+</body>
+</html>
