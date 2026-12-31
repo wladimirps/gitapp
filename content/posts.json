@@ -8504,6 +8504,177 @@
    ],
    "title": "PacketTriage — diagnóstico de PCAP em linguagem simples no navegador, alternativa gratuita e open source ao Colasoft Capsa",
    "warning": "O PacketTriage está em beta: a maioria dos testes das assinaturas usa tráfego sintético (e 62 capturas reais públicas), então espere diagnósticos errados ou faltando em redes reais. Cada diagnóstico é uma pista a confirmar — não é prova forense — e sinais de ataque podem ser agentes de monitoramento, atualizadores ou CDNs. Ele não captura tráfego ao vivo: capture antes com Wireshark ou tcpdump e analise o arquivo. Use só capturas que você tem autorização para ler, porque PCAP pode conter senhas, endereços internos e tráfego sensível, e nunca anexe uma captura real a um chamado público."
+  },
+  {
+   "body": [
+    "O NOCA (NVIDIA Open Computer Agent) é um kit experimental e open source (Apache-2.0) para estudar e rodar agentes que usam o computador de verdade: em vez de só responder no chat, o agente abre aplicativos, navega e roda comandos numa máquina-alvo isolada (uma VM ou outra máquina), enquanto ele próprio fica preso num sandbox (NVIDIA OpenShell) com controles de arquivos e rede. Você comanda tudo por uma CLI, pode rodar várias tarefas em desktops diferentes ao mesmo tempo e inspecionar depois cada ação registrada, as aprovações de ferramentas e o resultado.",
+    "Por dentro, são três peças: a CLI (em Go) que cria e gerencia as VMs e os sandboxes, o agente em Python (planejador, executores de computador/navegador/terminal e avaliador) e os serviços na máquina-alvo que executam as ações. Dá para usar modelos diferentes para planejar e executar, ligando endpoints compatíveis com a API da OpenAI, e conectar ferramentas MCP. A NVIDIA publica resultados próprios em benchmarks como OSWorld e WebArena — números do projeto, não uma avaliação independente — e exemplos repetíveis, de reservar uma viagem de trem a corrigir comentários num documento.",
+    "O equivalente pago é o ChatGPT Plus: na página oficial da OpenAI (central de ajuda, verificada em 30/12/2026), o Plus custa US$ 20/mês, com cobrança mensal e sem plano anual, dando acesso aprimorado ao ChatGPT, limites maiores, raciocínio avançado, voz, geração de imagens e análise de arquivos. A economia potencial é de US$ 240/ano em relação ao Plus — com duas ressalvas honestas: o NOCA não inclui o modelo de IA (você configura e, se usar API paga, paga o provedor à parte) e ele é uma ferramenta experimental para pesquisadores, não um produto pronto para o dia a dia como o ChatGPT. Veja o aviso abaixo."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2026-12-30",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/NVIDIA/NOCA/releases",
+    "features": [
+     "Agente que opera desktop, navegador e terminal de uma máquina-alvo isolada",
+     "Sandbox OpenShell com controles de arquivos, rede e aprovação de ferramentas",
+     "CLI para rodar várias tarefas em desktops diferentes e inspecionar o registro",
+     "Modelos configuráveis por papel (planejar, executar, avaliar), via endpoints compatíveis",
+     "Ferramentas MCP e exemplos repetíveis publicados pelo projeto",
+     "Gratuito e open source (Apache-2.0); nenhum peso de modelo incluído"
+    ],
+    "github": "https://github.com/NVIDIA/NOCA",
+    "license": "Apache-2.0",
+    "name": "NOCA (NVIDIA Open Computer Agent)",
+    "short": "NO"
+   },
+   "howto": [
+    "Baixe a CLI na página de releases do GitHub oficial do projeto e siga o guia de início rápido da documentação.",
+    "Prepare uma máquina-alvo isolada (VM ou outra máquina) — nunca comece pelo seu PC principal.",
+    "Configure o endpoint do modelo que você vai usar e as aprovações de ferramentas.",
+    "Rode uma tarefa de exemplo e inspecione o registro de ações antes de confiar numa tarefa real."
+   ],
+   "language": "Python",
+   "paid": {
+    "color": "#10A37F",
+    "features": [
+     "Assistente de IA pronto para usar, no site e nos aplicativos",
+     "Limites de uso maiores que o plano gratuito e acesso prioritário",
+     "Raciocínio avançado, conversas de voz e geração de imagens",
+     "Envio e análise de arquivos e pesquisa aprofundada quando disponível",
+     "API cobrada separadamente, fora da assinatura"
+    ],
+    "name": "ChatGPT Plus",
+    "price": "US$ 20/mês, cobrança mensal, sem plano anual. Página oficial da OpenAI (central de ajuda), verificada em 30/12/2026",
+    "savings": "US$ 240/ano (ChatGPT Plus, US$ 20 × 12 meses)",
+    "short": "CP",
+    "url": "https://help.openai.com/pt-br/articles/6950777-what-is-chatgpt-plus"
+   },
+   "short": "NOCA vs ChatGPT Plus",
+   "slug": "noca",
+   "stars": "~14.975",
+   "summary": "Agente de uso do computador gratuito e open source (Apache-2.0) da NVIDIA: roda em sandbox isolado e opera desktop, navegador e terminal de uma máquina-alvo separada, com aprovações, registro das ações e modelos configuráveis por você.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "NOCA — agente open source da NVIDIA que usa o computador por você, alternativa gratuita ao ChatGPT Plus",
+   "warning": "O NOCA é experimental, voltado a pesquisadores: espere arestas e mudanças. O agente age com as permissões do usuário da máquina-alvo, então use sempre uma VM ou máquina separada, sem suas contas e arquivos pessoais, e revise as aprovações. O custo do modelo de IA não está incluído: se você ligar uma API paga, ela é cobrada à parte pelo provedor."
+  },
+  {
+   "body": [
+    "O GFlow4AI é um aplicativo gratuito e open source (MIT) para Windows 10/11 que organiza a criação de imagens e vídeos: você escreve o pedido (ou seu agente de IA escreve), ele entra numa fila que sobrevive a reinícios, um perfil livre pega o trabalho, cria no Google Flow pela conta daquele perfil e baixa o resultado para uma biblioteca no seu disco. Cada perfil é uma conta Google com seu próprio Chrome e proxy opcional, dá para acompanhar todas as telas ao vivo, reutilizar personagens e vozes e controlar o gasto com estimativa e teto de créditos por trabalho e por dia.",
+    "O diferencial é a direção por agentes: com a API local ligada, Claude, ChatGPT, Cursor, n8n ou qualquer cliente MCP/REST cria, acompanha, estende, edita e baixa imagens e vídeos por você, com chaves separadas por agente e proteção contra envio duplicado. Não há conta do GFlow4AI nem servidor no meio: perfis, fila e arquivos ficam no seu PC. Importante: ele não concede acesso nem créditos do Flow — quem gera é a sua própria conta Google, com os créditos dela.",
+    "O equivalente pago é o Runway, plataforma de vídeo e imagem com IA por assinatura: na página oficial da empresa (verificada em 30/12/2026), os planos pagos começam no Standard, por US$ 12/mês na cobrança anual (US$ 15 no mensal), com 625 créditos/mês, todos os modelos de vídeo e imagem e sem marca d'água; há um plano gratuito com 125 créditos únicos. A economia potencial é de US$ 144/ano em relação ao Standard anual — em troca, no GFlow4AI você usa os modelos e créditos da sua conta do Flow, assume o beta e os riscos descritos no aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-30",
+   "featured": false,
+   "free": {
+    "download": "https://gflow4ai.andrewbabo.com/download",
+    "features": [
+     "Fila durável de imagens e vídeos com biblioteca local dos resultados",
+     "Dirigível por agentes via MCP (14 ferramentas) e REST, com chaves por agente",
+     "Perfis separados: uma conta Google, um Chrome e proxy opcional por perfil",
+     "Estimativa e teto de créditos por trabalho e por dia, contra gasto surpresa",
+     "Personagens e vozes reutilizáveis entre cenas",
+     "Windows 10/11 x64 com Chrome; gratuito e open source (MIT), em beta público"
+    ],
+    "github": "https://github.com/andrew-babo/gflow4ai",
+    "license": "MIT",
+    "name": "GFlow4AI",
+    "short": "GF"
+   },
+   "howto": [
+    "Baixe o instalador na página oficial de download do projeto (Windows 10/11 x64, com Chrome instalado) e confira o SHA-256 mostrado na página.",
+    "Abra o app, adicione um perfil e faça login na sua conta Google na janela normal do Chrome que abrir.",
+    "No Studio, escreva o pedido, escolha imagem ou vídeo e o modelo, e envie para a fila.",
+    "Opcional: em Configurações → API e agente, ligue o servidor e conecte seu agente MCP/REST com uma chave própria."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Geração e edição de vídeo e imagem com IA na nuvem, sem instalar nada",
+     "Todos os modelos de vídeo e imagem nos planos pagos, sem marca d'água",
+     "625 créditos/mês no Standard; planos maiores com mais créditos",
+     "Plano gratuito com 125 créditos únicos para testar",
+     "Planos de equipe e API para desenvolvedores"
+    ],
+    "name": "Runway",
+    "price": "a partir de US$ 12/mês no plano Standard com cobrança anual (US$ 15/mês no mensal), 625 créditos/mês. Página oficial do Runway, verificada em 30/12/2026",
+    "savings": "US$ 144/ano (Runway Standard, cobrança anual)",
+    "short": "RW",
+    "url": "https://runway.com/use-cases/ugc-ads"
+   },
+   "short": "GFlow4AI vs Runway",
+   "slug": "gflow4ai",
+   "stars": "~2.126",
+   "summary": "Estúdio criativo gratuito e open source (MIT) para Windows, em beta público, que transforma suas próprias contas do Google Flow numa fila de criação de imagens e vídeos dirigível por Claude, ChatGPT, Cursor ou qualquer agente MCP/REST, com biblioteca local dos resultados.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "GFlow4AI — estúdio gratuito e open source para criar imagens e vídeos com seus agentes, alternativa ao Runway",
+   "warning": "O GFlow4AI está em beta público e é um projeto independente: não é produto oficial do Google, não é patrocinado nem endossado por ele e não concede acesso nem créditos do Flow — ele usa a conta Google do próprio usuário. O README alerta que o Google pode restringir contas que usam automação; respeitar os termos do Google é responsabilidade sua. O instalador ainda não é assinado, então confira o SHA-256 da página de download antes de executar."
+  },
+  {
+   "body": [
+    "O RAEA, do Render Anything, inverte o fluxo do motion graphics: em vez de arrastar camadas numa linha do tempo, o filme é código TypeScript (Solid + Three.js) e quem edita é o seu agente de IA — você diz o que mudar em palavras, comenta direto no quadro e ele ajusta a cena. Uma mesma base gera todas as versões de um anúncio (aberturas, durações e formatos como 9:16 e 1:1), com corte guiado pelas falas, legendas que acompanham o corte e renderização na sua própria GPU, sem navegador no caminho da exportação de vídeo.",
+    "Dá para misturar texto, filmagem, som e 3D na mesma cena, com luz real e ray tracing opcional, publicar a cena como página web, rodar um joguinho em janela e exportar todas as versões de um projeto de uma vez. O projeto publica um benchmark próprio comparando tempos de renderização com outras ferramentas — números dele, medidos no hardware dele, não uma avaliação independente. Funciona em macOS (Apple Silicon), Linux e Windows, sem conta para uso local.",
+    "O equivalente pago é o Adobe After Effects, o padrão profissional de motion graphics e efeitos visuais: na página oficial de planos da Adobe Brasil (verificada em 30/12/2026), o After Effects como aplicativo individual custa R$ 72,09/mês no plano anual cobrado mensalmente, com teste grátis de sete dias. A economia potencial é de R$ 865,08/ano em relação a essa assinatura — em troca, você troca a interface visual e o ecossistema da Adobe por um fluxo em código dirigido por agente, e precisa ler a licença com atenção: ela não é open source. Veja o aviso abaixo."
+   ],
+   "category": "Multimídia",
+   "category_slug": "multimidia",
+   "date": "2026-12-30",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/shinyobjectz/raea/releases",
+    "features": [
+     "Vídeos, motion graphics, 3D e jogos a partir de TypeScript (Solid + Three.js)",
+     "Seu agente de IA edita a cena a partir das suas instruções e comentários no quadro",
+     "Uma base, todas as versões: aberturas, durações e formatos compartilhando o corte",
+     "Renderização na sua própria GPU, com ray tracing opcional",
+     "macOS (Apple Silicon), Linux e Windows; uso local gratuito e sem conta",
+     "Corte guiado pelas falas, com legendas que acompanham as mudanças"
+    ],
+    "github": "https://github.com/shinyobjectz/raea",
+    "license": "FSL-1.1-ALv2 (Functional Source License 1.1, source-available com conversão para Apache-2.0 após dois anos — não é open source)",
+    "name": "RAEA (Render Anything Engine)",
+    "short": "RA"
+   },
+   "howto": [
+    "Baixe a versão do seu sistema na página de releases do GitHub oficial do projeto e siga o guia de instalação dele.",
+    "Confirme que o comando raea responde e leia a skill que acompanha a instalação, para seu agente aprender a usar a ferramenta.",
+    "Peça ao seu agente uma primeira cena simples e abra o resultado no navegador para comentar e ajustar.",
+    "Renderize a versão final em vídeo e gere os outros formatos a partir da mesma base."
+   ],
+   "language": "TypeScript",
+   "paid": {
+    "color": "#00005B",
+    "features": [
+     "Motion graphics e efeitos visuais profissionais com interface visual completa",
+     "Integração com Premiere, Photoshop e o restante da Creative Cloud",
+     "Modelos, predefinições e um ecossistema enorme de plugins e tutoriais",
+     "Teste grátis de sete dias antes de assinar",
+     "Suporte e atualizações contínuas da Adobe"
+    ],
+    "name": "Adobe After Effects",
+    "price": "R$ 72,09/mês como aplicativo individual, plano anual cobrado mensalmente (preço Brasil). Página oficial de planos da Adobe, verificada em 30/12/2026",
+    "savings": "R$ 865,08/ano (After Effects individual, R$ 72,09 × 12 meses)",
+    "short": "AE",
+    "url": "https://www.adobe.com/br/creativecloud/plans.html?promoid=FD1KZJH2"
+   },
+   "short": "RAEA vs Adobe After Effects",
+   "slug": "raea",
+   "stars": "~8.777",
+   "summary": "Motor de renderização gratuito (licença FSL-1.1-ALv2, source-available — não é open source) que cria vídeos, motion graphics, 3D e jogos a partir de TypeScript com Solid e Three.js, renderizando na sua própria GPU em macOS, Linux e Windows, com seu agente de IA editando por você.",
+   "tags": [
+    "multimidia"
+   ],
+   "title": "RAEA (Render Anything) — motion graphics e vídeo a partir de código, alternativa gratuita ao Adobe After Effects",
+   "warning": "A licença do RAEA é a FSL-1.1-ALv2 (Functional Source License): é source-available, não open source no sentido OSI. Você pode usar para praticamente tudo, exceto criar um produto concorrente, e cada versão se converte para Apache-2.0 depois de dois anos. Leia a licença antes de usar comercialmente. É um fluxo em código dirigido por agente — quem espera a linha do tempo visual do After Effects vai estranhar."
   }
  ],
  "site": {

@@ -1,5 +1,32 @@
 [
   {
+    "slug": "raea",
+    "title": "RAEA (Render Anything) — motion graphics e vídeo a partir de código, alternativa gratuita ao Adobe After Effects",
+    "short": "RAEA vs Adobe After Effects",
+    "category": "Multimídia",
+    "free": "RAEA (Render Anything Engine)",
+    "paid": "Adobe After Effects",
+    "url": "/comparativo/raea/"
+  },
+  {
+    "slug": "noca",
+    "title": "NOCA — agente open source da NVIDIA que usa o computador por você, alternativa gratuita ao ChatGPT Plus",
+    "short": "NOCA vs ChatGPT Plus",
+    "category": "Produtividade",
+    "free": "NOCA (NVIDIA Open Computer Agent)",
+    "paid": "ChatGPT Plus",
+    "url": "/comparativo/noca/"
+  },
+  {
+    "slug": "gflow4ai",
+    "title": "GFlow4AI — estúdio gratuito e open source para criar imagens e vídeos com seus agentes, alternativa ao Runway",
+    "short": "GFlow4AI vs Runway",
+    "category": "Multimídia",
+    "free": "GFlow4AI",
+    "paid": "Runway",
+    "url": "/comparativo/gflow4ai/"
+  },
+  {
     "slug": "tinydroid",
     "title": "Tinydroid — apps Android 11 no PC sem máquina virtual, alternativa ao Genymotion Desktop",
     "short": "Tinydroid vs Genymotion Desktop",
