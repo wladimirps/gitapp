@@ -1,5 +1,32 @@
 [
   {
+    "slug": "switchblade",
+    "title": "Switchblade — lançador por teclado gratuito e open source para macOS, Windows e Linux, alternativa ao Raycast Pro",
+    "short": "Switchblade vs Raycast Pro",
+    "category": "Produtividade",
+    "free": "Switchblade",
+    "paid": "Raycast Pro",
+    "url": "/comparativo/switchblade/"
+  },
+  {
+    "slug": "kaban",
+    "title": "Kaban — navegador gratuito e open source para Mac com um perfil isolado por janela, alternativa ao Shift",
+    "short": "Kaban vs Shift",
+    "category": "Produtividade",
+    "free": "Kaban",
+    "paid": "Shift Advanced",
+    "url": "/comparativo/kaban/"
+  },
+  {
+    "slug": "bleed",
+    "title": "Bleed — ferramenta de design gratuita e open source no navegador, alternativa ao Figma",
+    "short": "Bleed vs Figma",
+    "category": "Multimídia",
+    "free": "Bleed",
+    "paid": "Figma Professional",
+    "url": "/comparativo/bleed/"
+  },
+  {
     "slug": "raea",
     "title": "RAEA (Render Anything) — motion graphics e vídeo a partir de código, alternativa gratuita ao Adobe After Effects",
     "short": "RAEA vs Adobe After Effects",
