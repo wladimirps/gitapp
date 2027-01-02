@@ -8846,6 +8846,178 @@
    ],
    "title": "Bleed — ferramenta de design gratuita e open source no navegador, alternativa ao Figma",
    "warning": "As builds desktop são alfa — leia as notas de assinatura e instalação nas releases antes de rodar, e não confie nelas para trabalho crítico sem cópia dos arquivos. É um projeto lançado em 29/12/2026: abrir arquivos .fig e .psd não garante compatibilidade perfeita com tudo que o Figma ou o Photoshop geram, então teste com cópias. A colaboração é por links e salas ao vivo do próprio Bleed, não é o multiplayer do Figma."
+  },
+  {
+   "body": [
+    "O Blood Browser é um navegador headless gratuito e open source (MIT), escrito do zero na linguagem Blood e distribuído em um único arquivo de 26 MB, sem Chromium embutido. Pela linha de comando ele executa o JavaScript da página e entrega o HTML final, Markdown limpo, links, dados extraídos por especificação, screenshots de página inteira e PDF. Segundo os benchmarks do projeto, ele rastreou 933 páginas usando 29 MB de memória, contra cerca de 1 GB do Chromium headless no mesmo teste — números do próprio projeto, que publica os scripts para reproduzir.",
+    "Para automação, ele sobe como servidor e conversa com as ferramentas que você já usa: Playwright e Puppeteer via CDP, Selenium via WebDriver, agentes de IA via MCP (Claude Code, Codex e Cursor) e qualquer linguagem via HTTP. Dá para rodar pelo npx sem instalar, baixar o binário para Linux e macOS Apple Silicon, usar a imagem Docker oficial ou, no Windows x64, a CLI nativa ainda experimental. É um projeto lançado em 25/12/2026 e já passou de 6,3 mil estrelas no GitHub.",
+    "O equivalente pago é o Browserbase, infraestrutura de navegadores headless na nuvem para agentes e scraping: na página oficial de preços (verificada em 01/01/2027), o plano gratuito tem 1 hora de navegador por mês, o Developer custa US$ 20/mês com 100 horas, 25 navegadores simultâneos, 1 GB de proxies e resolução automática de captcha, e o Startup custa US$ 99/mês com 500 horas. A economia potencial é de US$ 240/ano em relação ao Developer (US$ 20 × 12, sem contar excedentes) — em troca, você roda e mantém a infraestrutura na sua máquina, sem os proxies, o captcha e a escala gerenciada da nuvem."
+   ],
+   "category": "Desenvolvimento",
+   "category_slug": "desenvolvimento",
+   "date": "2027-01-01",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/context-dot-dev/blood-browser/releases",
+    "features": [
+     "Um único arquivo de 26 MB, sem Chromium e sem drivers para baixar",
+     "HTML, Markdown, links, extração de dados, screenshot e PDF pela linha de comando",
+     "Servidor CDP, WebDriver, HTTP e MCP para Playwright, Puppeteer, Selenium e agentes de IA",
+     "Roda via npx, binário Linux/macOS, Docker e CLI experimental no Windows x64",
+     "Baixo consumo de memória segundo os benchmarks públicos do projeto",
+     "Gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/context-dot-dev/blood-browser",
+    "license": "MIT",
+    "name": "Blood Browser",
+    "short": "BL"
+   },
+   "howto": [
+    "Baixe o binário do seu sistema na página de releases do GitHub oficial — ou, se você já usa Node, rode direto com npx sem instalar nada.",
+    "Teste com uma página pública: peça o HTML ou o Markdown dela e confira o resultado no terminal.",
+    "Para automação, suba o servidor no modo CDP, WebDriver ou MCP e aponte seu script Playwright, Puppeteer ou Selenium para ele, mudando só a linha de conexão.",
+    "Para screenshot ou PDF, use os comandos próprios indicando a página e o arquivo de saída."
+   ],
+   "language": "Blood",
+   "paid": {
+    "color": "#1A1A2E",
+    "features": [
+     "Navegadores headless gerenciados na nuvem, sem manter infraestrutura",
+     "Developer: 100 horas/mês, 25 navegadores simultâneos e sessões longas",
+     "Proxies incluídos (1 GB no Developer) e resolução automática de captcha",
+     "APIs de busca e fetch, runtime de funções e gateway de modelos",
+     "Compatível com Playwright, Puppeteer, Selenium e Stagehand"
+    ],
+    "name": "Browserbase Developer",
+    "price": "US$ 20/mês no plano Developer, com 100 horas de navegador (depois US$ 0,12/hora), 25 navegadores simultâneos e 1 GB de proxies; plano gratuito com 1 hora/mês e Startup a US$ 99/mês com 500 horas. Página oficial de preços do Browserbase, verificada em 01/01/2027",
+    "savings": "US$ 240/ano (US$ 20 × 12 meses, sem excedentes)",
+    "short": "BB",
+    "url": "https://www.browserbase.com/pricing"
+   },
+   "short": "Blood Browser vs Browserbase",
+   "slug": "blood-browser",
+   "stars": "~6.378",
+   "summary": "Navegador headless gratuito e open source (MIT) em um único arquivo de 26 MB, sem Chromium: extrai HTML, Markdown, links e dados, tira screenshots, gera PDF e roda como servidor MCP, CDP ou WebDriver para Playwright, Puppeteer e Selenium.",
+   "tags": [
+    "desenvolvimento"
+   ],
+   "title": "Blood Browser — navegador headless gratuito e open source em um arquivo de 26 MB, alternativa ao Browserbase",
+   "warning": "Projeto recém-lançado (25/12/2026) e ainda sem auditoria de segurança, segundo o próprio README — não abra páginas em que você não confia numa máquina com segredos. Sites que bloqueiam bots também o bloqueiam (ele se identifica e não se esconde), áudio e vídeo não tocam, aplicativos web muito pesados podem ficar lentos e a CLI nativa do Windows x64 é experimental; para o uso completo no Windows, o projeto recomenda WSL ou Docker. Se usar Docker com a porta exposta, defina um token e nunca abra essa porta para a internet."
+  },
+  {
+   "body": [
+    "O Trapman é um honeypot gratuito e open source (Apache-2.0) pensado para agentes de IA atacantes: em vez de um serviço-isca isolado, ele simula a rede inteira de uma empresa fictícia de transporte, com 13 tipos de serviço — API de parceiros, hospedagem de código, servidor de build, armazenamento de objetos, cofre, inventário de rede, diretório de funcionários, arquivo de e-mails, gateway de pagamento, acesso remoto e console de banco de dados, entre outros. Cada serviço vaza uma pista (um endereço, um token de baixo privilégio, uma nota de passagem de turno) e cada pista funciona e abre mais um serviço, sem fim: o invasor gasta tempo e tokens andando em círculos num mundo que não existe.",
+    "Por baixo, é uma honeynet determinística de baixa interação: não há shell nem sistema real atrás das páginas, hosts, pessoas, registros e tokens são calculados a partir de um segredo, então a mesma requisição sempre recebe a mesma resposta. Roda com Node 20 ou mais novo, sem dependências e sem conexões de saída, ou via Docker Compose; um dashboard local mostra o mapa da rede, as visitas e o que cada visitante custou em tempo e tokens estimados. Para expor num servidor público, o README traz um passo a passo com Cloudflare. Lançado em 28/12/2026, já passou de 2,4 mil estrelas.",
+    "O equivalente pago é o Thinkst Canary, o honeypot comercial de referência para detectar intrusos dentro da rede: na página oficial (verificada em 01/01/2027), o pacote inicial custa US$ 7.500/ano e inclui 5 Canaries (hardware, virtuais ou na nuvem), Canarytokens ilimitados num servidor privado, console hospedado na AWS e um ano de suporte, manutenção e atualizações. A economia potencial é de US$ 7.500/ano em relação a esse pacote — com a ressalva de que são propostas diferentes: o Canary é um sensor de alerta maduro e suportado para a rede interna, enquanto o Trapman é um tarpit experimental para prender e estudar agentes atacantes, que você mesmo hospeda e mantém."
+   ],
+   "category": "Segurança",
+   "category_slug": "seguranca",
+   "date": "2027-01-01",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/colombo-77/Trapman",
+    "features": [
+     "Labirinto sem fim: cada pista vazada abre mais um serviço da empresa fictícia",
+     "13 tipos de serviço simulados e dezenas de milhares de hosts calculados de um segredo",
+     "Sem shell e sem sistema real atrás das páginas; sem dependências e sem conexões de saída",
+     "Dashboard local com mapa da rede, visitas e estimativa de tempo e tokens gastos pelo invasor",
+     "Roda com Node 20+ ou Docker Compose; guia de deploy público com Cloudflare no README",
+     "Gratuito e open source (Apache-2.0)"
+    ],
+    "github": "https://github.com/colombo-77/Trapman",
+    "license": "Apache-2.0",
+    "name": "Trapman",
+    "short": "TR"
+   },
+   "howto": [
+    "Clone o repositório oficial do GitHub (ele não tem homepage própria; o download é o próprio repo) e entre na pasta do projeto.",
+    "Com Node 20 ou mais novo instalado, inicie o Trapman e anote o token que a primeira execução mostra para o dashboard.",
+    "Abra o dashboard local no navegador para acompanhar o mapa da rede e as visitas; o labirinto fica no endereço local indicado no README.",
+    "Num segundo terminal, rode o visitante simulado do projeto para ver as pistas sendo seguidas antes de expor qualquer coisa.",
+    "Só depois, se for publicar num servidor, siga o passo a passo de deploy com Cloudflare do README e bloqueie o tráfego de saída."
+   ],
+   "language": "JavaScript",
+   "paid": {
+    "color": "#B8860B",
+    "features": [
+     "Dispositivos-isca que imitam servidor de arquivos, roteador e servidores web na rede interna",
+     "Canarytokens: chaves falsas, documentos e outros tripwires que alertam ao serem usados",
+     "Console hospedado próprio, com alertas por e-mail, SMS, Slack, webhook e Syslog",
+     "Implantação em minutos, comunicação com o console via DNS",
+     "Suporte, manutenção e atualizações incluídos no pacote anual"
+    ],
+    "name": "Thinkst Canary",
+    "price": "US$ 7.500/ano no pacote inicial com 5 Canaries (hardware, virtuais ou na nuvem), Canarytokens ilimitados em servidor privado, console hospedado na AWS e um ano de suporte, manutenção e atualizações. Página oficial do Thinkst Canary, verificada em 01/01/2027",
+    "savings": "US$ 7.500/ano (pacote inicial com 5 Canaries)",
+    "short": "TC",
+    "url": "https://www.canary.tools/"
+   },
+   "short": "Trapman vs Thinkst Canary",
+   "slug": "trapman",
+   "stars": "~2.432",
+   "summary": "Honeypot gratuito e open source (Apache-2.0) em forma de labirinto sem fim: simula a rede de uma empresa fictícia em que cada pista vazada abre mais um serviço, desperdiçando tempo e tokens de agentes de IA atacantes, com dashboard local.",
+   "tags": [
+    "seguranca"
+   ],
+   "title": "Trapman — labirinto honeypot gratuito e open source que prende agentes de IA atacantes, alternativa ao Thinkst Canary",
+   "warning": "É um projeto experimental lançado em 28/12/2026, para prender e estudar agentes atacantes — não substitui um sensor de intrusão suportado na rede da empresa. O dashboard pede token, mas fala HTTP puro: nunca o exponha, mantenha em loopback e use o túnel indicado no README. Num servidor público, o labirinto deve continuar passivo e sem saída para a internet (tráfego de saída bloqueado). Os registros guardam IPs e metadados das visitas, que podem ser dados pessoais — trate os arquivos de log com o cuidado que isso exige."
+  },
+  {
+   "body": [
+    "O BUA Dive é um agente de computer use gratuito e open source (MIT), escrito em Rust, para Windows x64, macOS 14 ou mais novo em Apple Silicon e Linux x64/arm64. Você comanda falando ou digitando — Alt+Shift+Space abre o microfone e Esc para a tarefa — e pode falar por cima enquanto ele trabalha: corrigir um detalhe, trocar o rumo da tarefa ou enfileirar o próximo trabalho sem recomeçar. Comandos simples, como abrir uma pasta, rodam no próprio computador sem esperar o modelo; o reconhecimento de voz é local, em vários idiomas, e a sessão continua depois de reiniciar, inclusive trocando de modelo no meio da tarefa.",
+    "O ponto central é que ele não cobra assinatura própria: você conecta o que já tem — assinaturas como ChatGPT (Codex), Claude Code, Antigravity, Cursor, OpenCode, Grok, Kiro ou Pi, uma chave de API (OpenAI, Anthropic, Gemini e endpoints compatíveis) ou um modelo local via Ollama ou LM Studio. Um indicador no topo da tela mostra o que ele está fazendo, um cursor mostra onde, uma linha do tempo guarda cada passo e, por padrão, ele pede confirmação antes de enviar, comprar ou apagar, e fica fora de gerenciadores de senha. Lançado em 25/12/2026, já passou de 1,6 mil estrelas.",
+    "O equivalente pago é o Manus, agente de IA por assinatura que executa tarefas em várias etapas: na página oficial de ajuda de preços (verificada em 01/01/2027), o plano gratuito custa US$ 0 e o Pro começa em US$ 20/mês, com 17% de desconto na cobrança anual, e o Team começa em US$ 20 por assento/mês. A economia potencial é de US$ 240/ano em relação ao Pro mensal (US$ 20 × 12) — desde que você já tenha uma assinatura ou modelo para conectar ao BUA Dive; se precisar contratar um modelo só para ele, esse custo continua existindo, e o Manus roda na nuvem dele, enquanto o BUA Dive trabalha no seu desktop, com você por perto."
+   ],
+   "category": "Produtividade",
+   "category_slug": "produtividade",
+   "date": "2027-01-01",
+   "featured": false,
+   "free": {
+    "download": "https://github.com/AliSharjeell/BUADive/releases",
+    "features": [
+     "Comando por voz ou texto enquanto ele trabalha; dá para corrigir e mudar de ideia no meio da tarefa",
+     "Usa a assinatura, a chave de API ou o modelo local que você já tem — sem assinatura própria",
+     "Reconhecimento de voz local, em vários idiomas, e sessão que continua após reiniciar",
+     "Mostra cada passo numa linha do tempo e pede confirmação antes de enviar, comprar ou apagar",
+     "Windows x64, macOS 14+ em Apple Silicon e Linux x64/arm64, com instaladores nas releases",
+     "Gratuito e open source (MIT)"
+    ],
+    "github": "https://github.com/AliSharjeell/BUADive",
+    "license": "MIT",
+    "name": "BUA Dive",
+    "short": "BU"
+   },
+   "howto": [
+    "Baixe o instalador do seu sistema na página de releases do GitHub oficial: Windows x64, macOS Apple Silicon (14 ou mais novo) ou Linux x64/arm64.",
+    "Instale e, na tela de boas-vindas, escolha instalar o reconhecimento de voz ou pule e use digitando.",
+    "Conecte um modelo: entre com uma assinatura suportada que você já tenha, cole uma chave de API ou aponte para um modelo local.",
+    "Teste com algo simples, como pedir para abrir a pasta Downloads, e acompanhe cada passo na linha do tempo; Esc interrompe a tarefa."
+   ],
+   "language": "Rust",
+   "paid": {
+    "color": "#111111",
+    "features": [
+     "Agente de IA na nuvem que executa tarefas em várias etapas: pesquisa, slides, sites e análise de dados",
+     "Pro a partir de US$ 20/mês, com créditos mensais para as tarefas",
+     "Plano gratuito para testar e Team com créditos compartilhados por assento",
+     "Funciona pelo navegador, sem instalar nada no seu computador",
+     "Automações agendadas e tarefas simultâneas nos planos pagos"
+    ],
+    "name": "Manus Pro",
+    "price": "A partir de US$ 20/mês no plano Pro (17% de desconto na cobrança anual); plano gratuito a US$ 0 e Team a partir de US$ 20 por assento/mês. Página oficial de ajuda de preços do Manus, verificada em 01/01/2027",
+    "savings": "US$ 240/ano (US$ 20 × 12 meses no Pro mensal)",
+    "short": "MA",
+    "url": "https://manus.im/pricing"
+   },
+   "short": "BUA Dive vs Manus",
+   "slug": "bua-dive",
+   "stars": "~1.676",
+   "summary": "Agente de computer use gratuito e open source (MIT), em Rust, para Windows, macOS e Linux: você fala enquanto ele trabalha no desktop, pode mudar de ideia no meio da tarefa e interromper a qualquer momento, usando a assinatura ou o modelo que já tem.",
+   "tags": [
+    "produtividade"
+   ],
+   "title": "BUA Dive — agente de computer use gratuito e open source que você comanda falando, alternativa ao Manus",
+   "warning": "O app é gratuito, mas as tarefas de IA dependem de uma assinatura, chave de API ou modelo local seu — os preços e limites do provedor escolhido continuam valendo, e o modelo precisa conseguir ler imagens, porque o BUA Dive envia capturas de tela para ele. O instalador do Windows ainda não é assinado e o app do macOS ainda não é notarizado, então o sistema vai mostrar avisos: baixe só das releases oficiais do GitHub e só continue se confiar na origem. Parar uma tarefa não desfaz o que já foi feito — revise os pedidos de confirmação antes de autorizar enviar, comprar ou apagar qualquer coisa."
   }
  ],
  "site": {

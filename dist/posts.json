@@ -1,5 +1,32 @@
 [
   {
+    "slug": "trapman",
+    "title": "Trapman — labirinto honeypot gratuito e open source que prende agentes de IA atacantes, alternativa ao Thinkst Canary",
+    "short": "Trapman vs Thinkst Canary",
+    "category": "Segurança",
+    "free": "Trapman",
+    "paid": "Thinkst Canary",
+    "url": "/comparativo/trapman/"
+  },
+  {
+    "slug": "bua-dive",
+    "title": "BUA Dive — agente de computer use gratuito e open source que você comanda falando, alternativa ao Manus",
+    "short": "BUA Dive vs Manus",
+    "category": "Produtividade",
+    "free": "BUA Dive",
+    "paid": "Manus Pro",
+    "url": "/comparativo/bua-dive/"
+  },
+  {
+    "slug": "blood-browser",
+    "title": "Blood Browser — navegador headless gratuito e open source em um arquivo de 26 MB, alternativa ao Browserbase",
+    "short": "Blood Browser vs Browserbase",
+    "category": "Desenvolvimento",
+    "free": "Blood Browser",
+    "paid": "Browserbase Developer",
+    "url": "/comparativo/blood-browser/"
+  },
+  {
     "slug": "switchblade",
     "title": "Switchblade — lançador por teclado gratuito e open source para macOS, Windows e Linux, alternativa ao Raycast Pro",
     "short": "Switchblade vs Raycast Pro",
